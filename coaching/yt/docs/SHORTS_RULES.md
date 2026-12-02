@@ -72,3 +72,4 @@
 - jobs 는 보통 쇼츠와 같다: `{"name": "SHORT_…", "steps": ["short:1"]}`. 결과물도 같은 자리 (`out/<outdir>/shorts/<name>_s01.mp4` 와 `.txt`).
 - 새 장면을 만들 때: `anim/synapse.py` 를 본떠 `STEPS`(단계 이름) · `NAT`(장면 고유의 단계 경계, 초) · `Scene.draw(t, step)` 을 쓰고, `anim/__init__.py` 의 `SCENES` 에 이름을 추가한다. 좌표는 장면 좌표로 쓰고 `Stage` 가 화면 위치로 바꾼다.
 - 의학 내용은 교과서 표준 설명만. 숫자·약 이름 등 틀리면 위험한 것은 출처를 notes 에 적고, 공개 전에 교과서와 대조한다.
+- **롱폼에도 쓸 수 있다** (2026-12-02). 슬라이드의 body 를 `<div class='anim key' data-scene='synapse' data-steps='ca'>…</div>` 로 쓰면, 그 슬라이드는 화면 가득 애니메이션(오른쪽에 단계 목록과 한 줄 설명)이 나온다. `data-steps` = 한 단계(`ca`), 이어진 여러 단계(`ap,ca`), 또는 `all`. 한 단계만 보여 줄 때 읽는 글이 길면 그 단계를 몇 번 되풀이해 보여 준다. 여러 단계일 때는 문장을 차례로 단계에 나눈다 (문장 수 ÷ 단계 수) → `all` 은 8문장으로 쓰면 한 문장에 한 단계. 슬라이드 제목(title)이 화면 오른쪽 위에 나온다. 이런 슬라이드에는 `"illust_off": true` 를 붙인다.

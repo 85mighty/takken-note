@@ -514,6 +514,41 @@ def cached_tts(ssml, mp3, rate=1.0):
     shutil.copy(mp3, cm); json.dump(tp, open(cj, "w"))
     return tp
 
+ANIM_RE = re.compile(r"class=['\"]anim[^'\"]*['\"][^>]*data-scene=['\"]([\w-]+)['\"][^>]*data-steps=['\"]([\w,]+)['\"]")
+
+def anim_segment(i, title, body, speech, seg, thumb):
+    """本文が <div class='anim' data-scene='synapse' data-steps='ca'>…</div> のスライド: コードで描くアニメーション（anim/）を画面いっぱいに出す。
+    data-steps = 見せるステップ（1つ、または続いた複数。all = 全部）。複数のときは、読み上げの文を順にステップへ割り当てる（文の数 ÷ ステップの数）。
+    読み上げの TTS で測った時刻に合わせて描くので、声と絵がずれない。字幕は他のスライドと同じ"""
+    import anim, subs
+    m = ANIM_RE.search(body); mod = anim.get(m.group(1))
+    names = list(mod.STEPS) if m.group(2) == "all" else m.group(2).split(",")
+    idx = [mod.STEPS.index(n) for n in names]
+    if idx != list(range(idx[0], idx[0] + len(idx))): raise SystemExit(f"슬라이드 {i}: data-steps 는 이어진 순서여야 합니다 ({' / '.join(mod.STEPS)})")
+    mp3 = os.path.join(OUT, f"s{i:02d}.mp3")
+    sents = V.split_sentences(speech) or [speech]
+    tp = cached_tts(V.ssml_sentences(sents, maxc=V.sub_maxc()), mp3)
+    total = dur(mp3) + 1.5
+    ts = [tp.get(f"s{k}") for k in range(len(sents))]
+    if any(x is None for x in ts):
+        lens = [max(1, len(x)) for x in sents]; span = max(1.0, total - 1.5); acc, ts = 0.3, []
+        for n in lens: ts.append(acc); acc += span * n / sum(lens)
+    starts = [min(len(sents) - 1, (k * len(sents)) // len(idx)) for k in range(len(idx))]
+    cues = [0.0] + [max(0.0, ts[s] - 0.15) for s in starts[1:]]
+    for k in range(1, len(cues)): cues[k] = max(cues[k], cues[k - 1] + 0.3)
+    st = subs.load_style(V.SUB_STYLE)
+    ah = H - _sub_area() - 10; ah -= ah % 2                                  # 字幕の上まで
+    amp4 = os.path.join(OUT, f"s{i:02d}_anim.mp4"); png = os.path.join(OUT, f"s{i:02d}_animbg.png")
+    anim.render(mod, amp4, cues, total, W, ah, V.FPS, lambda s_: print(s_, flush=True), first=idx[0], layout="wide", title=title, loop=len(idx) == 1)
+    Image.new("RGB", (W, H), getattr(mod, "BG_RGB", (15, 30, 61))).save(png)
+    tmp = seg + ".part.mp4"
+    V.encode_subtitled(png, mp3, "0", total, sents, tp, tmp, OUT, f"s{i:02d}", layers=[{"type": "video", "file": amp4, "x": 0, "y": 0, "w": W, "h": ah, "t": 0}], tune=None)
+    os.replace(tmp, seg)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{total * 0.6:.2f}", "-i", seg, "-frames:v", "1", thumb], check=True)   # 一覧用の画像
+    for f in (amp4, png):
+        if os.path.exists(f): os.remove(f)
+    print(f"슬라이드 {i:02d} {total:5.0f}초  애니메이션({m.group(1)}: {m.group(2)})  {title}", flush=True)
+
 def build(only=None, name="R8_goukaku"):
     """内容アドレス方式のキャッシュ: c_<key>.mp4 があれば再利用。挿入・削除・並べ替えでも変わったスライドだけ作り直す。
     書き出し後に <name>.manifest.json (各スライドの長さ・サムネイル) を出す"""
@@ -529,6 +564,8 @@ def build(only=None, name="R8_goukaku"):
             if os.path.exists(os.path.join(OUT, f"s{i:02d}.png")): shutil.copy(os.path.join(OUT, f"s{i:02d}.png"), thumb)
         if os.path.exists(seg):
             print(f"슬라이드 {i:02d} (변경 없음·재사용)  {title}", flush=True)
+        elif ANIM_RE.search(body):
+            anim_segment(i, title, body, speech, seg, thumb)
         else:
             png, h = render(body, title, sub, f"s{i:02d}")
             mp3 = os.path.join(OUT, f"s{i:02d}.mp3")
