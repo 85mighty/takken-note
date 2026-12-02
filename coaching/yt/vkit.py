@@ -182,7 +182,7 @@ def band_png(text, name, outdir, width=W, font=46):
 
 SUB_STYLE = None   # spec ごとの字幕スタイル上書き（build_spec が設定）
 
-def encode_subtitled(png, mp3, expr, total, sents, tp, out, outdir, name, width=W, height=H, layers=None):
+def encode_subtitled(png, mp3, expr, total, sents, tp, out, outdir, name, width=W, height=H, layers=None, tune="stillimage"):
     """スクロール動画 + 字幕。字幕は文を自然な位置で区切り（subs.chunk）、1枚ずつ切り替える。
     字幕は1本の映像トラック（concat）にまとめて重ねる → 画像を何枚重ねても速い。
     layers = [(透明PNG, 出す時刻)] を渡すと、その時刻にふわっと下から現れる（読み上げに合わせたモーション）"""
@@ -240,7 +240,7 @@ def encode_subtitled(png, mp3, expr, total, sents, tp, out, outdir, name, width=
            f"[1:a]apad=whole_dur={total:.2f}[a]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "2", "-i", png, "-i", mp3,
            "-f", "concat", "-safe", "0", "-i", lst] + extra + ["-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-           "-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-tune", "stillimage",
+           "-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", *(["-tune", tune] if tune else []),      # 動くアニメーションを重ねるときは tune=None
            "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
 

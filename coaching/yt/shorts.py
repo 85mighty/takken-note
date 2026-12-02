@@ -19,6 +19,8 @@ PHOTO_H, PHOTO_MIN, PHOTO_GAP = 330, 240, 12   # short_photo（写真）の高�
 SUB_ROOM = 190                     # スライドの下に残す字幕のぶん
 ZONE = SH - TOP - BOT - SUB_ROOM   # フック帯の下〜字幕の上: 写真とスライドを置ける高さ
 NAVY = (26, 61, 124)
+ANIM_TOP, ANIM_H = 430, 820         # spec.anim（コードで描くアニメーション）を置く場所: フック帯（SAFE_T〜ANIM_TOP）のすぐ下から、字幕の上まで
+ANIM_BG = (15, 30, 61)
 
 def spec_path(name):
     for d in ("specs", os.path.join("specs", "_archive")):
@@ -121,6 +123,80 @@ def background(slide_png, hook, out, long_label="", crop169=True, char_h=0, phot
     im.save(out)
     return (SH - BOT - char_h) if char_h else top + sl.size[1]
 
+def background_anim(hook, out):
+    """アニメーション入りのショートの下地: 上にフック（小さめ）、その下は濃い色だけ（アニメーションの動画と字幕を重ねる）"""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (SW, SH), ANIM_BG); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, SW, ANIM_TOP], fill=NAVY)
+    size = 76
+    while True:
+        f = _font(size); lines = _wrap(d, hook, f, CW - 40); lh = int(size * 1.28)
+        if (len(lines) <= 2 and lh * len(lines) <= ANIM_TOP - SAFE_T - 16) or size <= 44: break
+        size -= 4
+    y = SAFE_T + (ANIM_TOP - SAFE_T - lh * len(lines)) // 2
+    for l in lines:
+        d.text(((SW - d.textlength(l, font=f)) / 2, y), l, font=f, fill="white", stroke_width=3, stroke_fill=(10, 25, 60)); y += lh
+    im.save(out)
+    return ANIM_TOP + ANIM_H
+
+def anim_plan(spec, s, V):
+    """spec.anim.script = [[ステップ名, 読み上げ], ...] → (字幕にする文の一覧, 各ステップが始まる文の番号)。
+    スタジオで読み上げ（speech）を直してあれば、その文を使い、場面の切り替えは文の数の割合で合わせる"""
+    script = [(str(a), str(b)) for a, b in (spec.get("anim") or {}).get("script") or []]
+    groups = [V.split_sentences(tx) or [tx] for _n, tx in script]
+    sents = [x for g in groups for x in g]; starts, c = [], 0
+    for g in groups: starts.append(c); c += len(g)
+    speech = (s.get("speech") or "").strip()
+    if speech and speech != "".join(tx for _n, tx in script).strip():
+        new = V.split_sentences(speech) or [speech]
+        if len(new) != len(sents): starts = [min(len(new) - 1, round(k * len(new) / max(1, len(sents)))) for k in starts]
+        sents = new
+    return sents, starts
+
+def make_anim(spec, G, s, i, hook, log):
+    """spec.anim があるショート: スライドの代わりに、コードで描いたアニメーション（anim/<場面>.py）を置く。
+    読み上げの TTS で各ステップの開始時刻を測り、その長さに合わせてアニメーションを描く → 声と絵がずれない"""
+    import anim, registry, subs, vkit as V
+    scene = anim.get((spec.get("anim") or {}).get("scene"))
+    sents, starts = anim_plan(spec, s, V)
+    if len(starts) != len(scene.STEPS): raise SystemExit(f"anim.script は {len(scene.STEPS)} 個（{' / '.join(scene.STEPS)}）必要です。いまは {len(starts)} 個")
+    odir = os.path.join(G.OUT, "shorts"); os.makedirs(odir, exist_ok=True)
+    base = os.path.join(odir, f"{spec['name']}_s{i:02d}")
+    hook = hook or s.get("short_hook") or (s.get("title") or spec.get("label", "")).replace("｜", "\n").split("\n")[0]
+    reg = registry.load(); v = registry.get(reg, spec.get("short_target") or spec["name"]) or {}
+    mp3 = base + ".mp3"
+    tp = G.cached_tts(V.ssml_sentences(sents, maxc=SUB_MAXC), mp3)
+    total = V.dur(mp3) + 1.5
+    ts = [tp.get(f"s{k}") for k in range(len(sents))]
+    if any(x is None for x in ts):                                                   # 印の時刻が取れなかった文があれば、文字数で配分
+        lens = [max(1, len(x)) for x in sents]; span = max(1.0, total - 1.5); acc, ts = 0.3, []
+        for n in lens: ts.append(acc); acc += span * n / sum(lens)
+    cues = [0.0] + [max(0.0, ts[k] - 0.15) for k in starts[1:]]                      # 声より少しだけ早く絵を切り替える
+    for k in range(1, len(cues)): cues[k] = max(cues[k], cues[k - 1] + 0.3)
+    log(f"  애니메이션 장면: {scene.__name__.split('.')[-1]} · 단계 시작(초) {' '.join(f'{c:.1f}' for c in cues)} · 전체 {total:.1f}초")
+    amp4 = base + "_anim.mp4"
+    anim.render(scene, amp4, cues, total, SW, ANIM_H, V.FPS, log)
+    bottom = background_anim(hook, base + "_bg.png")
+    st = dict(subs.load_style(spec.get("sub_style")))
+    st.update(size=max(58, min(int(st["size"] * 0.8), 72)), max_chars=SUB_MAXC, max_lines=1)
+    st["bottom"] = max(BOT + 10, SH - ((bottom + SH - BOT) // 2) - subs.band_height(st) // 2)
+    old = V.SUB_STYLE; V.SUB_STYLE = st
+    try:
+        V.encode_subtitled(base + "_bg.png", mp3, "0", total, sents, tp, base + ".mp4", odir, os.path.basename(base), width=SW, height=SH,
+                           layers=[{"type": "video", "file": amp4, "x": 0, "y": ANIM_TOP, "w": SW, "h": ANIM_H, "t": 0}], tune=None)
+    finally:
+        V.SUB_STYLE = old
+    url = v.get("url") or ""
+    title = f"{hook.replace(chr(10), '｜')} {spec.get('short_tags') or '#宅建 #宅建士'}"
+    desc = (s.get("short_desc") or desc_line(" ".join(sents)) or hook.replace(chr(10), " "))[:70]
+    pin = f"詳しくは本編で▶ {url}" if url else "（本編の URL を登録すると、ここに固定コメント用の一文が入ります）"
+    tpm = thumb_prompt(spec, dict(s, speech=" ".join(sents)), hook, desc)
+    open(base + ".txt", "w", encoding="utf-8").write(f"【タイトル】\n{title}\n\n【概要欄】\n{desc}\n\n【固定コメント】\n{pin}\n\n【ChatGPT サムネイル用プロンプト（9:16）】\n{tpm}\n")
+    for f in (mp3, amp4, base + "_bg.png"):
+        if os.path.exists(f): os.remove(f)
+    log(f"쇼츠 완성 (애니메이션): {base}.mp4  {total:.0f}초")
+    return {"video": base + ".mp4", "title": title, "description": desc, "dur": round(total, 1), "url_missing": not url}
+
 _TRANSITION = re.compile(r"^(こんにちは|まず|次に|つぎに|そして|さて|では|最後に|続いて|つづいて|ここで|それでは|今日は|きょうは|[0-9０-９一二三四五六七八九十]+\s*つ[めも目]|[①-⑳]|(第)?[0-9０-９一二三四五六七八九十]+に)")
 
 def desc_line(speech):
@@ -168,6 +244,7 @@ def make(path, i, hook=None, log=print, character=None):
     if character is None: character = bool(spec.get("short_character"))
     G = build_spec.setup(spec)
     s = spec["slides"][i - 1]
+    if spec.get("anim"): return make_anim(spec, G, s, i, hook, log)                 # コードで描くアニメーションのショート（スライドの音声動画は使わない）
     key = G.slide_key(s.get("title", ""), s.get("sub", ""), s["_body"], s.get("speech", ""))
     seg, png = os.path.join(G.OUT, f"c_{key}.mp4"), os.path.join(G.OUT, f"c_{key}.png")
     if not os.path.exists(seg) and os.path.exists(os.path.join(G.OUT, f"s{i:02d}.mp4")):   # 前回書き出した本編の同じ番号を使う
