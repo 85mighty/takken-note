@@ -157,9 +157,10 @@ def make_anim(spec, G, s, i, hook, log):
     """spec.anim があるショート: スライドの代わりに、コードで描いたアニメーション（anim/<場面>.py）を置く。
     読み上げの TTS で各ステップの開始時刻を測り、その長さに合わせてアニメーションを描く → 声と絵がずれない"""
     import anim, registry, subs, vkit as V
-    scene = anim.get((spec.get("anim") or {}).get("scene"))
+    scene = anim.get((spec.get("anim") or {}).get("scene")); adata = (spec.get("anim") or {}).get("data")
+    STEPS = anim.steps_of(scene, adata)[0]
     sents, starts = anim_plan(spec, s, V)
-    if len(starts) != len(scene.STEPS): raise SystemExit(f"anim.script は {len(scene.STEPS)} 個（{' / '.join(scene.STEPS)}）必要です。いまは {len(starts)} 個")
+    if len(starts) != len(STEPS): raise SystemExit(f"anim.script は {len(STEPS)} 個（{' / '.join(STEPS)}）必要です。いまは {len(starts)} 個")
     odir = os.path.join(G.OUT, "shorts"); os.makedirs(odir, exist_ok=True)
     base = os.path.join(odir, f"{spec['name']}_s{i:02d}")
     hook = hook or s.get("short_hook") or (s.get("title") or spec.get("label", "")).replace("｜", "\n").split("\n")[0]
@@ -175,7 +176,7 @@ def make_anim(spec, G, s, i, hook, log):
     for k in range(1, len(cues)): cues[k] = max(cues[k], cues[k - 1] + 0.3)
     log(f"  애니메이션 장면: {scene.__name__.split('.')[-1]} · 단계 시작(초) {' '.join(f'{c:.1f}' for c in cues)} · 전체 {total:.1f}초")
     amp4 = base + "_anim.mp4"
-    anim.render(scene, amp4, cues, total, SW, ANIM_H, V.FPS, log)
+    anim.render(scene, amp4, cues, total, SW, ANIM_H, V.FPS, log, data=adata)
     bottom = background_anim(hook, base + "_bg.png")
     st = dict(subs.load_style(spec.get("sub_style")))
     st.update(size=max(58, min(int(st["size"] * 0.8), 72)), max_chars=SUB_MAXC, max_lines=1)

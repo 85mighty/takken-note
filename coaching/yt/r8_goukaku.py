@@ -520,11 +520,14 @@ def anim_segment(i, title, body, speech, seg, thumb):
     """本文が <div class='anim' data-scene='synapse' data-steps='ca'>…</div> のスライド: コードで描くアニメーション（anim/）を画面いっぱいに出す。
     data-steps = 見せるステップ（1つ、または続いた複数。all = 全部）。複数のときは、読み上げの文を順にステップへ割り当てる（文の数 ÷ ステップの数）。
     読み上げの TTS で測った時刻に合わせて描くので、声と絵がずれない。字幕は他のスライドと同じ"""
-    import anim, subs
+    import anim, json as _json, subs
     m = ANIM_RE.search(body); mod = anim.get(m.group(1))
-    names = list(mod.STEPS) if m.group(2) == "all" else m.group(2).split(",")
-    idx = [mod.STEPS.index(n) for n in names]
-    if idx != list(range(idx[0], idx[0] + len(idx))): raise SystemExit(f"슬라이드 {i}: data-steps 는 이어진 순서여야 합니다 ({' / '.join(mod.STEPS)})")
+    mj = re.search(r"data-json=['\"]([^'\"]*)['\"]", body)                       # 場面に渡す中身（flow の items など）。html.escape した JSON
+    data = _json.loads(html.unescape(mj.group(1))) if mj else None
+    STEPS = anim.steps_of(mod, data)[0]
+    names = list(STEPS) if m.group(2) == "all" else m.group(2).split(",")
+    idx = [STEPS.index(n) for n in names]
+    if idx != list(range(idx[0], idx[0] + len(idx))): raise SystemExit(f"슬라이드 {i}: data-steps 는 이어진 순서여야 합니다 ({' / '.join(STEPS)})")
     mp3 = os.path.join(OUT, f"s{i:02d}.mp3")
     sents = V.split_sentences(speech) or [speech]
     tp = cached_tts(V.ssml_sentences(sents, maxc=V.sub_maxc()), mp3)
@@ -539,7 +542,7 @@ def anim_segment(i, title, body, speech, seg, thumb):
     st = subs.load_style(V.SUB_STYLE)
     ah = H - _sub_area() - 10; ah -= ah % 2                                  # 字幕の上まで
     amp4 = os.path.join(OUT, f"s{i:02d}_anim.mp4"); png = os.path.join(OUT, f"s{i:02d}_animbg.png")
-    anim.render(mod, amp4, cues, total, W, ah, V.FPS, lambda s_: print(s_, flush=True), first=idx[0], layout="wide", title=title, loop=len(idx) == 1)
+    anim.render(mod, amp4, cues, total, W, ah, V.FPS, lambda s_: print(s_, flush=True), first=idx[0], layout="wide", title=title, loop=len(idx) == 1, data=data)
     Image.new("RGB", (W, H), getattr(mod, "BG_RGB", (15, 30, 61))).save(png)
     tmp = seg + ".part.mp4"
     V.encode_subtitled(png, mp3, "0", total, sents, tp, tmp, OUT, f"s{i:02d}", layers=[{"type": "video", "file": amp4, "x": 0, "y": 0, "w": W, "h": ah, "t": 0}], tune=None)
