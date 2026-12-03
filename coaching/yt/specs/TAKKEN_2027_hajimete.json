@@ -71,7 +71,7 @@
   {
    "title": "50問の内訳｜どの科目から何問？",
    "sub": "",
-   "body": "<div class='anim key' data-scene='takken_exam' data-steps='grid,kenri,houryou,zei,gyouhou,menjo'>アニメーション（takken_exam）</div>",
+   "body": "<div class='anim key' data-scene='takken_exam' data-steps='grid,kenri,houryou,zei,gyouhou,menjo' data-v='2'>アニメーション（takken_exam）</div>",
    "speech": "宅建の試験は、全部で50問です。1問1点で、50点満点になります。問1から問14までの14問は、権利関係です。民法を中心に、借地借家法や区分所有法などが出ます。問15から問22までの8問は、法令上の制限です。都市計画法や建築基準法など、土地の使い方のルールです。問23から問25までの3問は、税と価格の評定です。不動産取得税や、地価公示などが出ます。問26から問45までの20問が、宅建業法です。全体の4割をしめる、いちばん大きな科目です。最後の問46から問50は、免除科目と呼ばれる5問です。不動産の会社で働き、登録講習を修了した人は、この5問が免除されます。",
    "illust_off": true
   },
@@ -85,7 +85,7 @@
   {
    "title": "合格点は何点？｜毎年変わる",
    "sub": "",
-   "body": "<div class='anim key' data-scene='takken_exam' data-steps='line'>アニメーション（takken_exam）</div>",
+   "body": "<div class='anim key' data-scene='takken_exam' data-steps='line' data-v='2'>アニメーション（takken_exam）</div>",
    "speech": "合格点は、毎年変わります。決まった点数があるわけではなく、毎年の合格発表で決まります。直近10年の合格点は、33点から38点の間でした。2025年と2026年は、2年続けて33点。けれども、2020年の10月の試験では、38点の年もありました。38点を取れば、この10年のどの年でも合格しています。50問中38点。12問まちがえても、届く点数です。ですから、目標は38点に置いてください。",
    "illust_off": true
   },
@@ -113,14 +113,14 @@
   {
    "title": "2027年 宅建の1年｜12月に始めて10月に受ける",
    "sub": "",
-   "body": "<div class='anim key' data-scene='takken_road' data-steps='start,study,apply'>アニメーション（takken_road）</div>",
+   "body": "<div class='anim key' data-scene='takken_road' data-steps='start,study,apply' data-v='2'>アニメーション（takken_road）</div>",
    "speech": "ここからは、1年の流れを見ていきます。スタートは、今の12月です。6月までは、テキストと過去問で、知識を入れていきます。1日1時間なら、6月までにおよそ200時間です。7月は、受験の申込みです。インターネットは7月下旬まで、郵送は7月中旬までなので、忘れないようにしてください。",
    "illust_off": true
   },
   {
    "title": "試験から宅建士証まで｜10月〜翌年3月",
    "sub": "",
-   "body": "<div class='anim key' data-scene='takken_road' data-steps='exam,result,register'>アニメーション（takken_road）</div>",
+   "body": "<div class='anim key' data-scene='takken_road' data-steps='exam,result,register' data-v='2'>アニメーション（takken_road）</div>",
    "speech": "そして10月の第3日曜日が、本試験です。2027年なら、10月17日の日曜日になる見込みです。合格発表は、11月の下旬です。合格すると、合格証書が届きます。合格したら、都道府県に登録して、宅建士証の交付を受けます。不動産の実務経験が2年に満たない人は、先に登録実務講習を受けます。",
    "illust_off": true
   },
