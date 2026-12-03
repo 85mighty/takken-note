@@ -43,7 +43,7 @@ def chapters(spec):
 def blog_url(spec):
     b = spec.get("blog") or {}
     if b.get("url"): return b["url"], True
-    if b.get("slug"): return f"{BLOG_SITE}/{b['slug']}/", False
+    if b.get("slug"): return f"{ {'seido': 'https://seido-note.com'}.get(b.get('site'), BLOG_SITE) }/{b['slug']}/", False   # blog.site = "seido" → seido-note.com
     return "", False
 
 def related(spec, reg=None):

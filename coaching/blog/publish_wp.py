@@ -45,8 +45,28 @@ def youtube_embed(url):
             '<div class="wp-block-embed__wrapper">\n%s\n</div></figure>\n<!-- /wp:embed -->') % (url, url)
 
 SITE = "https://takken.ekunblog.com"
+SITES = {"takken": "https://takken.ekunblog.com",          # 資格・試験（既定）
+         "seido": "https://seido-note.com"}                # 制度・お金（年金・給付金・補助金）。spec の blog.site = "seido"
 
-def auth():
+def site_url(key=None): return SITES.get(key or "takken", SITE)
+
+def _seido_env(name):
+    """seido-note の認証: 環境変数 → ~/takken-note/.wp_seido_* → 同じ VPS の seido-tube の .env（SEIDO_WP_USER / SEIDO_WP_APP_PASS）"""
+    v = os.environ.get(name)
+    if v: return v.strip()
+    f = os.path.join(ROOT, {"SEIDO_WP_USER": ".wp_seido_user", "SEIDO_WP_APP_PASS": ".wp_seido_app_password"}[name])
+    if os.path.exists(f): return open(f, encoding="utf-8").read().strip()
+    for envf in ("/root/seido-tube/.env", os.path.expanduser("~/seido-tube/.env")):
+        if os.path.exists(envf):
+            for ln in open(envf, encoding="utf-8"):
+                if ln.startswith(name + "="):
+                    v = ln.split("=", 1)[1].strip().strip('"').strip("'")
+                    if v: return v
+    raise WPError(f"{name} 가 없습니다. {f} 에 저장하거나, seido-tube 의 .env 에 넣어 주세요.")
+
+def auth(key=None):
+    if (key or "takken") == "seido":
+        return base64.b64encode(f"{_seido_env('SEIDO_WP_USER')}:{_seido_env('SEIDO_WP_APP_PASS')}".encode()).decode()
     return base64.b64encode(f"{secret('WP_USER', '.wp_user')}:{secret('WP_APP_PASSWORD', '.wp_app_password')}".encode()).decode()
 
 def fill_youtube(content, youtube=""):
@@ -59,7 +79,7 @@ def fill_youtube(content, youtube=""):
 
 def upload_media(path, site=SITE, au=None, want_id=False):
     """画像・音声・PDF をメディアライブラリに上げて URL を返す (同じファイル名があればそれを使う)。want_id なら (id, URL)"""
-    au = au or auth()
+    au = au or auth("seido" if site == SITES["seido"] else None)
     fn = os.path.basename(path)
     found = call(site, "media?" + urllib.parse.urlencode({"search": os.path.splitext(fn)[0], "per_page": 5}), au)
     for m in found or []:
@@ -82,7 +102,7 @@ def featured_image(youtube="", text_lines=None, name="post", au=None, site=SITE)
 
 def publish(content, title, slug, excerpt="", youtube="", draft=False, site=SITE, au=None, featured=None):
     """同じスラッグがあれば更新、なければ新規。(記事URL, 新規作成/更新, 状態, 実際のスラッグ) を返す。featured=アイキャッチのメディア ID"""
-    au = au or auth()
+    au = au or auth("seido" if site == SITES["seido"] else None)
     post = {"title": title, "content": fill_youtube(content, youtube), "slug": slug, "excerpt": excerpt, "status": "draft" if draft else "publish",
             "comment_status": "closed", "ping_status": "closed"}
     if featured: post["featured_media"] = featured

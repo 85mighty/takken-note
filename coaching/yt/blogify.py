@@ -151,13 +151,14 @@ def publish(spec_path, draft=False, log=print):
     blog = spec.setdefault("blog", {})
     if not blog.get("slug"): blog["slug"] = spec["name"].lower().replace("_", "-")
     if not blog.get("title"): blog["title"] = (spec.get("youtube") or {}).get("title") or spec.get("label", "")
-    au = publish_wp.auth()
-    content = build(spec, image_url=lambda p: publish_wp.upload_media(p, au=au))
+    skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey)          # blog.site = "seido" → seido-note.com
+    au = publish_wp.auth(skey)
+    content = build(spec, image_url=lambda p: publish_wp.upload_media(p, site=site, au=au))
     save_html(spec, content)
     yt = youtube_url(spec)
     if not yt: log("※ YouTube URL 이 아직 없어 영상 임베드 없이 발행합니다 (URL 을 넣고 다시 누르면 임베드됩니다)")
-    fid = publish_wp.featured_image(yt, [spec.get("label", "")[:12]], blog["slug"], au=au)    # 動画のサムネイルをアイキャッチに
-    link, action, status, slug = publish_wp.publish(content, blog["title"], blog["slug"], blog.get("excerpt", ""), yt, draft, au=au, featured=fid)
+    fid = publish_wp.featured_image(yt, [spec.get("label", "")[:12]], blog["slug"], au=au, site=site)    # 動画のサムネイルをアイキャッチに
+    link, action, status, slug = publish_wp.publish(content, blog["title"], blog["slug"], blog.get("excerpt", ""), yt, draft, site=site, au=au, featured=fid)
     log(f"블로그 {action} 완료 ({status}): {link}")
     sp = json.load(open(spec_path, encoding="utf-8"))          # 発行中に編集されていてもよいように読み直す
     sp.setdefault("blog", {}).update({"slug": slug or blog["slug"], "title": blog["title"], "url": link})
