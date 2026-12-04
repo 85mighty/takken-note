@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+<clipPath id="mag"><circle cx="1240" cy="430" r="215"/></clipPath>
+</defs>
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+<!-- soft ground -->
+<ellipse cx="680" cy="735" rx="300" ry="28" fill="#f3ece4" stroke="none"/>
+
+<!-- first aid box -->
+<g>
+<path d="M235,560 q0,-30 30,-30 h70 q30,0 30,30" fill="none" stroke-width="10"/>
+<path d="M235,560 q0,-30 30,-30 h70 q30,0 30,30" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="190" y="560" width="230" height="150" rx="22" fill="#fffaf5"/>
+<rect x="190" y="560" width="230" height="38" rx="18" fill="#ffd9dc"/>
+<path d="M283,615 h44 v28 h28 v40 h-28 v28 h-44 v-28 h-28 v-40 h28 z" transform="translate(0,-8) scale(1)" fill="#f7a1a8"/>
+</g>
+
+<!-- bandage icon top-left -->
+<g transform="translate(290,250) rotate(-30)">
+<rect x="-90" y="-30" width="180" height="60" rx="30" fill="#f6d7b4"/>
+<rect x="-30" y="-24" width="60" height="48" rx="8" fill="#fff3e6"/>
+<circle cx="-60" cy="-8" r="3" fill="#d9b28c" stroke="none"/>
+<circle cx="-60" cy="10" r="3" fill="#d9b28c" stroke="none"/>
+<circle cx="60" cy="-8" r="3" fill="#d9b28c" stroke="none"/>
+<circle cx="60" cy="10" r="3" fill="#d9b28c" stroke="none"/>
+</g>
+
+<!-- child: back arm -->
+<path d="M570,440 Q520,520 525,585" fill="none" stroke-width="40"/>
+<path d="M570,440 Q520,520 525,585" fill="none" stroke="#bfe3f5" stroke-width="32"/>
+<circle cx="525" cy="595" r="20" fill="#ffe2cc"/>
+
+<!-- flat leg -->
+<path d="M600,590 Q570,690 690,705" fill="none" stroke-width="62"/>
+<path d="M600,590 Q570,690 690,705" fill="none" stroke="#ffe2cc" stroke-width="54"/>
+<path d="M685,680 q55,-8 65,25 q-5,22 -65,25 z" fill="#ffffff"/>
+<path d="M700,712 q30,2 48,-4" fill="none" stroke="#a9d6c3" stroke-width="6"/>
+
+<!-- body -->
+<path d="M560,420 q60,-30 140,0 l10,140 h-160 z" fill="#bfe3f5"/>
+<path d="M600,415 q20,20 40,0" fill="none"/>
+<!-- shorts -->
+<path d="M550,545 h162 l8,55 q-40,18 -80,0 q-40,18 -95,0 z" fill="#fbe3a0"/>
+
+<!-- bent leg -->
+<path d="M670,575 L815,520 L848,690" fill="none" stroke-width="64"/>
+<path d="M670,575 L815,520 L848,690" fill="none" stroke="#ffe2cc" stroke-width="56"/>
+<path d="M650,550 l60,-20 l15,55 l-60,22 z" fill="#fbe3a0" stroke="none"/>
+<path d="M715,532 l14,52" fill="none"/>
+<!-- shoe -->
+<path d="M818,690 q40,-12 60,0 q45,8 40,30 h-100 q-10,-15 0,-30 z" fill="#ffffff"/>
+<path d="M822,705 h90" fill="none" stroke="#a9d6c3" stroke-width="6"/>
+<!-- scrape lines peeking -->
+<path d="M790,545 l14,-6 M786,556 l12,-5" fill="none" stroke="#e98a8a" stroke-width="4"/>
+
+<!-- front arm holding shin -->
+<path d="M690,440 Q745,520 790,610" fill="none" stroke-width="40"/>
+<path d="M690,440 Q745,520 790,610" fill="none" stroke="#bfe3f5" stroke-width="32"/>
+<circle cx="800" cy="618" r="21" fill="#ffe2cc"/>
+
+<!-- head -->
+<circle cx="620" cy="300" r="112" fill="#ffe2cc"/>
+<path d="M510,300 q-10,-125 110,-125 q120,0 112,125 q-25,-55 -70,-62 q-10,25 -40,30 q10,-20 0,-32 q-60,5 -112,64 z" fill="#a67b5b"/>
+<ellipse cx="575" cy="335" rx="20" ry="11" fill="#ffb6b9" stroke="none" opacity="0.8"/>
+<ellipse cx="668" cy="335" rx="20" ry="11" fill="#ffb6b9" stroke="none" opacity="0.8"/>
+<circle cx="588" cy="308" r="8" fill="#5a4636" stroke="none"/>
+<circle cx="652" cy="308" r="8" fill="#5a4636" stroke="none"/>
+<path d="M572,284 q14,-8 26,-6 M642,278 q12,-2 26,6" fill="none"/>
+<path d="M606,345 q14,10 28,0" fill="none"/>
+<path d="M670,318 q-8,14 0,20 q8,-6 0,-20 z" fill="#bfe7ff" stroke-width="3"/>
+
+<!-- connecting lines to magnifier -->
+<circle cx="815" cy="520" r="62" fill="none" stroke="#e8a4b0" stroke-dasharray="12 10"/>
+<path d="M870,488 L1048,330 M868,560 L1060,560" fill="none" stroke="#e8a4b0" stroke-dasharray="12 10"/>
+
+<!-- caregiver sleeve and hand -->
+<path d="M1020,300 L960,280 L888,410 L950,445 Z" fill="#c9e8d6"/>
+<path d="M888,410 l62,35 l-10,18 l-62,-35 z" fill="#ffffff"/>
+<!-- bandage on knee -->
+<g transform="translate(815,516) rotate(-20)">
+<rect x="-48" y="-19" width="96" height="38" rx="18" fill="#f6d7b4"/>
+<rect x="-15" y="-14" width="30" height="28" rx="6" fill="#fff3e6"/>
+</g>
+<!-- hand -->
+<path d="M880,425 q-30,10 -42,40 q-10,30 -4,48 q10,10 20,0 l6,-22 q2,30 12,36 q12,5 18,-6 l2,-26 q6,24 18,22 q12,-2 10,-16 l-4,-24 q20,10 26,-4 q2,-20 -20,-38 z" fill="#ffd8bd"/>
+<path d="M870,470 l-6,18 M890,478 l-2,20" fill="none" stroke-width="3"/>
+
+<!-- magnifier -->
+<circle cx="1240" cy="430" r="222" fill="#fff4f2"/>
+<g clip-path="url(#mag)">
+<rect x="1000" y="200" width="480" height="470" fill="#ffe8ea" stroke="none"/>
+<!-- skin layer with wound -->
+<path d="M1000,250 H1195 q20,70 45,70 q25,0 45,-70 H1480 V320 H1000 Z" fill="#ffd9c0" stroke="none"/>
+<path d="M1000,320 H1480" fill="none" stroke="#f0b9a6" stroke-width="3"/>
+<path d="M1195,250 q20,70 45,70 q25,0 45,-70" fill="#f6a3a8"/>
+<!-- bandage on top -->
+<rect x="1000" y="205" width="480" height="48" fill="#f6d7b4"/>
+<rect x="1150" y="212" width="180" height="40" rx="6" fill="#fff3e6"/>
+<!-- blood vessel -->
+<path d="M1000,580 Q1240,540 1480,590 V660 Q1240,610 1000,650 Z" fill="#ffc2c8"/>
+<ellipse cx="1060" cy="610" rx="18" ry="10" fill="#f28b95"/>
+<ellipse cx="1300" cy="600" rx="18" ry="10" fill="#f28b95"/>
+<ellipse cx="1420" cy="615" rx="18" ry="10" fill="#f28b95"/>
+</g>
+<circle cx="1240" cy="430" r="222" fill="none" stroke-width="6"/>
+<circle cx="1240" cy="430" r="232" fill="none" stroke="#e8a4b0" stroke-width="5"/>
+
+<!-- germs near wound -->
+<g fill="#c8e6a0">
+<path d="M1205,295 q-12,-18 8,-22 q14,-12 24,4 q16,4 8,20 q4,16 -16,14 q-14,6 -24,-16 z"/>
+<path d="M1262,300 q-10,-16 8,-20 q12,-10 22,4 q14,4 6,18 q2,14 -14,12 q-14,4 -22,-14 z"/>
+</g>
+<circle cx="1214" cy="290" r="2.5" fill="#5a4636" stroke="none"/>
+<circle cx="1230" cy="290" r="2.5" fill="#5a4636" stroke="none"/>
+<path d="M1217,302 q5,-4 10,0" fill="none" stroke-width="2.5"/>
+<circle cx="1270" cy="296" r="2.5" fill="#5a4636" stroke="none"/>
+<circle cx="1284" cy="296" r="2.5" fill="#5a4636" stroke="none"/>
+<path d="M1273,306 q4,-4 8,0" fill="none" stroke-width="2.5"/>
+
+<!-- arrows toward wound -->
+<path d="M1120,520 Q1150,430 1195,360" fill="none" stroke="#c7b3e6" stroke-width="5" stroke-dasharray="10 9"/>
+<path d="M1185,358 l12,-4 l2,13" fill="none" stroke="#c7b3e6" stroke-width="5"/>
+<path d="M1370,520 Q1330,430 1288,360" fill="none" stroke="#c7b3e6" stroke-width="5" stroke-dasharray="10 9"/>
+<path d="M1284,370 l2,-13 l12,4" fill="none" stroke="#c7b3e6" stroke-width="5"/>
+
+<!-- white blood cells -->
+<g id="wbc">
+<circle cx="1240" cy="395" r="34" fill="#ffffff"/>
+<path d="M1222,380 q8,-10 18,-2 q10,-8 18,2" fill="none" stroke="#c7b3e6" stroke-width="6"/>
+<circle cx="1229" cy="398" r="4" fill="#5a4636" stroke="none"/>
+<circle cx="1251" cy="398" r="4" fill="#5a4636" stroke="none"/>
+<path d="M1233,410 q7,6 14,0" fill="none" stroke-width="3"/>
+<ellipse cx="1220" cy="408" rx="6" ry="4" fill="#ffc1c8" stroke="none"/>
+<ellipse cx="1260" cy="408" rx="6" ry="4" fill="#ffc1c8" stroke="none"/>
+</g>
+<use href="#wbc" transform="translate(-90,95)"/>
+<use href="#wbc" transform="translate(80,100)"/>
+<use href="#wbc" transform="translate(-150,180)"/>
+<use href="#wbc" transform="translate(140,175)"/>
+
+<!-- heart & sparkles -->
+<path d="M1460,190 q-20,-28 -42,-8 q-18,20 42,58 q60,-38 42,-58 q-22,-20 -42,8 z" fill="#ffc1c8"/>
+<path d="M1010,180 l8,-20 l8,20 l20,8 l-20,8 l-8,20 l-8,-20 l-20,-8 z" fill="#fff0a8"/>
+<path d="M440,170 l6,-15 l6,15 l15,6 l-15,6 l-6,15 l-6,-15 l-15,-6 z" fill="#c9e8d6"/>
+<path d="M1450,690 l6,-15 l6,15 l15,6 l-15,6 l-6,15 l-6,-15 l-15,-6 z" fill="#c7b3e6"/>
+</g>
+</svg>
