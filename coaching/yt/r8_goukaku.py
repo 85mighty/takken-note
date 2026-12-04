@@ -500,7 +500,9 @@ def slide_key(title, sub, body, speech):
         sig = subs.signature(subs.load_style(V.SUB_STYLE))
     except Exception:
         sig = ""
-    return hashlib.md5(repr((title, sub, body, speech, V.HIGHLIGHT, CSS, sig, RENDER_VER)).encode()).hexdigest()
+    src = (title, sub, body, speech, V.HIGHLIGHT, CSS, sig, RENDER_VER)
+    if getattr(V, "TTS_ENGINE", "google") != "google": src += (V.VOICE,)                 # Google 以外の声なら、声もキーに入れる（声を変えたら作り直す。Google の動画のキーは今までどおり）
+    return hashlib.md5(repr(src).encode()).hexdigest()
 
 def cached_tts(ssml, mp3, rate=1.0):
     """読み上げ文が同じなら前に作った音声と時刻を使う（描き直しのたびに TTS 料金がかからない）"""

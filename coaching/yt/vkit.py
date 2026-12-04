@@ -64,7 +64,8 @@ def set_voice(cfg=None):
         except Exception: cfg = {}
     if (cfg or {}).get("engine") == "eleven":
         TTS_ENGINE, ELEVEN = "eleven", dict(cfg)
-        VOICE = f"eleven:{cfg['voice_id']}:{cfg.get('model', 'eleven_multilingual_v2')}:{cfg.get('speed', 1.0)}"
+        import yomi
+        VOICE = f"eleven:{cfg['voice_id']}:{cfg.get('model', 'eleven_multilingual_v2')}:{cfg.get('speed', 1.0)}:y{yomi.VERSION}"   # 読みの変換を直したら yomi.VERSION を上げる → 作り直し
     else:
         TTS_ENGINE, ELEVEN = "google", {}
         VOICE = (cfg or {}).get("name") or "ja-JP-Neural2-D"
@@ -83,19 +84,21 @@ def eleven_key():
                     if v: return v
     return ""
 
-def ssml_to_plain(ssml):
-    """SSML（<mark>・<break>）→ 読み上げる文と、各 mark の文字位置。<break> は改行にする（ElevenLabs は改行で間をとる）"""
+def ssml_to_plain(ssml, conv=lambda x: x):
+    """SSML（<mark>・<break>）→ 読み上げる文と、各 mark の文字位置。<break> は改行にする（ElevenLabs は改行で間をとる）。
+    conv = 文の部分にかける変換（数字の読みをひらがなにする yomi.yomi）。mark の位置は変換後の文で数える"""
     text, marks = "", {}
     for m in re.finditer(r'<mark name="([^"]+)"\s*/>|<break[^>]*/>|<[^>]+>|([^<]+)', ssml):
         if m.group(1): marks[m.group(1)] = len(text)
-        elif m.group(2): text += html.unescape(m.group(2))
+        elif m.group(2): text += conv(html.unescape(m.group(2)))
         elif m.group(0).startswith("<break"): text += "\n"
     return text, marks
 
 def tts_eleven(text_or_ssml, mp3, ssml=False, rate=1.0):
     key = eleven_key()
     if not key: sys.exit("ElevenLabs の API キーがありません（~/takken-note/.eleven_api_key か seido-tube の .env の ELEVENLABS_API_KEY）")
-    text, marks = ssml_to_plain(text_or_ssml) if ssml else (html.unescape(text_or_ssml), {})
+    import yomi
+    text, marks = ssml_to_plain(text_or_ssml, yomi.yomi) if ssml else (yomi.yomi(html.unescape(text_or_ssml)), {})
     body = {"text": text, "model_id": ELEVEN.get("model", "eleven_multilingual_v2"),
             "voice_settings": {"stability": ELEVEN.get("stability", 0.5), "similarity_boost": ELEVEN.get("similarity_boost", 0.75),
                                "speed": round(float(ELEVEN.get("speed", 1.0)) * rate, 3)}}
