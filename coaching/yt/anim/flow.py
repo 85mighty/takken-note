@@ -7,7 +7,7 @@ import math
 from PIL import Image, ImageDraw
 from anim.engine import SS, Stage, clamp, font, lerp, rgb, sg, text_sprite, vgrad
 
-VERSION = 1
+VERSION = 2
 BG_RGB = (15, 30, 61)
 COLS = ("#4f8ef7", "#2fbf71", "#ff9f43", "#ff5c7a", "#b58cff", "#2ec4d6", "#e8b923", "#f78fb3")
 T_INTRO, T_STEP, T_SUM = 2.5, 3.5, 5.0
@@ -73,7 +73,7 @@ class Scene:
                 if r == 1: c = per - 1 - c                                         # 2段目は右から左へ（へびの形）
                 boxes.append((60 + c * (cw + gap), y0 + r * (ch + 80), cw, ch))
         else:
-            gap = 26; ch = min(150, (dh - 40 - (n - 1) * gap) / n); y0 = (dh - n * ch - (n - 1) * gap) / 2
+            gap = 26 if n <= 5 else 20; ch = min(150, (dh - 40 - (n - 1) * gap) / n); y0 = (dh - n * ch - (n - 1) * gap) / 2
             for i in range(n): boxes.append((40, y0 + i * (ch + gap), 1000, ch))
         self.boxes = boxes
         self.base = base
@@ -85,8 +85,8 @@ class Scene:
                 tl, tp = fit(it.get("t", ""), 64, 44, cw - 50, 2)
                 dl, dp = fit(it.get("d", ""), 40, 30, cw - 50, 3) if it.get("d") else ([], 0)
             else:
-                tl, tp = fit(it.get("t", ""), 50, 38, cw - 150, 1)
-                dl, dp = fit(it.get("d", ""), 34, 26, cw - 150, 1) if it.get("d") else ([], 0)
+                tl, tp = fit(it.get("t", ""), 50 if ch >= 125 else 46, 38, cw - 150, 1)
+                dl, dp = fit(it.get("d", ""), 40, 28, cw - 150, 1) if it.get("d") else ([], 0)      # 説明も 40px（年配の人にも読める大きさ）
             self.cards.append(dict(col=col, t=[text_sprite(s, tp * k, "#ffffff") for s in tl], tp=tp,
                                    td=[text_sprite(s, tp * k, "#9fb2e0") for s in tl],
                                    d=[text_sprite(s, dp * k, "#e3ecff", bold=False) for s in dl], dp=dp,
@@ -149,9 +149,9 @@ class Scene:
             else:
                 st.dot(x + 64, y + h / 2, 38, c["col"] if L > 0.01 else "#3b5391", a0)
                 self.T(c["num"], x + 64, y + h / 2 + 14, a0, "center")
-                tx = x + 130; ty = y + h / 2 + (c["tp"] * 0.35 if not c["d"] else -4)
+                tx = x + 130; ty = y + h / 2 + (c["tp"] * 0.35 if not c["d"] else -8)
                 self.T(c["t"][0] if L > 0.5 else c["td"][0], tx, ty, a0)
-                if c["d"]: self.T(c["d"][0], tx, ty + c["dp"] * 1.35, L)
+                if c["d"]: self.T(c["d"][0], tx, ty + c["dp"] * 1.3, L)
         for i, j in pairs:                                                         # 光の粒（前のカードから流れてくる）
             p, q = self._edge(i, j)
             if not summ:
