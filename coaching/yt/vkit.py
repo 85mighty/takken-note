@@ -47,8 +47,81 @@ def fix_read(s):
     for a, b in READ: s = s.replace(a, b)
     return s
 
+# ---------------- 声の切り替え（Google / ElevenLabs） ----------------
+# voice.json（リポジトリ）が既定。spec の "voice" で動画ごとに上書きできる:
+#   {"engine": "eleven", "voice_id": "...", "model": "eleven_multilingual_v2", "speed": 1.0}   … ElevenLabs（自分の声など）
+#   {"engine": "google", "name": "ja-JP-Neural2-D"}                                              … Google（従来）
+# ElevenLabs の API キーは git に入れない: 環境変数 ELEVEN_API_KEY / ELEVENLABS_API_KEY、~/takken-note/.eleven_api_key、
+#   または同じ VPS の seido-tube の .env（ELEVENLABS_API_KEY）
+TTS_ENGINE, ELEVEN = "google", {}
+VOICE_JSON = os.path.join(HERE, "voice.json")
+
+def set_voice(cfg=None):
+    """声を決める。cfg がなければ voice.json。VOICE は TTS のキャッシュのキーにも入るので、声を変えると作り直しになる"""
+    global VOICE, TTS_ENGINE, ELEVEN
+    if cfg is None:
+        try: cfg = json.load(open(VOICE_JSON, encoding="utf-8"))
+        except Exception: cfg = {}
+    if (cfg or {}).get("engine") == "eleven":
+        TTS_ENGINE, ELEVEN = "eleven", dict(cfg)
+        VOICE = f"eleven:{cfg['voice_id']}:{cfg.get('model', 'eleven_multilingual_v2')}:{cfg.get('speed', 1.0)}"
+    else:
+        TTS_ENGINE, ELEVEN = "google", {}
+        VOICE = (cfg or {}).get("name") or "ja-JP-Neural2-D"
+    return VOICE
+
+def eleven_key():
+    for n in ("ELEVEN_API_KEY", "ELEVENLABS_API_KEY", "XI_API_KEY"):
+        if os.environ.get(n, "").strip(): return os.environ[n].strip()
+    for p in (os.path.join(os.path.dirname(os.path.dirname(HERE)), ".eleven_api_key"), os.path.expanduser("~/.eleven_api_key")):
+        if os.path.exists(p) and open(p, encoding="utf-8").read().strip(): return open(p, encoding="utf-8").read().strip()
+    for envf in ("/root/seido-tube/.env", os.path.expanduser("~/seido-tube/.env")):
+        if os.path.exists(envf):
+            for ln in open(envf, encoding="utf-8"):
+                if ln.startswith("ELEVENLABS_API_KEY="):
+                    v = ln.split("=", 1)[1].strip().strip('"').strip("'")
+                    if v: return v
+    return ""
+
+def ssml_to_plain(ssml):
+    """SSML（<mark>・<break>）→ 読み上げる文と、各 mark の文字位置。<break> は改行にする（ElevenLabs は改行で間をとる）"""
+    text, marks = "", {}
+    for m in re.finditer(r'<mark name="([^"]+)"\s*/>|<break[^>]*/>|<[^>]+>|([^<]+)', ssml):
+        if m.group(1): marks[m.group(1)] = len(text)
+        elif m.group(2): text += html.unescape(m.group(2))
+        elif m.group(0).startswith("<break"): text += "\n"
+    return text, marks
+
+def tts_eleven(text_or_ssml, mp3, ssml=False, rate=1.0):
+    key = eleven_key()
+    if not key: sys.exit("ElevenLabs の API キーがありません（~/takken-note/.eleven_api_key か seido-tube の .env の ELEVENLABS_API_KEY）")
+    text, marks = ssml_to_plain(text_or_ssml) if ssml else (html.unescape(text_or_ssml), {})
+    body = {"text": text, "model_id": ELEVEN.get("model", "eleven_multilingual_v2"),
+            "voice_settings": {"stability": ELEVEN.get("stability", 0.5), "similarity_boost": ELEVEN.get("similarity_boost", 0.75),
+                               "speed": round(float(ELEVEN.get("speed", 1.0)) * rate, 3)}}
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN['voice_id']}/with-timestamps?output_format=mp3_44100_128"
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": key})
+            with urllib.request.urlopen(req, timeout=300) as r: res = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "replace")[:400]
+            if attempt == 3 or e.code in (400, 401, 403, 422): sys.exit(f"ElevenLabs error {e.code}: {msg}")
+            time.sleep(10 * (attempt + 1))
+    open(mp3, "wb").write(base64.b64decode(res["audio_base64"]))
+    al = res.get("alignment") or {}
+    starts, chars = al.get("character_start_times_seconds") or [], al.get("characters") or []
+    if not starts: return {}
+    n, L = len(text), len(starts)
+    def at(i):                                                                 # 文字位置 → 時刻（文字数が合わないときは比例で）
+        j = i if L == n else int(round(i * L / max(1, n)))
+        return float(starts[min(max(0, j), L - 1)])
+    return {name: at(i) for name, i in marks.items()}
+
 def tts(text_or_ssml, mp3, ssml=False, rate=1.0):
     text_or_ssml = fix_read(text_or_ssml)
+    if TTS_ENGINE == "eleven": return tts_eleven(text_or_ssml, mp3, ssml, rate)
     inp = {"ssml": text_or_ssml} if ssml else {"text": text_or_ssml}
     body = json.dumps({"input": inp, "voice": {"languageCode": "ja-JP", "name": VOICE},
                        "audioConfig": {"audioEncoding": "MP3", "speakingRate": rate, "sampleRateHertz": 24000},
