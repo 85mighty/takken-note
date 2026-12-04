@@ -65,7 +65,8 @@ def set_voice(cfg=None):
     if (cfg or {}).get("engine") == "eleven":
         TTS_ENGINE, ELEVEN = "eleven", dict(cfg)
         import yomi
-        VOICE = f"eleven:{cfg['voice_id']}:{cfg.get('model', 'eleven_multilingual_v2')}:{cfg.get('speed', 1.0)}:y{yomi.VERSION}"   # 読みの変換を直したら yomi.VERSION を上げる → 作り直し
+        VOICE = (f"eleven:{cfg['voice_id']}:{cfg.get('model', 'eleven_multilingual_v2')}:{cfg.get('speed', 1.0)}"
+                 f":s{cfg.get('stability', 0.5)}:t{cfg.get('style', 0.0)}:b{cfg.get('similarity_boost', 0.75)}:y{yomi.VERSION}")   # 読みの変換を直したら yomi.VERSION を上げる → 作り直し
     else:
         TTS_ENGINE, ELEVEN = "google", {}
         VOICE = (cfg or {}).get("name") or "ja-JP-Neural2-D"
@@ -101,6 +102,7 @@ def tts_eleven(text_or_ssml, mp3, ssml=False, rate=1.0):
     text, marks = ssml_to_plain(text_or_ssml, yomi.yomi) if ssml else (yomi.yomi(html.unescape(text_or_ssml)), {})
     body = {"text": text, "model_id": ELEVEN.get("model", "eleven_multilingual_v2"),
             "voice_settings": {"stability": ELEVEN.get("stability", 0.5), "similarity_boost": ELEVEN.get("similarity_boost", 0.75),
+                               "style": ELEVEN.get("style", 0.0), "use_speaker_boost": bool(ELEVEN.get("speaker_boost", True)),
                                "speed": round(float(ELEVEN.get("speed", 1.0)) * rate, 3)}}
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN['voice_id']}/with-timestamps?output_format=mp3_44100_128"
     for attempt in range(4):
