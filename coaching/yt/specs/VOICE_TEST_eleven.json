@@ -2,7 +2,7 @@
  "name": "VOICE_TEST_eleven",
  "outdir": "voice_test_eleven",
  "label": "【確認用】ElevenLabs の声（ユーザーの声）テスト",
- "status": "script",
+ "status": "voiced",
  "topic": "ElevenLabs の声で読み上げたときの、読み間違い・字幕のずれ・聞きやすさを確かめる確認用の動画（公開しない）",
  "created_at": "2026-12-04 11:30",
  "related": [],
