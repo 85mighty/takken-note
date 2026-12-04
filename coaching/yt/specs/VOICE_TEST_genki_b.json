@@ -2,7 +2,7 @@
  "name": "VOICE_TEST_genki_b",
  "outdir": "voice_test_genki_b",
  "label": "【確認用】ElevenLabs 声テスト（もっと元気）",
- "status": "script",
+ "status": "voiced",
  "topic": "ElevenLabs の声で読み上げたときの、読み間違い・字幕のずれ・聞きやすさを確かめる確認用の動画（公開しない）",
  "created_at": "2026-12-04 11:30",
  "related": [],
