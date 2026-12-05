@@ -8,9 +8,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "教育訓練給付金｜資格の受講料が戻る3つのコース（一般・特定一般・専門実践）",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_001_kyouiku_kyufu",
+   "short": "SHORT_CHUKO_001",
+   "date": "2026-12-05"
   },
   {
    "no": 2,
