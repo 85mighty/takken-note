@@ -125,14 +125,32 @@
  },
  "blog": {
   "site": "seido",
-  "embed_only": true,
   "slug": "sanninme-hoikuryo-muryo",
   "also": [
-   "tashisetai-hoikuryo-muryo-daisanshi-joken"
+   {
+    "slug": "tashisetai-hoikuryo-muryo-daisanshi-joken",
+    "notice": "【2026年12月5日 追記】0〜2歳児クラスの保育料は、国の制度として「第2子は半額・第3子以降は無料」です。数え方は、保育所などを利用している、いちばん上の子が第1子（年収360万円未満に当たる世帯は、上の子の年齢を問いません）。3〜5歳児クラスは、すべての世帯で利用料が無料です。国のルールと数え方の例は、<a href=\"https://seido-note.com/sanninme-hoikuryo-muryo/\">3人目の保育料は無料になる？の記事</a>にまとめました。"
+   },
+   {
+    "slug": "sapporo-hoikuryo-mushoka-daisanshi",
+    "notice": "【2026年12月5日 追記】0〜2歳児クラスの保育料は、国の制度として「第2子は半額・第3子以降は無料」です。数え方は、保育所などを利用している、いちばん上の子が第1子（年収360万円未満に当たる世帯は、上の子の年齢を問いません）。3〜5歳児クラスは、すべての世帯で利用料が無料です。国のルールと数え方の例は、<a href=\"https://seido-note.com/sanninme-hoikuryo-muryo/\">3人目の保育料は無料になる？の記事</a>にまとめました。 札幌市の独自の制度（対象・開始時期）は、札幌市の公式ページでご確認ください。"
+   }
   ],
   "url": "https://seido-note.com/sanninme-hoikuryo-muryo/",
   "title": "3人目の保育料は無料になる？条件と数え方",
-  "excerpt": "3人目（第3子）の保育料が無料になる条件を、こども家庭庁の公表内容で整理。3〜5歳は全員無料、0〜2歳は第2子半額・第3子以降無料。きょうだいの数え方、無料にならない費用、自治体の独自制度を解説しました。"
+  "excerpt": "3人目（第3子）の保育料が無料になる条件を、こども家庭庁の公表内容で整理。3〜5歳は全員無料、0〜2歳は第2子半額・第3子以降無料。きょうだいの数え方、無料にならない費用、自治体の独自制度を解説しました。",
+  "rewrite": true,
+  "note": "※ この記事は2026年12月5日に、こども家庭庁の公表内容をもとに全面的に書き直しました。0〜2歳児クラスの「第2子半額・第3子以降無料」は、国の制度です。",
+  "sources": [
+   [
+    "こども家庭庁「幼児教育・保育の無償化」",
+    "https://www.cfa.go.jp/policies/kokoseido/mushouka"
+   ],
+   [
+    "こども家庭庁「幼児教育・保育の無償化 概要」",
+    "https://www.cfa.go.jp/policies/kokoseido/mushouka/gaiyou"
+   ]
+  ]
  },
  "thumb": {
   "lines": [

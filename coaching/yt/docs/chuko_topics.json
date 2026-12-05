@@ -465,6 +465,28 @@
    "spec": "CHUKO_046_sanninme_hoikuryo",
    "short": "SHORT_CHUKO_046",
    "date": "2026-12-05"
+  },
+  {
+   "no": 47,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "通学定期券の買い方・学割（seido-note の記事の動画版・記事の本文も書き直す）",
+   "status": "done",
+   "spec": "CHUKO_047_tsugaku_teiki",
+   "short": "SHORT_CHUKO_047",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 48,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "就学援助とは（seido-note の記事の動画版・記事の本文も書き直す）",
+   "status": "done",
+   "spec": "CHUKO_048_shugaku_enjo",
+   "short": "SHORT_CHUKO_048",
+   "date": "2026-12-05"
   }
  ]
 }

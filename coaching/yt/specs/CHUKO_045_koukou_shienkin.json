@@ -140,11 +140,26 @@
  },
  "blog": {
   "site": "seido",
-  "embed_only": true,
   "slug": "koutougakkou-shugaku-shienkin-shinsei-itsu",
   "url": "https://seido-note.com/koutougakkou-shugaku-shienkin-shinsei-itsu/",
   "title": "高等学校等就学支援金はいつ申請？時期と流れを解説",
-  "excerpt": "高校の授業料を支援する高等学校等就学支援金（高校無償化）。令和8年4月から所得制限なし。いつ・誰が・どこに申請するのか、上限額、申請の流れ、注意点を、文部科学省の公表内容で整理しました。"
+  "excerpt": "高校の授業料を支援する高等学校等就学支援金（高校無償化）。令和8年4月から所得制限なし。いつ・誰が・どこに申請するのか、上限額、申請の流れ、注意点を、文部科学省の公表内容で整理しました。",
+  "rewrite": true,
+  "note": "※ この記事は2026年12月5日に、文部科学省の公表内容（令和8年度の制度）をもとに全面的に書き直しました。令和8年4月から、就学支援金の所得制限はなくなっています。",
+  "sources": [
+   [
+    "文部科学省「高校生等への修学支援」",
+    "https://www.mext.go.jp/a_menu/shotou/mushouka/index.htm"
+   ],
+   [
+    "文部科学省「就学支援金制度に関するQ&A」",
+    "https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm"
+   ],
+   [
+    "e-Shien（オンライン申請）の案内",
+    "https://www.mext.go.jp/a_menu/shotou/mushouka/01753.html"
+   ]
+  ]
  },
  "thumb": {
   "lines": [

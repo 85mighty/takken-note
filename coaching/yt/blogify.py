@@ -21,9 +21,16 @@ TD = {"hi": "background:#ffe8e4;font-weight:bold;", "lo": "background:#e8f0ff;",
 def _p(text):
     return f"<!-- wp:paragraph -->\n<p>{text}</p>\n<!-- /wp:paragraph -->"
 
-def _speech_paras(speech):
-    """読み上げ文を 2〜3文ずつの段落に"""
-    sents = [s for s in re.split(r"(?<=。)", (speech or "").replace("【", "").replace("】", "")) if s.strip()]
+SEIDO_DROP = re.compile(r"こんにちは、NIPPONリアルです。|[^。]*チャンネル登録[^。]*。|(?:ご覧いただき、)?ありがとうございました。|受験される皆さん、応援しています。|[^。]*概要欄[^。]*。|[^。]*本編で[^。]*。")
+SEIDO_WORDS = (("このチャンネルの", "当サイトの"), ("このチャンネルで", "当サイトで"), ("この動画", "この記事"), ("今日は、", "この記事では、"))
+
+def _speech_paras(speech, plain=False):
+    """読み上げ文を 2〜3文ずつの段落に。plain（seido-note.com）= 動画のあいさつ・チャンネルの案内を外し、記事のことばに直す"""
+    t = (speech or "").replace("【", "").replace("】", "")
+    if plain:
+        t = SEIDO_DROP.sub("", t)
+        for x, y in SEIDO_WORDS: t = t.replace(x, y)
+    sents = [s for s in re.split(r"(?<=。)", t) if s.strip()]
     out, cur = [], ""
     for s in sents:
         cur += s
@@ -83,6 +90,32 @@ def _convert(body):
     b = re.sub(r"\s*\n\s*", "\n", b)
     return f"<!-- wp:html -->\n{b.strip()}\n<!-- /wp:html -->" if b.strip() else ""
 
+def _plain_table(inner):
+    rows = re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", inner); head, body = "", []
+    for ri, row in enumerate(rows):
+        cells = re.findall(r"<t([hd])[^>]*>([\s\S]*?)</t[hd]>", row)
+        fix = lambda t: re.sub(r"<(/?)b>", r"<\1strong>", t).strip()
+        if ri == 0 and all(k == "h" for k, _t in cells): head = "<thead><tr>" + "".join(f"<th>{fix(t)}</th>" for _k, t in cells) + "</tr></thead>"
+        else: body.append("<tr>" + "".join(f"<td>{fix(t)}</td>" for _k, t in cells) + "</tr>")
+    return f"<!-- wp:table -->\n<figure class=\"wp-block-table\"><table>{head}<tbody>{''.join(body)}</tbody></table></figure>\n<!-- /wp:table -->"
+
+def _convert_plain(body):
+    """tk-* の CSS がないサイト（seido-note.com）用: 表は WordPress の表ブロック、要点は太字の段落、アニメーションのスライドは番号つきの一覧に"""
+    b = body or ""; out = []
+    m = re.search(r"data-json='([^']+)'", b)
+    if "class='anim" in b and m:
+        try: items = json.loads(html.unescape(m.group(1))).get("items") or []
+        except Exception: items = []
+        li = []
+        for it in items:
+            if it.get("t"): li.append(f"<li><strong>{html.escape(it['t'])}</strong>" + (f"：{html.escape(it['d'])}" if it.get("d") else "") + "</li>")
+            elif it.get("w"): li.append(f"<li>{html.escape(' ＋ '.join(str(x) + 'mm' for x in it['w']))} → <strong>{html.escape(str(it.get('a', '')))}</strong></li>")
+        return ("<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\">\n" + "\n".join(li) + "\n</ol>\n<!-- /wp:list -->") if li else ""
+    for mm in re.finditer(r"<table>([\s\S]*?)</table>|<div class='key'>([\s\S]*?)</div>", b):
+        if mm.group(1) is not None: out.append(_plain_table(mm.group(1)))
+        elif "概要欄" not in mm.group(2): out.append(_p("<strong>ポイント：</strong>" + re.sub(r"<(/?)b>", r"<\1strong>", mm.group(2).strip())))
+    return "\n\n".join(out)
+
 def _raster(path):
     """SVG のイラストは PNG にしてから上げる (WordPress は SVG を受け付けないことが多い)"""
     if not path.endswith(".svg"): return path
@@ -109,8 +142,9 @@ def build(spec, image_url=None):
     if seido:                                                  # seido-note.com: 記事のいちばん上に動画を置く
         parts.append(_p("この記事の内容は、動画でも解説しています。"))
         parts.append("<!--YOUTUBE_EMBED-->")
+        if blog.get("note"): parts.append(_p(html.escape(blog["note"])))          # blog.note = 更新日・出典の一言
     if slides and not slides[0].get("title"):                 # 表紙の読み上げを導入に
-        parts += _speech_paras(slides[0].get("speech", "")); slides = slides[1:]
+        parts += _speech_paras(slides[0].get("speech", ""), seido); slides = slides[1:]
     if not seido:
         parts.append(_p("動画でも解説しています。"))
         parts.append("<!--YOUTUBE_EMBED-->")
@@ -124,9 +158,12 @@ def build(spec, image_url=None):
                 parts.append(f"<!-- wp:image {{\"align\":\"center\",\"width\":\"420px\"}} -->\n<figure class=\"wp-block-image aligncenter is-resized\"><img src=\"{u}\" alt=\"\" style=\"width:420px\"/></figure>\n<!-- /wp:image -->")
             except Exception as e:
                 print("  일러스트를 올리지 못했습니다:", e, flush=True)
-        c = _convert(_web_imgs(s.get("body", ""), image_url))
+        c = _convert_plain(s.get("body", "")) if seido else _convert(_web_imgs(s.get("body", ""), image_url))
         if c: parts.append(c)
-        parts += _speech_paras(s.get("speech", ""))
+        parts += _speech_paras(s.get("speech", ""), seido)
+    if blog.get("sources"):                                    # blog.sources = [["名前", "URL"], …] 公式ページへのリンク
+        parts.append("<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">参考（公式ページ）</h2>\n<!-- /wp:heading -->")
+        parts.append("<!-- wp:list -->\n<ul class=\"wp-block-list\">\n" + "\n".join(f"<li><a href=\"{u}\" target=\"_blank\" rel=\"noopener\">{html.escape(n)}</a></li>" for n, u in blog["sources"]) + "\n</ul>\n<!-- /wp:list -->")
     parts.append("<!--YOUTUBE_LINK-->")
     rel = []
     for k in spec.get("related") or []:
@@ -151,29 +188,43 @@ def save_html(spec, content):
     open(p, "w", encoding="utf-8").write(content)
     return p
 
-def embed_only(spec, spec_path, log=print):
-    """blog.embed_only = true: すでにある記事（blog.slug）の本文は書きかえず、いちばん上に動画だけを入れる。
-    検索から読まれている記事を上書きしないため。入れる前の本文は out/_blog_backup/ に残す"""
+def update_existing(spec, spec_path, log=print):
+    """すでにある記事（blog.slug）を扱う。新しい記事は作らない。題・抜粋・アイキャッチ・カテゴリーは変えない。
+    blog.embed_only = true … 本文は書きかえず、いちばん上に動画だけを入れる（YouTube URL が要る）
+    blog.rewrite = true    … 本文を、この spec のスライドから作った記事に書きかえる（URL があれば動画も入る。なければ動画なしで先に直せる）
+    blog.also = ["スラッグ", {"slug": "…", "notice": "先頭に入れるお知らせ（HTML 可）"}] … ほかの記事にも動画（とお知らせ）を入れる
+    書きかえる前の本文は、いつも out/_blog_backup/ に残す"""
     import publish_wp, registry, time, urllib.parse
     blog = spec["blog"]; skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey); au = publish_wp.auth(skey)
-    yt = youtube_url(spec)
-    if not yt: sys.exit("YouTube URL がまだありません。スタジオで URL を入れてから、もう一度「ブログ発行」を押してください（この記事は動画の埋め込みだけを行います）")
-    vid = re.search(r"(?:youtu\.be/|v=|shorts/)([\w-]{6,})", yt); vid = vid.group(1) if vid else yt
-    post = None
-    for slug in [blog["slug"]] + list(blog.get("also") or []):                      # blog.also = 同じ動画を入れる、ほかの記事のスラッグ
-        found = publish_wp.call(site, "posts?" + urllib.parse.urlencode({"slug": slug, "status": "publish,draft,pending,future,private", "context": "edit"}), au)
-        if not found:
-            if slug == blog["slug"]: sys.exit(f"記事が見つかりません: {site}/{slug}/")
-            log(f"※ 記事が見つかりません（飛ばします）: {site}/{slug}/"); continue
-        p = found[0]; raw = (p.get("content") or {}).get("raw") or ""
-        if post is None: post = p
-        if vid in raw:
-            log(f"この記事にはもう動画が入っています（本文は変えていません）: {p['link']}"); continue
-        bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "_blog_backup"); os.makedirs(bdir, exist_ok=True)
-        open(os.path.join(bdir, f"{slug}-{time.strftime('%Y%m%d-%H%M%S')}.html"), "w", encoding="utf-8").write(raw)
-        head = _p("この記事の内容は、動画でも解説しています。") + "\n\n" + publish_wp.youtube_embed(yt) + "\n\n"
-        publish_wp.call(site, f"posts/{p['id']}", au, "POST", {"content": head + raw})
-        log(f"記事の先頭に動画を入れました（本文はそのまま）: {p['link']}")
+    yt = youtube_url(spec); rewrite = bool(blog.get("rewrite"))
+    if not yt and not rewrite and not any(isinstance(x, dict) and x.get("notice") for x in blog.get("also") or []):
+        sys.exit("YouTube URL がまだありません。スタジオで URL を入れてから、もう一度「ブログ発行」を押してください（この記事は動画の埋め込みだけを行います）")
+    vid = re.search(r"(?:youtu\.be/|v=|shorts/)([\w-]{6,})", yt) if yt else None; vid = vid.group(1) if vid else (yt or None)
+    bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "_blog_backup")
+    def find(slug): return publish_wp.call(site, "posts?" + urllib.parse.urlencode({"slug": slug, "status": "publish,draft,pending,future,private", "context": "edit"}), au)
+    def save(p, slug, content, what):
+        os.makedirs(bdir, exist_ok=True)
+        open(os.path.join(bdir, f"{slug}-{time.strftime('%Y%m%d-%H%M%S')}.html"), "w", encoding="utf-8").write((p.get("content") or {}).get("raw") or "")
+        publish_wp.call(site, f"posts/{p['id']}", au, "POST", {"content": content}); log(f"{what}: {p['link']}")
+    found = find(blog["slug"])
+    if not found: sys.exit(f"記事が見つかりません: {site}/{blog['slug']}/")
+    post = found[0]; raw = (post.get("content") or {}).get("raw") or ""
+    if rewrite:
+        content = publish_wp.fill_youtube(build(spec, image_url=lambda p: publish_wp.upload_media(p, site=site, au=au)), yt)
+        save_html(spec, content)
+        if content.strip() == raw.strip(): log(f"本文は同じです（変えていません）: {post['link']}")
+        else: save(post, blog["slug"], content, "本文を書きかえました" + ("（動画つき）" if yt else "（動画はまだ。URL を入れてもう一度押すと入ります）"))
+    elif vid and vid in raw: log(f"この記事にはもう動画が入っています（本文は変えていません）: {post['link']}")
+    elif vid: save(post, blog["slug"], _p("この記事の内容は、動画でも解説しています。") + "\n\n" + publish_wp.youtube_embed(yt) + "\n\n" + raw, "記事の先頭に動画を入れました（本文はそのまま）")
+    for x in blog.get("also") or []:
+        slug, notice = (x.get("slug"), x.get("notice")) if isinstance(x, dict) else (x, None)
+        f2 = find(slug)
+        if not f2: log(f"※ 記事が見つかりません（飛ばします）: {site}/{slug}/"); continue
+        p2 = f2[0]; r2 = (p2.get("content") or {}).get("raw") or ""; head = []; mark = f"<!-- seido-note:notice:{spec['name']} -->"
+        if vid and vid not in r2: head += [_p("この記事の内容は、動画でも解説しています。"), publish_wp.youtube_embed(yt)]
+        if notice and mark not in r2: head.append(mark + "\n" + _p(notice))
+        if head: save(p2, slug, "\n\n".join(head) + "\n\n" + r2, "記事の先頭に" + ("動画" if vid and vid not in r2 else "") + ("お知らせ" if notice and mark not in r2 else "") + "を入れました（本文はそのまま）")
+        else: log(f"この記事はもう対応ずみです（変えていません）: {p2['link']}")
     sp = json.load(open(spec_path, encoding="utf-8")); sp.setdefault("blog", {}).update({"url": post["link"]})
     order = ["topic", "script", "draft", "voiced", "uploaded", "blogged"]
     if post.get("status") == "publish" and order.index(sp.get("status", "script")) < order.index("blogged"): sp["status"] = "blogged"
@@ -186,7 +237,7 @@ def publish(spec_path, draft=False, log=print):
     import publish_wp, registry
     spec = json.load(open(spec_path, encoding="utf-8"))
     blog = spec.setdefault("blog", {})
-    if blog.get("embed_only"): return embed_only(spec, spec_path, log)
+    if blog.get("embed_only") or blog.get("rewrite"): return update_existing(spec, spec_path, log)
     if not blog.get("slug"): blog["slug"] = spec["name"].lower().replace("_", "-")
     if not blog.get("title"): blog["title"] = (spec.get("youtube") or {}).get("title") or spec.get("label", "")
     skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey)          # blog.site = "seido" → seido-note.com
