@@ -443,6 +443,17 @@
    "status": "todo",
    "spec": "",
    "short": ""
+  },
+  {
+   "no": 45,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "高校無償化（就学支援金）はいつ申請？（seido-note の人気記事の動画版・記事には動画だけを入れる）",
+   "status": "done",
+   "spec": "CHUKO_045_koukou_shienkin",
+   "short": "SHORT_CHUKO_045",
+   "date": "2026-12-05"
   }
  ]
 }

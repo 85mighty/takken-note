@@ -151,10 +151,38 @@ def save_html(spec, content):
     open(p, "w", encoding="utf-8").write(content)
     return p
 
+def embed_only(spec, spec_path, log=print):
+    """blog.embed_only = true: すでにある記事（blog.slug）の本文は書きかえず、いちばん上に動画だけを入れる。
+    検索から読まれている記事を上書きしないため。入れる前の本文は out/_blog_backup/ に残す"""
+    import publish_wp, registry, time, urllib.parse
+    blog = spec["blog"]; skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey); au = publish_wp.auth(skey)
+    yt = youtube_url(spec)
+    if not yt: sys.exit("YouTube URL がまだありません。スタジオで URL を入れてから、もう一度「ブログ発行」を押してください（この記事は動画の埋め込みだけを行います）")
+    found = publish_wp.call(site, "posts?" + urllib.parse.urlencode({"slug": blog["slug"], "status": "publish,draft,pending,future,private", "context": "edit"}), au)
+    if not found: sys.exit(f"記事が見つかりません: {site}/{blog['slug']}/")
+    post = found[0]; raw = (post.get("content") or {}).get("raw") or ""
+    vid = re.search(r"(?:youtu\.be/|v=|shorts/)([\w-]{6,})", yt); vid = vid.group(1) if vid else yt
+    if vid in raw:
+        log(f"この記事にはもう動画が入っています（本文は変えていません）: {post['link']}")
+    else:
+        bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "_blog_backup"); os.makedirs(bdir, exist_ok=True)
+        open(os.path.join(bdir, f"{blog['slug']}-{time.strftime('%Y%m%d-%H%M%S')}.html"), "w", encoding="utf-8").write(raw)
+        head = _p("この記事の内容は、動画でも解説しています。") + "\n\n" + publish_wp.youtube_embed(yt) + "\n\n"
+        publish_wp.call(site, f"posts/{post['id']}", au, "POST", {"content": head + raw})
+        log(f"記事の先頭に動画を入れました（本文はそのまま）: {post['link']}")
+    sp = json.load(open(spec_path, encoding="utf-8")); sp.setdefault("blog", {}).update({"url": post["link"]})
+    order = ["topic", "script", "draft", "voiced", "uploaded", "blogged"]
+    if post.get("status") == "publish" and order.index(sp.get("status", "script")) < order.index("blogged"): sp["status"] = "blogged"
+    with open(spec_path + ".tmp", "w", encoding="utf-8") as f: json.dump(sp, f, ensure_ascii=False, indent=1)
+    os.replace(spec_path + ".tmp", spec_path)
+    reg = registry.load(); registry.upsert(reg, sp["name"], blog_url=post["link"]); registry.save(reg)
+    return post["link"]
+
 def publish(spec_path, draft=False, log=print):
     import publish_wp, registry
     spec = json.load(open(spec_path, encoding="utf-8"))
     blog = spec.setdefault("blog", {})
+    if blog.get("embed_only"): return embed_only(spec, spec_path, log)
     if not blog.get("slug"): blog["slug"] = spec["name"].lower().replace("_", "-")
     if not blog.get("title"): blog["title"] = (spec.get("youtube") or {}).get("title") or spec.get("label", "")
     skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey)          # blog.site = "seido" → seido-note.com
