@@ -11,7 +11,7 @@
     python3 coaching/blog/publish_wp.py coaching/blog/takken-5mon-menjo.html \
         --title "..." --slug takken-5mon-menjo --excerpt "..." [--youtube https://youtu.be/xxxx] [--draft]
 """
-import argparse, base64, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import argparse, base64, json, os, re, sys, urllib.error, urllib.parse, urllib.request, html
 
 class WPError(Exception): pass
 
@@ -74,7 +74,7 @@ def fill_youtube(content, youtube=""):
     link = ('<!-- wp:paragraph -->\n<p>▶ この内容は動画でも解説しています：<a href="%s" target="_blank" rel="noopener">YouTube「NIPPONリアル」で見る</a></p>\n<!-- /wp:paragraph -->' % youtube) if youtube else ""
     content = content.replace("<!--YOUTUBE_LINK-->", link)
     if not youtube:   # 動画の案内文だけ残らないように
-        content = re.sub(r"<!-- wp:paragraph -->\s*<p>動画でも解説しています。</p>\s*<!-- /wp:paragraph -->\s*", "", content)
+        content = re.sub(r"<!-- wp:paragraph -->\s*<p>(?:この記事の内容は、)?動画でも解説しています。</p>\s*<!-- /wp:paragraph -->\s*", "", content)
     return content
 
 def upload_media(path, site=SITE, au=None, want_id=False):
@@ -100,12 +100,25 @@ def featured_image(youtube="", text_lines=None, name="post", au=None, site=SITE)
     except Exception as e:
         print("  ✗ 썸네일 업로드 실패:", e, flush=True); return None
 
-def publish(content, title, slug, excerpt="", youtube="", draft=False, site=SITE, au=None, featured=None):
+def category_ids(names, site=SITE, au=None):
+    """カテゴリー名（文字列か、そのリスト）→ ID のリスト。サイトにないものは無視する（新しく作らない）"""
+    au = au or auth("seido" if site == SITES["seido"] else None)
+    out = []
+    for n in ([names] if isinstance(names, str) else list(names or [])):
+        try:
+            for c in call(site, "categories?" + urllib.parse.urlencode({"search": n, "per_page": 20}), au) or []:
+                if html.unescape(c.get("name", "")) == n: out.append(c["id"]); break
+        except Exception as e:
+            print("  カテゴリーを調べられませんでした:", n, e, flush=True)
+    return out
+
+def publish(content, title, slug, excerpt="", youtube="", draft=False, site=SITE, au=None, featured=None, categories=None):
     """同じスラッグがあれば更新、なければ新規。(記事URL, 新規作成/更新, 状態, 実際のスラッグ) を返す。featured=アイキャッチのメディア ID"""
     au = au or auth("seido" if site == SITES["seido"] else None)
     post = {"title": title, "content": fill_youtube(content, youtube), "slug": slug, "excerpt": excerpt, "status": "draft" if draft else "publish",
             "comment_status": "closed", "ping_status": "closed"}
     if featured: post["featured_media"] = featured
+    if categories: post["categories"] = categories
     found = call(site, "posts?" + urllib.parse.urlencode({"slug": slug, "status": "publish,draft,pending,future,private", "context": "edit"}), au)
     if found:
         res = call(site, f"posts/{found[0]['id']}", au, "POST", post); action = "갱신"

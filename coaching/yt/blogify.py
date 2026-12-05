@@ -105,10 +105,15 @@ def build(spec, image_url=None):
     parts = []
     lead = blog.get("excerpt") or ""
     if lead: parts.append(_p(html.escape(lead)))
+    seido = blog.get("site") == "seido"
+    if seido:                                                  # seido-note.com: 記事のいちばん上に動画を置く
+        parts.append(_p("この記事の内容は、動画でも解説しています。"))
+        parts.append("<!--YOUTUBE_EMBED-->")
     if slides and not slides[0].get("title"):                 # 表紙の読み上げを導入に
         parts += _speech_paras(slides[0].get("speech", "")); slides = slides[1:]
-    parts.append(_p("動画でも解説しています。"))
-    parts.append("<!--YOUTUBE_EMBED-->")
+    if not seido:
+        parts.append(_p("動画でも解説しています。"))
+        parts.append("<!--YOUTUBE_EMBED-->")
     for s in slides:
         if s.get("title"):
             parts.append(f"<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">{html.escape(s['title'].replace('｜', '：'))}</h2>\n<!-- /wp:heading -->")
@@ -131,7 +136,8 @@ def build(spec, image_url=None):
     if rel:
         parts.append("<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">関連動画</h2>\n<!-- /wp:heading -->")
         parts.append("<!-- wp:list -->\n<ul class=\"wp-block-list\">\n" + "\n".join(rel) + "\n</ul>\n<!-- /wp:list -->")
-    parts.append(_p(f"宅建の最新情報は YouTube チャンネル <a href=\"{CHANNEL}\" target=\"_blank\" rel=\"noopener\">NIPPONリアル</a> でも発信しています。"))
+    what = "資格・年金・給付金の制度は" if seido else "宅建の最新情報は"
+    parts.append(_p(f"{what} YouTube チャンネル <a href=\"{CHANNEL}\" target=\"_blank\" rel=\"noopener\">NIPPONリアル</a> でも発信しています。"))
     return "\n\n".join(parts) + "\n"
 
 def youtube_url(spec):
@@ -158,7 +164,9 @@ def publish(spec_path, draft=False, log=print):
     yt = youtube_url(spec)
     if not yt: log("※ YouTube URL 이 아직 없어 영상 임베드 없이 발행합니다 (URL 을 넣고 다시 누르면 임베드됩니다)")
     fid = publish_wp.featured_image(yt, [spec.get("label", "")[:12]], blog["slug"], au=au, site=site)    # 動画のサムネイルをアイキャッチに
-    link, action, status, slug = publish_wp.publish(content, blog["title"], blog["slug"], blog.get("excerpt", ""), yt, draft, site=site, au=au, featured=fid)
+    cat = blog.get("category") or ((("年金・保険" if "年金" in blog["title"] else "給付金・手当")) if skey == "seido" else None)   # blog.category = カテゴリー名（サイトにあるものだけ使う）
+    cats = publish_wp.category_ids(cat, site=site, au=au) if cat else None
+    link, action, status, slug = publish_wp.publish(content, blog["title"], blog["slug"], blog.get("excerpt", ""), yt, draft, site=site, au=au, featured=fid, categories=cats)
     log(f"블로그 {action} 완료 ({status}): {link}")
     sp = json.load(open(spec_path, encoding="utf-8"))          # 発行中に編集されていてもよいように読み直す
     sp.setdefault("blog", {}).update({"slug": slug or blog["slug"], "title": blog["title"], "url": link})
