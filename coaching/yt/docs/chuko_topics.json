@@ -168,10 +168,11 @@
    "kind": "seido",
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
-   "title": "失業保険（基本手当）と65歳の壁・高年齢求職者給付金",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "title": "失業保険（基本手当）のもらい方｜手続き・金額と日数・受給中のアルバイトの申告（ユーザー依頼で前倒し）",
+   "status": "done",
+   "spec": "CHUKO_017_shitsugyou",
+   "short": "SHORT_CHUKO_017",
+   "date": "2026-12-05"
   },
   {
    "no": 18,
