@@ -1,0 +1,910 @@
+{
+ "channel": "https://www.youtube.com/@nippon-real",
+ "videos": [
+  {
+   "key": "R8_goukaku",
+   "label": "合格点予想まとめ 第1弾",
+   "match": [
+    "合格点予想まとめ",
+    "各社"
+   ],
+   "url": "https://youtu.be/jw57lLO9m7M",
+   "yt_title": "【2026年 宅建】合格点予想まとめ｜各社の予想・難易度講評・過去10年の合格点と11月25日までにやること"
+  },
+  {
+   "key": "R8_goukaku2",
+   "label": "合格点予想まとめ 第2弾",
+   "match": [
+    "合格点予想まとめ",
+    "第2弾"
+   ],
+   "url": "https://youtu.be/TN7nZMSVw5I",
+   "yt_title": "【2026年 宅建】合格点予想まとめ 第2弾｜1週間で予想はどう動いた？割れ問・問33の扱いと、点数別の今の立ち位置（10/25 update）"
+  },
+  {
+   "key": "R8_keikou",
+   "label": "令和7年と令和8年で試験は何が変わったのか",
+   "match": [
+    "令和7年と令和8年"
+   ],
+   "url": "https://youtu.be/i_SYXmaZ5Ao",
+   "yt_title": "【2026年 宅建】令和7年と令和8年で試験は何が変わったのか｜過去問が通用しなかった理由と、合格点が30点台前半に落ちた年の共通点"
+  },
+  {
+   "key": "R8_happyou",
+   "label": "合格発表の日に何をどう見るか",
+   "match": [
+    "合格発表の日"
+   ],
+   "url": "https://youtu.be/-ScrkRK2v6w",
+   "yt_title": "【2026年 宅建】合格発表の日に何をどう見るか｜11月25日 9時30分の確認手順・合格証書・登録実務講習・資格登録・宅建士証までの費用と期間"
+  },
+  {
+   "key": "R8_q33",
+   "label": "割れ問「問33」正解は1か4か",
+   "match": [
+    "問33"
+   ],
+   "url": "https://youtu.be/Wqeoqjk-2Sg",
+   "yt_title": "【2026年 宅建】割れ問「問33」正解は1か4か｜専任の宅建士・個数問題を肢ごとに検証、自己採点への影響と没問の可能性"
+  },
+  {
+   "key": "R8_merit",
+   "label": "宅建に受かったら何が変わる？",
+   "match": [
+    "受かったら"
+   ],
+   "url": "https://youtu.be/0GjwirBrt-8",
+   "yt_title": "【宅建】受かったら何が変わる？｜宅建士だけの3つの仕事・資格手当の相場・年収・不動産以外での使い道"
+  },
+  {
+   "key": "R8_menjo",
+   "label": "5問免除（登録講習）完全ガイド",
+   "match": [
+    "5問免除"
+   ],
+   "url": "https://youtu.be/aOjRMBf75Jo?si=_JCHz6S87M4vnj9u"
+  },
+  {
+   "key": "R8_kenri",
+   "label": "権利関係 問1〜問14 解答解説",
+   "match": [
+    "権利関係",
+    "問1"
+   ],
+   "url": "https://youtu.be/O-CPIyizphA",
+   "yt_title": "【2026年 宅建 解答解説】権利関係 問1〜問14｜令和8年度 本試験を1問ずつ解説（全選択肢○×つき）"
+  },
+  {
+   "key": "R8_horei",
+   "label": "法令上の制限 問15〜問22 解答解説",
+   "match": [
+    "法令上の制限",
+    "問15"
+   ],
+   "url": "https://youtu.be/EtIyq64dBYs",
+   "yt_title": "【2026年 宅建 解答解説】法令上の制限 問15〜問22｜令和8年度 本試験を1問ずつ解説（全選択肢○×つき）"
+  },
+  {
+   "key": "R8_zei",
+   "label": "税・その他 問23〜25・問46〜50 解答解説",
+   "match": [
+    "税",
+    "問23"
+   ],
+   "url": "https://youtu.be/5j4rSH1O0A4",
+   "yt_title": "【2026年 宅建 解答解説】税・その他 問23〜25・問46〜50｜令和8年度 本試験を1問ずつ解説（全選択肢○×つき）"
+  },
+  {
+   "key": "R8_gyoho",
+   "label": "宅建業法 問26〜問45 解答解説",
+   "match": [
+    "宅建業法",
+    "問26"
+   ],
+   "url": "https://youtu.be/jIJCqT3l2Fs",
+   "yt_title": "【2026年 宅建 解答解説】宅建業法 問26〜問45 全20問｜令和8年度 本試験を1問ずつ解説（全選択肢○×つき）"
+  },
+  {
+   "key": "R8_full",
+   "label": "令和8年度 解答速報 全50問",
+   "match": [
+    "解答速報",
+    "合格点数"
+   ],
+   "url": "https://youtu.be/TCha9TdbU9w",
+   "yt_title": "令和8年度宅建士試験解答速報　合格点数31点か30点"
+  },
+  {
+   "key": "PTyLS-G7e7Q",
+   "label": "【2026年宅建】建築基準法｜頻出・重要ポイント総まとめ｜聞き流しで試験対策！",
+   "yt_title": "【2026年宅建】建築基準法｜頻出・重要ポイント総まとめ｜聞き流しで試験対策！",
+   "url": "https://youtu.be/PTyLS-G7e7Q",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "4dtxr5zO16Q",
+   "label": "【2026年宅建】都市計画法｜頻出・重要ポイント総まとめ｜聞き流しで試験対策！",
+   "yt_title": "【2026年宅建】都市計画法｜頻出・重要ポイント総まとめ｜聞き流しで試験対策！",
+   "url": "https://youtu.be/4dtxr5zO16Q",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "XzyLpMVJGI4",
+   "label": "看護師を目指すならどの学校？大学・専門・短大の違いと選び方",
+   "yt_title": "看護師を目指すならどの学校？大学・専門・短大の違いと選び方",
+   "url": "https://youtu.be/XzyLpMVJGI4",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "k0y_Pgv1ry4",
+   "label": "看護師給料いくらか1年目〜10年目までの手取りを全公開！",
+   "yt_title": "看護師給料いくらか1年目〜10年目までの手取りを全公開！",
+   "url": "https://youtu.be/k0y_Pgv1ry4",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "azoyc4BTOcA",
+   "label": "【2025年最新版】日本の看護師になるには？国家試験・職場のリアル・将来性まで徹",
+   "yt_title": "【2025年最新版】日本の看護師になるには？国家試験・職場のリアル・将来性まで徹底解説！",
+   "url": "https://youtu.be/azoyc4BTOcA",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "_2XrR0HLzj4",
+   "label": "【シニア住宅の真実】実は過酷？シルバータウンの現実と後悔の声",
+   "yt_title": "【シニア住宅の真実】実は過酷？シルバータウンの現実と後悔の声",
+   "url": "https://youtu.be/_2XrR0HLzj4",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "A2qTZ-Jy0Yw",
+   "label": "2025年4月から、すべての企業に「65歳までの雇用確保」が義務化されます！",
+   "yt_title": "2025年4月から、すべての企業に「65歳までの雇用確保」が義務化されます！",
+   "url": "https://youtu.be/A2qTZ-Jy0Yw",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "N09_8vzFdso",
+   "label": "【速報】1人2万円支給は本当？2025年からの現金給付の全貌をわかりやすく解説！",
+   "yt_title": "【速報】1人2万円支給は本当？2025年からの現金給付の全貌をわかりやすく解説！",
+   "url": "https://youtu.be/N09_8vzFdso",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "YrrYluLI6lY",
+   "label": "日本年金、こう変わる！2025年からの3つの重要ポイント【最新版】",
+   "yt_title": "日本年金、こう変わる！2025年からの3つの重要ポイント【最新版】",
+   "url": "https://youtu.be/YrrYluLI6lY",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "430Va3MKT5g",
+   "label": "宅建2026 自己採点32点は受かる？｜合格点予想と比べると #宅建 #shor",
+   "yt_title": "宅建2026 自己採点32点は受かる？｜合格点予想と比べると #宅建 #shorts",
+   "url": "https://youtube.com/shorts/430Va3MKT5g",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "1HBpXyXYABY",
+   "label": "宅建2026 自己採点31点は受かる？｜合格点予想と比べると #宅建 #shor",
+   "yt_title": "宅建2026 自己採点31点は受かる？｜合格点予想と比べると #宅建 #shorts",
+   "url": "https://youtube.com/shorts/1HBpXyXYABY",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "R8_chinkan2w",
+   "blog_url": "https://takken.ekunblog.com/chintai-kanrishi-2weeks-after-takken/",
+   "label": "賃管士11/15 直前2週間勉強法",
+   "title": "賃貸不動産経営管理士は11月15日｜宅建を受けた人があと2週間で間に合わせる勉強法【宅建と重なる範囲・重ならない範囲】",
+   "url": "https://youtu.be/yH_cBI9ObNU",
+   "yt_title": "賃貸不動産経営管理士は11月15日｜宅建を受けた人があと2週間で間に合わせる勉強法【宅建と重なる範囲・重ならない範囲】",
+   "match": []
+  },
+  {
+   "key": "R8_kokugo",
+   "blog_url": "https://takken.ekunblog.com/takken-r8-kokugo-shiken/",
+   "label": "令和8年度は「国語の試験」だったのか",
+   "title": "令和8年度の宅建は「国語の試験」だったのか？｜予想合格点31〜34点・「知識があっても解けない」の正体を受験者の声と数字で検証",
+   "url": "https://youtu.be/qEjUx7fHsG4",
+   "yt_title": "令和8年度の宅建は「国語の試験」だったのか？｜予想合格点31〜34点・「知識があっても解けない」の正体を受験者の声と数字で検証",
+   "match": []
+  },
+  {
+   "key": "R8_yomikata",
+   "blog_url": "https://takken.ekunblog.com/takken-r8-yomikata/",
+   "label": "「国語の試験」第2弾｜「誰が・いつ・何を」で読み直す",
+   "title": "令和8年の宅建問題を「誰が・いつ・何を」で読み直す｜問2・問11・問42で練習する「知識があっても解けない」の越え方【国語の試験 第2弾】",
+   "url": "https://youtu.be/F2loxwSoZYg",
+   "yt_title": "令和8年の宅建問題を「誰が・いつ・何を」で読み直す｜問2・問11・問42で練習する「知識があっても解けない」の越え方【国語の試験 第2弾】",
+   "match": []
+  },
+  {
+   "key": "STUDY_jikan",
+   "blog_url": "https://takken.ekunblog.com/takken-benkyo-jikan/",
+   "label": "宅建合格者は1日何時間勉強した？｜300時間の内訳と6か月・4か月・3か月の計画",
+   "title": "宅建に合格した人は1日何時間勉強した？｜合計300時間の内訳・科目別配分・6か月/4か月/3か月のモデル計画と「時間はあったのに落ちる」3パターン【2027年合格】",
+   "url": "https://youtu.be/zA-D4rBHtW0",
+   "yt_title": "宅建に合格した人は1日何時間勉強した？｜合計300時間の内訳・科目別配分・6か月/4か月/3か月のモデル計画と「時間はあったのに落ちる」3パターン【2027年合格】",
+   "match": []
+  },
+  {
+   "key": "CAREER_ote",
+   "label": "大手不動産に入るには｜宅建は必須？学歴・年齢・経験のリアル",
+   "title": "大手不動産に入るには？宅建は必須？学歴・年齢・経験のリアル｜三井不動産・三菱地所・住友不動産・東急・野村の採用条件と年収を整理",
+   "blog_url": "https://takken.ekunblog.com/ote-fudosan-hairu-takken/",
+   "url": "https://youtu.be/M03R8_Z6svo",
+   "yt_title": "大手不動産に入るには？宅建は必須？学歴・年齢・経験のリアル｜三井不動産・三菱地所・住友不動産・東急・野村の採用条件と年収を整理",
+   "match": []
+  },
+  {
+   "key": "aOjRMBf75Jo",
+   "label": "【宅建】5問免除（登録講習）完全ガイド｜対象者・申込手順・いつまでに・試験当日は",
+   "yt_title": "【宅建】5問免除（登録講習）完全ガイド｜対象者・申込手順・いつまでに・試験当日は途中退出できる？",
+   "url": "https://youtu.be/aOjRMBf75Jo",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "Xt8ad7OVLS0",
+   "label": "宅建合格者は 1日何時間勉強した？ #shorts #宅建",
+   "yt_title": "宅建合格者は 1日何時間勉強した？ #shorts #宅建",
+   "url": "https://youtube.com/shorts/Xt8ad7OVLS0",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "N6tvUiGHb3Y",
+   "label": "宅建2026 自己採点35点以上は受かる？｜合格点予想と比べると #宅建 #sh",
+   "yt_title": "宅建2026 自己採点35点以上は受かる？｜合格点予想と比べると #宅建 #shorts",
+   "url": "https://youtube.com/shorts/N6tvUiGHb3Y",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "bWsfLIL0NlE",
+   "label": "宅建2026 自己採点34点は受かる？｜合格点予想と比べると #宅建 #shor",
+   "yt_title": "宅建2026 自己採点34点は受かる？｜合格点予想と比べると #宅建 #shorts",
+   "url": "https://youtube.com/shorts/bWsfLIL0NlE",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "ieQyp9cRPlI",
+   "label": "宅建2026 自己採点33点は受かる？｜合格点予想と比べると #宅建 #shor",
+   "yt_title": "宅建2026 自己採点33点は受かる？｜合格点予想と比べると #宅建 #shorts",
+   "url": "https://youtube.com/shorts/ieQyp9cRPlI",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "CHINKAN_eve",
+   "label": "賃管士 試験前日・当日の最終チェック｜宅建組が落とす論点5つ",
+   "title": "賃管士 試験前日・当日の最終チェック｜宅建を受けた人が落とす論点5つ・設備の数字・120分の時間配分【11月15日 賃貸不動産経営管理士】",
+   "url": "https://youtu.be/xW8jmbGDRkU",
+   "yt_title": "賃管士 試験前日・当日の最終チェック｜宅建を受けた人が落とす論点5つ・設備の数字・120分の時間配分【11月15日 賃貸不動産経営管理士】",
+   "match": []
+  },
+  {
+   "key": "zu8Wnmw-mSc",
+   "label": "大手不動産に入るのに 宅建は必須？#宅建  #shorts",
+   "yt_title": "大手不動産に入るのに 宅建は必須？#宅建  #shorts",
+   "url": "https://youtube.com/shorts/zu8Wnmw-mSc",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "CAREER_hiseiki",
+   "blog_url": "https://takken.ekunblog.com/hiseiki-fudosan-part-haken/",
+   "label": "パート・派遣・契約社員から不動産業界に入るには｜宅建なしでも応募できる仕事と時給の実例",
+   "title": "パート・派遣・契約社員から不動産業界に入るには｜宅建なしでも応募できる仕事・時給の実例・正社員になるルート【視聴者の質問に回答】",
+   "url": "https://youtu.be/1ifaGclRWpo",
+   "yt_title": "パート・派遣・契約社員から不動産業界に入るには｜宅建なしでも応募できる仕事・時給の実例・正社員になるルート【視聴者の質問に回答】",
+   "match": []
+  },
+  {
+   "key": "R8_goukaku3",
+   "blog_url": "https://takken.ekunblog.com/takken-r8-goukakuten-yosou-november/",
+   "label": "合格点予想まとめ 第3弾｜11月の最新状況：何が変わって、何が変わっていないか",
+   "title": "宅建 合格点予想【11月最新】何が変わった？下げた2社・据え置き5社｜33〜34点が中心・受験者24.6万人・自己採点別にやること・問33・11/25の見方【令和8年度 第3弾】",
+   "url": "https://youtu.be/d4po5UV6wrM",
+   "yt_title": "宅建 合格点予想【11月最新】何が変わった？下げた2社・据え置き5社｜33〜34点が中心・受験者24.6万人・自己採点別にやること・問33・11/25の見方【令和8年度 第3弾】",
+   "match": []
+  },
+  {
+   "key": "GYOSEI_goukaku",
+   "blog_url": "https://takken.ekunblog.com/gyoseishoshi-r8-goukakuten-kijutsu-ashikiri/",
+   "label": "行政書士試験（11/8）合格点はどうなる？各社講評・記述の配点・足切り・合格率予想",
+   "title": "行政書士試験（11/8）合格点はどうなる？｜180点は動く？補正は？各社講評の科目別難易度・記述3問の予想配点・基礎知識の足切り・自己採点の点数別の見方・合格率予想【令和8年度・最新】",
+   "url": "https://youtu.be/Vs6PMw6UiiI",
+   "yt_title": "行政書士試験（11/8）合格点はどうなる？｜180点は動く？補正は？各社講評の科目別難易度・記述3問の予想配点・基礎知識の足切り・自己採点の点数別の見方・合格率予想【令和8年度・最新】",
+   "match": []
+  },
+  {
+   "key": "CAREER_jitsumu",
+   "blog_url": "https://takken.ekunblog.com/takken-goukaku-go-genjitsu-toroku-jitsumu/",
+   "label": "宅建に受かった後の現実｜登録の手順と費用・実務でやること・未経験の就職/転職戦略",
+   "title": "宅建に受かった後の現実｜登録の手順と費用（約6万円・3か月）・宅建士にしかできない3つの仕事・職種別の現実・未経験の年代別転職戦略【合格発表後にやること】",
+   "url": "https://youtu.be/wHLgVz_K9mA",
+   "yt_title": "宅建に受かった後の現実｜登録の手順と費用（約6万円・3か月）・宅建士にしかできない3つの仕事・職種別の現実・未経験の年代別転職戦略【合格発表後にやること】",
+   "match": []
+  },
+  {
+   "key": "STUDY_kaidoku",
+   "label": "過去問だけ解いても落ちる理由｜2027年合格のための基本書の回し方",
+   "title": "過去問だけ解いても落ちる理由｜2027年合格のための基本書の回し方（3回の読み方・過去問との往復・科目別・12月からの配分）【令和8年度の反省から】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "HGYe5JEpiX8",
+   "label": "宅建だけで 時給500円上がる？ #宅建 #宅建士",
+   "yt_title": "宅建だけで 時給500円上がる？ #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/HGYe5JEpiX8",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "DUPEUcEJ0z0",
+   "label": "合格点を上げた会社 まさかのゼロ社？#宅建士 #shorts",
+   "yt_title": "合格点を上げた会社 まさかのゼロ社？#宅建士 #shorts",
+   "url": "https://youtube.com/shorts/DUPEUcEJ0z0",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "CHINKAN_3days",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-ato3ka-houkaisei-suji20/",
+   "label": "賃管士 あと3日で間に合う？｜去年増えた個数・組合せ問題、令和8年4月1日基準の法改正5つ、最後に覚える数字20",
+   "title": "賃管士 あと3日で間に合う？｜去年増えた個数・組合せ問題14問、令和8年4月1日基準の法改正5つ、最後に覚える数字20、11/12〜14の配分【11月15日 賃貸不動産経営管理士・最新版】",
+   "url": "https://youtu.be/O1wZjwBXmTs",
+   "yt_title": "賃管士 あと3日で間に合う？｜去年増えた個数・組合せ問題14問、令和8年4月1日基準の法改正5つ、最後に覚える数字20、11/12〜14の配分【11月15日 賃貸不動産経営管理士・最新版】",
+   "match": []
+  },
+  {
+   "key": "KENKEI_2kyu",
+   "blog_url": "https://takken.ekunblog.com/kensetsugyo-keirishi-2kyu-tenshoku-keishin/",
+   "label": "建設業経理士2級 合格発表｜第39回の合格率は32.0%・合格点は70点・9月回の推移と、受かった人の転職（経審0.4点・資格手当・派遣から）",
+   "title": "建設業経理士2級 合格発表｜第39回の合格率は32.0%・合格点は70点・9月回の推移と、受かった人の転職（経審0.4点・資格手当・派遣から）",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "TOROKU_kigen",
+   "blog_url": "https://takken.ekunblog.com/takken-goukaku-nannen-inai-hatarakanai-shikaku/",
+   "label": "宅建に受かったら何年以内に働かないと資格は消える？｜合格・登録・宅建士証の3つの期限と「すぐ働かない人」がやること",
+   "title": "宅建に受かったら何年以内に働かないと資格は消える？｜すぐ働かないと取消？→ 消えません。合格・登録・宅建士証の3つの期限、遅れて登録する手順、証が切れたら、本当に消されるケース【合格発表前に】",
+   "url": "https://youtu.be/opKMQQ9sIXM",
+   "yt_title": "宅建に受かったら何年以内に働かないと資格は消える？｜すぐ働かないと取消？→ 消えません。合格・登録・宅建士証の3つの期限、遅れて登録する手順、証が切れたら、本当に消されるケース【合格発表前に】",
+   "match": []
+  },
+  {
+   "key": "KANKOJI2_goukaku",
+   "blog_url": "https://takken.ekunblog.com/kankoji-2kyu-r8-kouki-goukakuten/",
+   "label": "2級管工事施工管理技士（11/15）合格点は何問？｜40問中24問・正答は11/16 13時・第二次は解答非公表・同日受検の落とし穴",
+   "title": "2級管工事施工管理技士 合格点は何問？｜40問中24問で合格・自己採点は11/16 13時から・第二次は解答が出ない・同日受検の落とし穴・合格率と発表日【令和8年度後期 11/15】",
+   "url": "https://youtu.be/cfICGoq9FPk",
+   "yt_title": "2級管工事施工管理技士 合格点は何問？｜40問中24問で合格・自己採点は11/16 13時から・第二次は解答が出ない・同日受検の落とし穴・合格率と発表日【令和8年度後期 11/15】",
+   "match": []
+  },
+  {
+   "key": "CHINKAN_goukaku",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-goukakuten-yosou/",
+   "label": "賃管士（11/15）合格点は35点前後？｜各予備校の合格点予想・去年38点から下がる見方・5問免除のライン・自己採点の見方",
+   "title": "賃管士 合格点は36点前後？｜予想は33〜37点・去年38点から下がる見方・各予備校の合格点予想（アガルート36〜37点／伊藤塾35±1点ほか）・5問免除は31点前後・割れ問なし【令和8年度 11/15試験 速報】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "CHINKAN_yosou",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-goukakuten-yosou-kakusha/",
+   "label": "賃管士 合格点予想 各社一覧｜アガルート36〜37点・伊藤塾35±1点・LEC33〜36点…11の予想を全部並べた（最多は36点）",
+   "title": "賃管士 合格点は36点？37点？｜予備校・講師11の予想を全部並べた（アガルート36〜37点・伊藤塾35±1点・LEC33〜36点・KEN33〜34点）去年の予想は当たった？【令和8年度 11/15試験・22時時点】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "CHINKAN_border",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-36ten-35ten-border/",
+   "label": "賃管士 36点は受かる？35点は？｜6,510人の得点分布を過去4年と比べて検証（平均32.7点・予備校20の予想）",
+   "title": "賃管士 36点は受かる？35点は？｜6,510人の得点分布を過去4年と比べて検証・平均32.7点は令和5年(36点)と6年(35点)と同じ水準・予備校20の予想【令和8年度 11/15試験】",
+   "url": "https://youtu.be/HO8nBQdFSNY",
+   "yt_title": "賃管士 36点は受かる？35点は？｜6,510人の得点分布を過去4年と比べて検証・平均32.7点は令和5年(36点)と6年(35点)と同じ水準・予備校20の予想【令和8年度 11/15試験】",
+   "match": []
+  },
+  {
+   "key": "R8_happyou_mae",
+   "blog_url": "https://takken.ekunblog.com/takken-r8-happyou-mae-33-34/",
+   "label": "宅建 合格発表まであと8日｜33点？34点？予想の動きと25,717人の得点分布で検証（平均30.0点）",
+   "title": "宅建 合格発表まであと8日｜33点？34点？予想は下向きに動いた・25,717人の得点分布を過去4年と比べて検証・平均30.0点は去年(33点)より低い【令和8年度 11/25発表】",
+   "url": "https://youtu.be/qnpmw1COe2Q",
+   "yt_title": "宅建 合格発表まであと8日｜33点？34点？予想は下向きに動いた・25,717人の得点分布を過去4年と比べて検証・平均30.0点は去年(33点)より低い【令和8年度 11/25発表】",
+   "match": []
+  },
+  {
+   "key": "DENKO1_3days",
+   "blog_url": "https://takken.ekunblog.com/denko1-ginou-ato3ka/",
+   "label": "第一種電気工事士 技能試験 あと3日で間に合う？｜4割が落ちる理由・一発アウトの欠陥・候補問題10問の優先順位・60分の時間配分",
+   "title": "第一種電気工事士 技能試験 あと3日で間に合う？｜4割が落ちる理由・一発アウトの欠陥・候補問題10問の優先順位・60分の時間配分・前日の過ごし方【11/21 令和8年度下期】",
+   "url": "https://youtu.be/zxTUOKJXfcw",
+   "yt_title": "第一種電気工事士 技能試験 あと3日で間に合う？｜4割が落ちる理由・一発アウトの欠陥・候補問題10問の優先順位・60分の時間配分・前日の過ごし方【11/21 令和8年度下期】",
+   "match": []
+  },
+  {
+   "key": "DENKO1_eve",
+   "blog_url": "https://takken.ekunblog.com/denko1-ginou-zenjitsu-toujitsu/",
+   "label": "第一種電気工事士 技能試験 前日・当日の最終チェック｜持ち物・工具の点検・当日の流れ・開始直後の5分・見直しの順番",
+   "title": "第一種電気工事士 技能試験 前日・当日の最終チェック｜持ち物・工具の点検・当日の流れ・開始直後の5分でやること・時間が足りない時の優先順位・見直しの順番【11/21 令和8年度下期】",
+   "url": "https://youtu.be/63hZVUhlCI0",
+   "yt_title": "第一種電気工事士 技能試験 前日・当日の最終チェック｜持ち物・工具の点検・当日の流れ・開始直後の5分でやること・時間が足りない時の優先順位・見直しの順番【11/21 令和8年度下期】",
+   "match": []
+  },
+  {
+   "key": "DENKO1_after",
+   "blog_url": "https://takken.ekunblog.com/denko1-ginou-otsukare-kekkan-check/",
+   "label": "第一種電気工事士 技能試験 お疲れさまでした｜欠陥だったかも？を数字で自己チェック・合格発表12/11・合格率6割弱・免状は実務3年・学科免除は次々回まで",
+   "title": "第一種電気工事士 技能試験 お疲れさまでした｜「欠陥だったかも…」を数字で自己チェック・合格発表は12/11・合格率6割弱・免状は実務経験3年・落ちても学科免除は次々回まで【11/21 令和8年度下期】",
+   "url": "https://youtu.be/xaJp2oGo5gw",
+   "yt_title": "第一種電気工事士 技能試験 お疲れさまでした｜「欠陥だったかも…」を数字で自己チェック・合格発表は12/11・合格率6割弱・免状は実務経験3年・落ちても学科免除は次々回まで【11/21 令和8年度下期",
+   "match": []
+  },
+  {
+   "key": "DENKO2_3weeks",
+   "blog_url": "https://takken.ekunblog.com/denko2-ginou-ato3shukan/",
+   "label": "第二種電気工事士 技能試験 あと3週間で間に合う？｜候補問題13問の練習順・3週間のスケジュール・圧着マーク早見表・欠陥の数字・40分の時間配分",
+   "title": "第二種電気工事士 技能試験 あと3週間で間に合う？｜合格率7割でも3割が落ちる理由・候補問題13問の練習順・圧着マーク早見表・欠陥の数字・40分の時間配分【12/12・13 令和8年度下期】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "AI_cheating",
+   "blog_url": "https://takken.ekunblog.com/kankoku-ai-cheating-nihon-shikaku-shiken/",
+   "label": "韓国で「AIカンニング」が社会問題に｜国家資格の首席が自首・全受験生のメガネ検査…日本の資格試験はこれからどう変わる？",
+   "title": "韓国で「AIカンニング」が社会問題に｜国家資格の首席が自首・スマートグラスで不正・全受験生のメガネ検査…日本の資格試験はこれからどう変わる？【2026年11月】",
+   "url": "https://youtu.be/ZooY-U1lVpM",
+   "yt_title": "韓国で「AIカンニング」が社会問題に｜国家資格の首席が自首・スマートグラスで不正・全受験生のメガネ検査…日本の資格試験はこれからどう変わる？【2026年11月】",
+   "match": []
+  },
+  {
+   "key": "CHINKAN_3132",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-31-32ten-muri/",
+   "label": "賃管士 31〜32点は、どうしても合格は無理なのか｜6,890人の得点分布・過去4年・予備校15の予想で検証（明日13時 TAC推定点）",
+   "title": "賃管士 31〜32点は、どうしても合格は無理なのか｜6,890人の得点分布・過去4年の合格点・予備校15の予想で検証・5問免除の31〜32点は別の話【明日13時 TAC合格推定点】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "R8_tetsuzuki",
+   "blog_url": "https://takken.ekunblog.com/takken-goukakugo-tetsuzuki-r8/",
+   "label": "宅建に合格したら何をする？｜宅建士証までの4つの手続き・費用は約4〜6.5万円・登録実務講習は12月上旬が最初の締切・最短スケジュール",
+   "title": "宅建に合格したら何をする？｜宅建士証までの手続きは4つ・費用は約4万〜6.5万円・登録実務講習は12月上旬が最初の締切・最短でいつ届く？【令和8年度 合格者向け】",
+   "url": "https://youtu.be/N7OkPdzyK6g",
+   "yt_title": "宅建に合格したら何をする？｜宅建士証までの手続きは4つ・費用は約4万〜6.5万円・登録実務講習は12月上旬が最初の締切・最短でいつ届く？【令和8年度 合格者向け】",
+   "match": []
+  },
+  {
+   "key": "R8_result",
+   "blog_url": "https://takken.ekunblog.com/takken-r8-goukaku-happyou-33ten/",
+   "label": "宅建 合格点は33点｜令和8年度 合格発表・2年連続33点・合格率18.6%・問27は2と3どちらも正解・予想34点は1点下",
+   "title": "宅建 合格点は33点｜2年連続・合格率18.6%・問27は「2」も「3」も正解（自己採点32点の人は確認を）・予想34点は1点下に外れた【令和8年度 合格発表】",
+   "url": "https://youtu.be/NGt9Gfqhhe4",
+   "yt_title": "宅建 合格点は33点｜2年連続・合格率18.6%・問27は「2」も「3」も正解（自己採点32点の人は確認を）・予想34点は1点下に外れた【令和8年度 合格発表】",
+   "match": []
+  },
+  {
+   "key": "MANKAN_3days",
+   "blog_url": "https://takken.ekunblog.com/mankan-r8-ato3ka-chokuzen/",
+   "label": "マンション管理士 あと3日で間に合う？｜去年の合格点42点・今年から入る区分所有法の大改正・最後に覚える数字20・11/26〜28の配分",
+   "title": "マンション管理士 あと3日で間に合う？｜去年の合格点は42点・今年から入る区分所有法の大改正・最後に覚える数字20・11/26〜28の配分・当日の持ち物【11月29日 マン管試験】",
+   "url": "https://youtu.be/9-faDPEQWCE",
+   "yt_title": "マンション管理士 あと3日で間に合う？｜去年の合格点は42点・今年から入る区分所有法の大改正・最後に覚える数字20・11/26〜28の配分・当日の持ち物【11月29日 マン管試験】",
+   "match": []
+  },
+  {
+   "key": "MANKAN_eve",
+   "blog_url": "https://takken.ekunblog.com/mankan-r8-zenjitsu-toujitsu-check/",
+   "label": "マンション管理士 前日・当日の最終チェック｜改正で落としやすい論点5つ・適正化法の数字8・12:30着席・120分の時間配分",
+   "title": "マンション管理士 前日・当日の最終チェック｜改正で落としやすい論点5つ・適正化法の数字8つ・当日は12:30までに着席・120分の時間配分【11月29日 マン管試験】",
+   "url": "https://youtu.be/vEwhDyl3WgU",
+   "yt_title": "マンション管理士 前日・当日の最終チェック｜改正で落としやすい論点5つ・適正化法の数字8つ・当日は12:30までに着席・120分の時間配分【11月29日 マン管試験】",
+   "match": []
+  },
+  {
+   "key": "MANKAN_yosou",
+   "blog_url": "https://takken.ekunblog.com/mankan-r8-goukakuten-yosou-sokuhou/",
+   "label": "マンション管理士 合格点は何点？｜最初の予想は37±1点・去年42点から大きく下がる？・個数問題ゼロ・4社の解答一致（11/29 20時時点）",
+   "title": "マンション管理士 合格点は何点？｜最初の予想は37±1点・去年の42点から大きく下がる？個数問題ゼロでも難化・4社の解答速報が全50問一致【令和8年度 11/29 20時時点】",
+   "url": "https://youtu.be/YPDVkxGYHU0",
+   "yt_title": "マンション管理士 合格点は何点？｜最初の予想は37±1点・去年の42点から大きく下がる？個数問題ゼロでも難化・4社の解答速報が全50問一致【令和8年度 11/29 20時時点】",
+   "match": []
+  },
+  {
+   "key": "ZEIRISHI_r8_result",
+   "blog_url": "https://takken.ekunblog.com/zeirishi-r8-goukaku-happyou/",
+   "label": "税理士試験 合格発表｜5科目合格526人・財務諸表論の合格者が大幅減・出題ミスは全員正答・全員に得点通知へ",
+   "title": "税理士試験 合格発表｜5科目合格は526人・財務諸表論の合格者が4割以上減？所得税法と住民税の出題ミスは全員正答・今年から全員に得点通知【令和8年度 第76回】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "STUDY_yobikou",
+   "label": "宅建は予備校か独学か｜令和8年度で見えた「過去問だけ」の限界・東京と大阪で通える5校の受講料（15〜31万円）・通信・独学の費用・給付金20%",
+   "title": "宅建は予備校と独学どっち？｜令和8年度で見えた「過去問だけ」の限界・東京と大阪で通える5校の受講料は15〜31万円・通信と独学の費用・給付金で20%戻る【2027年合格目標】",
+   "url": "https://youtu.be/68oKXaheLk8",
+   "yt_title": "宅建は予備校と独学どっち？｜令和8年度で見えた「過去問だけ」の限界・東京と大阪で通える5校の受講料は15〜31万円・通信と独学の費用・給付金で20%戻る【2027年合格目標】",
+   "match": []
+  },
+  {
+   "key": "R8_3132",
+   "label": "宅建 31〜32点は、どうしても合格は無理なのか｜25,717人の得点分布・過去4年・予想45件で検証（11/25 9:30 合格発表）",
+   "title": "宅建 31〜32点は、どうしても合格は無理なのか｜25,717人の得点分布・過去4年の合格点・予想45件で検証・5問免除の31〜32点は別の話【11/25 9:30 合格発表】",
+   "url": "https://youtu.be/sn05BgUomfA",
+   "yt_title": "宅建 31〜32点は、どうしても合格は無理なのか|25,717人の得点分布・過去4年の合格点・予想45件で検証・5問免除の31〜32点は別の話【11/25 9:30 合格発表】",
+   "match": []
+  },
+  {
+   "key": "MANKAN_kaisei",
+   "label": "マン管・管業｜今年から範囲に入る区分所有法の大改正｜出席者多数決・共用部分の変更2/3・建替え3/4・一棟リノベ・新しい管理人制度の数字を総整理",
+   "title": "マン管・管業｜今年から範囲に入る「区分所有法の大改正」数字を総整理｜出席者多数決・共用部分の変更2/3・建替え3/4・一棟リノベ4/5・新しい管理人制度・ひっかけ注意6つ【令和8年4月施行】",
+   "url": "https://youtu.be/m8mYTf-Yzvc",
+   "yt_title": "マン管・管業｜今年から範囲に入る「区分所有法の大改正」数字を総整理｜出席者多数決・共用部分の変更2/3・建替え3/4・一棟リノベ4/5・新しい管理人制度・ひっかけ注意6つ【令和8年4月施行】",
+   "match": []
+  },
+  {
+   "key": "CHINKAN_saitei",
+   "label": "賃管士 33〜34点は無理ですか？｜予想の最低ライン付近を、6,890人の得点分布・過去4年・予備校15の予想で検証（11/24 13時 TAC推定点）",
+   "title": "賃管士 33〜34点は無理ですか？｜予想の最低ライン付近を検証・6,890人の得点分布・過去4年の合格点・予備校15の予想・5問免除は別の話【11/24 13時 TAC合格推定点】",
+   "url": "https://youtu.be/8tQjwCANEhc",
+   "yt_title": "賃管士 33〜34点は無理ですか？｜予想の最低ライン付近を検証・6,890人の得点分布・過去4年の合格点・予備校15の予想・5問免除は別の話【11/24 13時 TAC合格推定点】",
+   "match": []
+  },
+  {
+   "key": "PORTAL_tesuryo",
+   "label": "SUUMOに手数料いくら取られてる？｜不動産屋の売上の1〜5割が消える・売買は1件100万円・アパマン/ミニミニ/エイブル/C21のロイヤリティも公開",
+   "title": "SUUMOに手数料いくら取られてる？｜不動産屋の売上の1〜5割が消える・売買は1件100万円・掲載料1枠1.6万円・反響1件1万円｜アパマン・ミニミニ・エイブル・C21のロイヤリティも全部公開【上納金の正体】",
+   "url": "",
+   "match": []
+  },
+  {
+   "key": "HIST_mushiken",
+   "label": "昔は試験なしで宅建がもらえた？｜合格率93%の時代と今も現役の\"無試験世代\"・高齢の不動産屋さんは資格を返上すべきか",
+   "title": "昔は試験なしで宅建がもらえた？｜合格率93%の時代・昭和32年の「選考だけで取引員」・今も現役の高齢業者は資格を返上すべきか【制度史と数字で答える】",
+   "url": "https://youtu.be/D6sch94XBxs",
+   "yt_title": "昔は試験なしで宅建がもらえた？｜合格率93%の時代・昭和32年の「選考だけで取引員」・今も現役の高齢業者は資格を返上すべきか【制度史と数字で答える】",
+   "match": []
+  },
+  {
+   "key": "KANGYO_1week",
+   "label": "管理業務主任者 あと1週間で間に合う？｜マン管を受けた人の切り替え方・管業だけで重い3分野・マン管で出た改正・6日間の配分",
+   "title": "管理業務主任者 あと1週間で間に合う？｜マン管を受けた人の切り替え方・管業だけで重い3分野（委託契約書・会計・適正化法）・マン管で出た改正・6日間の配分【12月6日 管業試験】",
+   "url": "https://youtu.be/L1tm9d8i29s",
+   "yt_title": "管理業務主任者 あと1週間で間に合う？｜マン管を受けた人の切り替え方・管業だけで重い3分野（委託契約書・会計・適正化法）・マン管で出た改正・6日間の配分【12月6日 管業試験】",
+   "match": []
+  },
+  {
+   "key": "qIiDwT-sAg0",
+   "label": "第二種電気工事士 技能試験 あと3週間で間に合う？｜合格率7割でも3割が落ちる理",
+   "yt_title": "第二種電気工事士 技能試験 あと3週間で間に合う？｜合格率7割でも3割が落ちる理由・候補問題13問の練習順・圧着マーク早見表・欠陥の数字・40分の時間配分【令和8年度下期】",
+   "url": "https://youtu.be/qIiDwT-sAg0",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "MhnPxu0UVP0",
+   "label": "賃管士 合格点は36点？37点？｜予備校・講師11の予想を全部並べた（アガルート",
+   "yt_title": "賃管士 合格点は36点？37点？｜予備校・講師11の予想を全部並べた（アガルート36〜37点・伊藤塾35±1点・LEC33~36点・KEN33~34点）去年の予想は当たった？令和8年度11/15試験",
+   "url": "https://youtu.be/MhnPxu0UVP0",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "zVbyJszJN7c",
+   "label": "賃管士 合格点は35点前後？｜去年38点から下がる予想・各予備校の合格点予想（伊",
+   "yt_title": "賃管士 合格点は35点前後？｜去年38点から下がる予想・各予備校の合格点予想（伊藤塾35±1点ほか）・5問免除は30点前後・割れ問なし・自己採点の見方【令和8年度 11/15試験 速報】",
+   "url": "https://youtu.be/zVbyJszJN7c",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "YbTo_VbT6Mw",
+   "label": "SUUMOに手数料いくら取られてる？｜不動産屋の売上の1〜5割が消える｜アパマン",
+   "yt_title": "SUUMOに手数料いくら取られてる？｜不動産屋の売上の1〜5割が消える｜アパマン・ミニミニ・エイブル・C21のロイヤリティも全部公開【上納金の正体】",
+   "url": "https://youtu.be/YbTo_VbT6Mw",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "P5QFB34tzgg",
+   "label": "建設業経理士2級 合格発表｜合格点は70点・合格率の推移（9月回は32〜37%）",
+   "yt_title": "建設業経理士2級 合格発表｜合格点は70点・合格率の推移（9月回は32〜37%）と第39回の見方、受かった人の転職（経審0.4点・資格手当・派遣から）",
+   "url": "https://youtu.be/P5QFB34tzgg",
+   "short": false,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "5LZFvb7AbLs",
+   "label": "管業 あと1週間｜重い3分野で去年14問 #管理業務主任者 #管業",
+   "yt_title": "管業 あと1週間｜重い3分野で去年14問 #管理業務主任者 #管業",
+   "url": "https://youtube.com/shorts/5LZFvb7AbLs",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "a3Uoaux1GOE",
+   "label": "マン管 合格点予想 4つ出た｜中心は37点（去年42点） #マンション管理士 #",
+   "yt_title": "マン管 合格点予想 4つ出た｜中心は37点（去年42点） #マンション管理士 #マン管",
+   "url": "https://youtube.com/shorts/a3Uoaux1GOE",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "hkGnePV1x3I",
+   "label": "マン管 最初の予想は37±1点｜去年の42点から5点下？ #マンション管理士 #",
+   "yt_title": "マン管 最初の予想は37±1点｜去年の42点から5点下？ #マンション管理士 #マン管",
+   "url": "https://youtube.com/shorts/hkGnePV1x3I",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "5UFEP6OEZwA",
+   "label": "マン管 去年は42点｜今年の予想は今夜21時〜 #マンション管理士 #マン管",
+   "yt_title": "マン管 去年は42点｜今年の予想は今夜21時〜 #マンション管理士 #マン管",
+   "url": "https://youtube.com/shorts/5UFEP6OEZwA",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "AX3x3QjvbLk",
+   "label": "マンション管理士試験 改正で落とす数字3つ｜「半数以上」は× #マンション管理士",
+   "yt_title": "マンション管理士試験 改正で落とす数字3つ｜「半数以上」は× #マンション管理士 #マン管",
+   "url": "https://youtube.com/shorts/AX3x3QjvbLk",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "wcoQpKNlK8Q",
+   "label": "宅建 合格後の手続きは4つ｜費用は約4万〜6.5万円 #宅建 #宅建士",
+   "yt_title": "宅建 合格後の手続きは4つ｜費用は約4万〜6.5万円 #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/wcoQpKNlK8Q",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "Dg4CNXBzqFM",
+   "label": "宅建 合格点は33点｜2年連続・合格率18.6% #宅建 #宅建士",
+   "yt_title": "宅建 合格点は33点｜2年連続・合格率18.6% #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/Dg4CNXBzqFM",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "yPpC6xYTBb8",
+   "label": "賃管士 TAC推定点は36±1点｜33〜34点は届くのか #賃管士 #賃貸不動産",
+   "yt_title": "賃管士 TAC推定点は36±1点｜33〜34点は届くのか #賃管士 #賃貸不動産経営管理士",
+   "url": "https://youtube.com/shorts/yPpC6xYTBb8",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "8xW2iFoy04o",
+   "label": "賃管士 33〜34点は｜無理ですか？ #賃管士 #賃貸不動産経営管理士",
+   "yt_title": "賃管士 33〜34点は｜無理ですか？ #賃管士 #賃貸不動産経営管理士",
+   "url": "https://youtube.com/shorts/8xW2iFoy04o",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "OS_oMVisbbc",
+   "label": "宅建 31〜32点は｜どうしても無理なのか #宅建 #宅建士",
+   "yt_title": "宅建 31〜32点は｜どうしても無理なのか #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/OS_oMVisbbc",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "mrlQFVGT5Es",
+   "label": "1,312会場でAIメガネ検査｜韓国のAIカンニング対策 #資格試験 #ai #",
+   "yt_title": "1,312会場でAIメガネ検査｜韓国のAIカンニング対策 #資格試験 #ai #aiメガネ",
+   "url": "https://youtube.com/shorts/mrlQFVGT5Es",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "h5jzJn5qsjs",
+   "label": "1.6mm×2本は「○」 圧着マーク 間違えると不合格 #第二種電気工事士 #電",
+   "yt_title": "1.6mm×2本は「○」 圧着マーク 間違えると不合格 #第二種電気工事士 #電気工事士",
+   "url": "https://youtube.com/shorts/h5jzJn5qsjs",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "L-gAtv-phg0",
+   "label": "【第一種電気工事士】欠陥だったかも？そのミス、本当に欠陥？技能試験の判断基準・合",
+   "yt_title": "【第一種電気工事士】欠陥だったかも？そのミス、本当に欠陥？技能試験の判断基準・合格発表12/11 #電気工事士",
+   "url": "https://youtube.com/shorts/L-gAtv-phg0",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "IBKG1IzYq1o",
+   "label": "【第一種電気工事士】技能試験の前日は確認だけ！当日は最初と最後の5分が重要 #s",
+   "yt_title": "【第一種電気工事士】技能試験の前日は確認だけ！当日は最初と最後の5分が重要 #shorts",
+   "url": "https://youtube.com/shorts/IBKG1IzYq1o",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "jTBXwohyJso",
+   "label": "5mm出たら即不合格 一発アウトの欠陥 #電気工事士 #第一種電気工事士",
+   "yt_title": "5mm出たら即不合格 一発アウトの欠陥 #電気工事士 #第一種電気工事士",
+   "url": "https://youtube.com/shorts/jTBXwohyJso",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "FyEtZ2xBJk0",
+   "label": "【宅建2026】合格点33点？34点？予想を下げた4社！合格発表まであと8日 #",
+   "yt_title": "【宅建2026】合格点33点？34点？予想を下げた4社！合格発表まであと8日 # #宅建 #宅建士 #宅建2026 #宅建試験",
+   "url": "https://youtube.com/shorts/FyEtZ2xBJk0",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "TOT5cf2lYmY",
+   "label": "予想的中は6年で2回 外れは上に出やすい？ #賃管士 #賃貸不動産経営管理士",
+   "yt_title": "予想的中は6年で2回 外れは上に出やすい？ #賃管士 #賃貸不動産経営管理士",
+   "url": "https://youtube.com/shorts/TOT5cf2lYmY",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "uFVxXbdhy8A",
+   "label": "賃管士 合格点予想は33〜37点 一番多いのは何点？ #賃管士 #賃貸不動産経営",
+   "yt_title": "賃管士 合格点予想は33〜37点 一番多いのは何点？ #賃管士 #賃貸不動産経営管理士",
+   "url": "https://youtube.com/shorts/uFVxXbdhy8A",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "3XNfjOc23-4",
+   "label": "賃管士 去年は38点 今年の予想はいつ出る？ #賃管士 #賃貸不動産経営管理士",
+   "yt_title": "賃管士 去年は38点 今年の予想はいつ出る？ #賃管士 #賃貸不動産経営管理士",
+   "url": "https://youtube.com/shorts/3XNfjOc23-4",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "O3AxTVO0E1w",
+   "label": "【2級管工事】合格点は40問中24問！正答発表は11/16 13時｜第二次は解答",
+   "yt_title": "【2級管工事】合格点は40問中24問！正答発表は11/16 13時｜第二次は解答なし #shorts",
+   "url": "https://youtube.com/shorts/O3AxTVO0E1w",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "fMawza-p6j8",
+   "label": "24問未満なら 第二次は採点ゼロ？ #管工事施工管理技士 #施工管理技士",
+   "yt_title": "24問未満なら 第二次は採点ゼロ？ #管工事施工管理技士 #施工管理技士",
+   "url": "https://youtube.com/shorts/fMawza-p6j8",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "0H103VBCI0E",
+   "label": "建設業経理士2級 第39回の合格率は32.0%｜予想どおりだった？ #建設業経理",
+   "yt_title": "建設業経理士2級 第39回の合格率は32.0%｜予想どおりだった？ #建設業経理士 #資格",
+   "url": "https://youtube.com/shorts/0H103VBCI0E",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "qNpHKUoU0BY",
+   "label": "賃管士の出題形式 去年こう変わった #賃管士",
+   "yt_title": "賃管士の出題形式 去年こう変わった #賃管士",
+   "url": "https://youtube.com/shorts/qNpHKUoU0BY",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "76k8qUpNZPU",
+   "label": "合格点は同じ180点 記述は去年＋12点？ #宅建 #宅建士",
+   "yt_title": "合格点は同じ180点 記述は去年＋12点？ #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/76k8qUpNZPU",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "iFhfzVam9NY",
+   "label": "宅建士だけの仕事 たった3つだけ？ #宅建 #宅建士",
+   "yt_title": "宅建士だけの仕事 たった3つだけ？ #宅建 #宅建士",
+   "url": "https://youtube.com/shorts/iFhfzVam9NY",
+   "short": true,
+   "auto": true,
+   "match": []
+  },
+  {
+   "key": "KANGO_75days",
+   "blog_url": "https://takken.ekunblog.com/kango-116-ato2kagetsuhan/"
+  },
+  {
+   "key": "KANGYO_3days",
+   "blog_url": "https://takken.ekunblog.com/kangyo-r8-ato3ka/"
+  },
+  {
+   "key": "TAKKEN_2027_hajimete",
+   "blog_url": "https://takken.ekunblog.com/takken-2027-hajimete/"
+  },
+  {
+   "key": "KANGO_001_shigeki",
+   "blog_url": "https://takken.ekunblog.com/kango-001-shigeki-dendoukei/"
+  },
+  {
+   "key": "CHINKAN_made",
+   "blog_url": "https://takken.ekunblog.com/chinkan-r8-happyou-made/"
+  },
+  {
+   "key": "DENKO2_1week",
+   "blog_url": "https://takken.ekunblog.com/denko2-ginou-ato1shukan/"
+  }
+ ],
+ "fetched_at": "2026-11-30 14:06"
+}

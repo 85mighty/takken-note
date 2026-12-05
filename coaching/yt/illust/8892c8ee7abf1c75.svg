@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="800" cy="800" rx="260" ry="22" fill="#efe6dc" stroke="none"/>
+<!-- clock -->
+<g transform="translate(330,260)">
+<circle cx="-45" cy="-62" r="20" fill="#f6c2c2"/><circle cx="45" cy="-62" r="20" fill="#f6c2c2"/>
+<circle r="75" fill="#f9d7d7"/><circle r="58" fill="#fffaf3"/>
+<line x1="0" y1="0" x2="0" y2="-38"/><line x1="0" y1="0" x2="28" y2="12"/>
+<circle r="5" fill="#5a4636"/>
+<line x1="-40" y1="70" x2="-55" y2="92"/><line x1="40" y1="70" x2="55" y2="92"/>
+</g>
+<!-- sakura -->
+<g transform="translate(1290,230)" fill="#fbd3df">
+<ellipse cx="0" cy="-36" rx="22" ry="30"/>
+<ellipse cx="0" cy="-36" rx="22" ry="30" transform="rotate(72)"/>
+<ellipse cx="0" cy="-36" rx="22" ry="30" transform="rotate(144)"/>
+<ellipse cx="0" cy="-36" rx="22" ry="30" transform="rotate(216)"/>
+<ellipse cx="0" cy="-36" rx="22" ry="30" transform="rotate(288)"/>
+<circle r="13" fill="#fff3a8"/>
+</g>
+<circle cx="1385" cy="320" r="12" fill="#fbd3df"/>
+<!-- answer sheet -->
+<g transform="translate(1290,600) rotate(8)">
+<rect x="-90" y="-110" width="180" height="220" rx="10" fill="#fffaf3"/>
+<path d="M-60 -70 l14 14 l24 -28" stroke="#e86d6d" stroke-width="6" fill="none"/>
+<line x1="5" y1="-70" x2="60" y2="-70"/>
+<circle cx="-46" cy="-5" r="16" stroke="#e86d6d" stroke-width="6" fill="none"/>
+<line x1="5" y1="-5" x2="60" y2="-5"/>
+<path d="M-60 45 l28 28 M-32 45 l-28 28" stroke="#e86d6d" stroke-width="6"/>
+<line x1="5" y1="58" x2="60" y2="58"/>
+</g>
+<!-- pencil & eraser -->
+<g transform="translate(330,640) rotate(-25)">
+<rect x="-90" y="-14" width="150" height="28" fill="#fde5a0"/>
+<path d="M60 -14 L95 0 L60 14 Z" fill="#f6dcc0"/><path d="M85 -4 L95 0 L85 4Z" fill="#5a4636"/>
+<rect x="-110" y="-14" width="20" height="28" fill="#f6c2c2"/>
+</g>
+<rect x="260" y="700" width="90" height="45" rx="8" fill="#cfe6f5"/>
+<rect x="260" y="700" width="35" height="45" rx="8" fill="#fffaf3"/>
+<!-- body -->
+<path d="M680 780 Q670 540 720 470 Q800 440 880 470 Q930 540 920 780 Z" fill="#9fb3d6"/>
+<path d="M770 455 L800 520 L830 455 Z" fill="#fffaf3"/>
+<path d="M792 470 L808 470 L814 540 L800 556 L786 540 Z" fill="#e88a8a"/>
+<line x1="800" y1="560" x2="800" y2="780"/>
+<!-- left arm with booklet -->
+<path d="M720 480 Q660 540 670 610 L715 615 Q720 560 745 520 Z" fill="#9fb3d6"/>
+<g transform="translate(640,620) rotate(-12)">
+<rect x="-80" y="-75" width="150" height="190" rx="6" fill="#fff1b8"/>
+<rect x="-80" y="-75" width="22" height="190" fill="#f7d88a"/>
+<rect x="-40" y="-45" width="90" height="30" rx="4" fill="#fffaf3"/>
+<line x1="-40" y1="20" x2="45" y2="20"/><line x1="-40" y1="45" x2="35" y2="45"/>
+</g>
+<g transform="translate(690,600) rotate(-40)">
+<rect x="-12" y="-80" width="24" height="120" rx="6" fill="#ef7c7c"/>
+<path d="M-12 40 L0 66 L12 40 Z" fill="#f6dcc0"/>
+<rect x="-12" y="-80" width="24" height="26" fill="#d65c5c"/>
+</g>
+<circle cx="695" cy="615" r="24" fill="#ffe3cc"/>
+<!-- right arm with phone -->
+<path d="M880 480 Q950 500 960 470 L985 500 Q960 560 870 545 Z" fill="#9fb3d6"/>
+<g transform="translate(1000,390) rotate(10)">
+<rect x="-65" y="-115" width="130" height="225" rx="22" fill="#7f8aa3"/>
+<rect x="-52" y="-98" width="104" height="190" rx="10" fill="#eaf6fb"/>
+<path d="M-38 -10 A38 38 0 0 1 38 -10" fill="none" stroke="#cfd7e3" stroke-width="12"/>
+<path d="M-38 -10 A38 38 0 0 1 14 -46" fill="none" stroke="#f3a3a3" stroke-width="12"/>
+<rect x="-30" y="15" width="60" height="22" rx="8" fill="#ffd27a"/>
+<line x1="-38" y1="62" x2="38" y2="62"/>
+<rect x="-6" y="52" width="20" height="20" rx="3" fill="#a8d8b9" stroke-width="3"/>
+</g>
+<circle cx="975" cy="475" r="26" fill="#ffe3cc"/>
+<!-- head -->
+<circle cx="800" cy="320" r="118" fill="#ffe3cc"/>
+<path d="M684 320 Q680 190 800 195 Q925 195 918 320 Q900 260 850 250 Q810 285 740 270 Q700 285 684 320 Z" fill="#6b4f3c"/>
+<ellipse cx="682" cy="335" rx="16" ry="22" fill="#ffe3cc"/><ellipse cx="918" cy="335" rx="16" ry="22" fill="#ffe3cc"/>
+<path d="M770 300 L795 308 M835 308 L860 300" stroke-width="5"/>
+<circle cx="788" cy="335" r="9" fill="#5a4636"/><circle cx="852" cy="335" r="9" fill="#5a4636"/>
+<ellipse cx="760" cy="370" rx="18" ry="10" fill="#f8b9b9" stroke="none"/>
+<ellipse cx="878" cy="370" rx="18" ry="10" fill="#f8b9b9" stroke="none"/>
+<path d="M805 385 q8 -6 16 0 q8 6 16 0" fill="none"/>
+<path d="M710 250 q-12 22 0 30 q12 -8 0 -30 Z" fill="#bfe3f5"/>
+<path d="M940 230 l18 -18 M955 255 l26 -6 M930 205 l4 -24" stroke-width="5"/>
+</g>
+</svg>

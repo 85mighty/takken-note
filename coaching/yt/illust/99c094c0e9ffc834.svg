@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+<radialGradient id="sg" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#fff3c4"/>
+<stop offset="0.6" stop-color="#ffd9a0"/>
+<stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<!-- sun glow and rays -->
+<circle cx="800" cy="505" r="260" fill="url(#sg)" opacity="0.7"/>
+<g stroke="#f7c88c" stroke-width="10" opacity="0.8">
+<line x1="800" y1="360" x2="800" y2="300"/>
+<line x1="700" y1="395" x2="660" y2="350"/>
+<line x1="900" y1="395" x2="940" y2="350"/>
+<line x1="645" y1="460" x2="590" y2="440"/>
+<line x1="955" y1="460" x2="1010" y2="440"/>
+</g>
+<circle cx="800" cy="505" r="115" fill="#ffc98a" stroke="#5a4636" stroke-width="4"/>
+<!-- ground -->
+<path d="M150,525 Q800,488 1450,525 L1450,860 Q800,900 150,860Z" fill="#e3f0d2" stroke="#5a4636" stroke-width="4"/>
+<!-- track -->
+<path d="M765,503 L835,503 L1150,870 L450,870Z" fill="#f5cdb0" stroke="#5a4636" stroke-width="4"/>
+<g stroke="#ffffff" stroke-width="5" opacity="0.9">
+<line x1="788" y1="505" x2="683" y2="868"/>
+<line x1="812" y1="505" x2="917" y2="868"/>
+</g>
+<!-- start line -->
+<path d="M522,785 L1078,785 L1088,800 L511,800Z" fill="#ffffff" stroke="#5a4636" stroke-width="3"/>
+<!-- goal -->
+<line x1="772" y1="503" x2="772" y2="470" stroke="#5a4636" stroke-width="3"/>
+<line x1="828" y1="503" x2="828" y2="470" stroke="#5a4636" stroke-width="3"/>
+<path d="M772,478 Q800,484 828,478" fill="none" stroke="#f28b9b" stroke-width="3"/>
+<line x1="845" y1="503" x2="845" y2="430" stroke="#5a4636" stroke-width="3"/>
+<path d="M845,432 L878,442 L845,454Z" fill="#f28b9b" stroke="#5a4636" stroke-width="3"/>
+<!-- student shadow -->
+<ellipse cx="800" cy="835" rx="95" ry="14" fill="#c9dcb6" opacity="0.8" stroke="none"/>
+<!-- legs -->
+<rect x="758" y="730" width="36" height="85" rx="12" fill="#5d6f93" stroke="#5a4636" stroke-width="4"/>
+<rect x="806" y="730" width="36" height="85" rx="12" fill="#5d6f93" stroke="#5a4636" stroke-width="4"/>
+<path d="M750,812 Q776,800 800,815 L800,830 L750,830Z" fill="#7a5b4a" stroke="#5a4636" stroke-width="4"/>
+<path d="M800,815 Q824,800 850,812 L850,830 L800,830Z" fill="#7a5b4a" stroke="#5a4636" stroke-width="4"/>
+<!-- left arm raised fist -->
+<path d="M738,620 Q690,640 682,585" fill="none" stroke="#5a4636" stroke-width="34"/>
+<path d="M738,620 Q690,640 682,585" fill="none" stroke="#7d8fb5" stroke-width="26"/>
+<circle cx="682" cy="572" r="20" fill="#ffe0c8" stroke="#5a4636" stroke-width="4"/>
+<!-- body -->
+<path d="M738,605 Q800,585 862,605 L872,745 Q800,758 728,745Z" fill="#7d8fb5" stroke="#5a4636" stroke-width="4"/>
+<line x1="800" y1="600" x2="800" y2="745" stroke="#5a4636" stroke-width="3" opacity="0.6"/>
+<!-- right arm with book -->
+<path d="M860,615 Q885,660 885,700" fill="none" stroke="#5a4636" stroke-width="34"/>
+<path d="M860,615 Q885,660 885,700" fill="none" stroke="#7d8fb5" stroke-width="26"/>
+<g transform="rotate(-8 890 720)">
+<rect x="862" y="680" width="62" height="82" rx="6" fill="#9fd4b0" stroke="#5a4636" stroke-width="4"/>
+<line x1="872" y1="680" x2="872" y2="762" stroke="#5a4636" stroke-width="3"/>
+<rect x="882" y="700" width="32" height="14" rx="3" fill="#ffffff" stroke="#5a4636" stroke-width="2"/>
+</g>
+<circle cx="884" cy="712" r="17" fill="#ffe0c8" stroke="#5a4636" stroke-width="4"/>
+<!-- collar -->
+<path d="M770,598 Q800,612 830,598 L826,588 Q800,596 774,588Z" fill="#ffffff" stroke="#5a4636" stroke-width="3"/>
+<!-- head back view -->
+<ellipse cx="728" cy="540" rx="13" ry="18" fill="#ffe0c8" stroke="#5a4636" stroke-width="4"/>
+<ellipse cx="872" cy="540" rx="13" ry="18" fill="#ffe0c8" stroke="#5a4636" stroke-width="4"/>
+<rect x="785" y="565" width="30" height="30" fill="#ffe0c8" stroke="#5a4636" stroke-width="4"/>
+<path d="M728,525 Q728,450 800,448 Q872,450 872,525 Q870,575 800,582 Q730,575 728,525Z" fill="#6b4f3e" stroke="#5a4636" stroke-width="4"/>
+<path d="M770,470 Q790,462 805,475" fill="none" stroke="#8c6a55" stroke-width="5"/>
+<path d="M800,450 Q812,432 826,440" fill="none" stroke="#5a4636" stroke-width="4"/>
+<ellipse cx="866" cy="552" rx="7" ry="5" fill="#f7a8a8" stroke="none" opacity="0.8"/>
+<!-- pencil icon -->
+<g transform="rotate(-35 300 260)">
+<rect x="240" y="245" width="110" height="30" rx="4" fill="#ffd77a" stroke="#5a4636" stroke-width="4"/>
+<rect x="340" y="245" width="22" height="30" rx="4" fill="#f5a8b8" stroke="#5a4636" stroke-width="4"/>
+<path d="M240,245 L205,260 L240,275Z" fill="#f7e2c4" stroke="#5a4636" stroke-width="4"/>
+<path d="M216,255 L205,260 L216,265Z" fill="#5a4636"/>
+</g>
+<!-- star icon -->
+<path d="M1300,200 L1316,236 L1355,240 L1326,266 L1334,305 L1300,285 L1266,305 L1274,266 L1245,240 L1284,236Z" fill="#ffe28a" stroke="#5a4636" stroke-width="4"/>
+<!-- sakura icon -->
+<g transform="translate(390 600)" fill="#fbc6d2" stroke="#5a4636" stroke-width="4">
+<ellipse cx="0" cy="-26" rx="16" ry="22"/>
+<ellipse cx="0" cy="-26" rx="16" ry="22" transform="rotate(72)"/>
+<ellipse cx="0" cy="-26" rx="16" ry="22" transform="rotate(144)"/>
+<ellipse cx="0" cy="-26" rx="16" ry="22" transform="rotate(216)"/>
+<ellipse cx="0" cy="-26" rx="16" ry="22" transform="rotate(288)"/>
+<circle cx="0" cy="0" r="10" fill="#ffe28a"/>
+</g>
+<!-- clock icon -->
+<g transform="translate(1230 590)">
+<circle cx="-30" cy="-48" r="14" fill="#f5a8b8" stroke="#5a4636" stroke-width="4"/>
+<circle cx="30" cy="-48" r="14" fill="#f5a8b8" stroke="#5a4636" stroke-width="4"/>
+<circle cx="0" cy="0" r="52" fill="#bfe3f0" stroke="#5a4636" stroke-width="4"/>
+<circle cx="0" cy="0" r="40" fill="#ffffff" stroke="#5a4636" stroke-width="3"/>
+<line x1="0" y1="0" x2="0" y2="-26" stroke="#5a4636" stroke-width="4"/>
+<line x1="0" y1="0" x2="18" y2="8" stroke="#5a4636" stroke-width="4"/>
+<circle cx="0" cy="0" r="4" fill="#5a4636"/>
+</g>
+<!-- sparkles -->
+<path d="M560,330 L566,345 L581,350 L566,355 L560,370 L554,355 L539,350 L554,345Z" fill="#fff0b0" stroke="#5a4636" stroke-width="3"/>
+<path d="M1060,330 L1065,342 L1077,347 L1065,352 L1060,364 L1055,352 L1043,347 L1055,342Z" fill="#fff0b0" stroke="#5a4636" stroke-width="3"/>
+</g>
+</svg>
