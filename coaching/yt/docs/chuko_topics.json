@@ -454,6 +454,17 @@
    "spec": "CHUKO_045_koukou_shienkin",
    "short": "SHORT_CHUKO_045",
    "date": "2026-12-05"
+  },
+  {
+   "no": 46,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "3人目の保育料は無料？（seido-note の表示1位の記事の動画版・記事には動画だけを入れる）",
+   "status": "done",
+   "spec": "CHUKO_046_sanninme_hoikuryo",
+   "short": "SHORT_CHUKO_046",
+   "date": "2026-12-05"
   }
  ]
 }

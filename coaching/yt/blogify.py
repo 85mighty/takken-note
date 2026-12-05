@@ -158,18 +158,22 @@ def embed_only(spec, spec_path, log=print):
     blog = spec["blog"]; skey = blog.get("site") or "takken"; site = publish_wp.site_url(skey); au = publish_wp.auth(skey)
     yt = youtube_url(spec)
     if not yt: sys.exit("YouTube URL がまだありません。スタジオで URL を入れてから、もう一度「ブログ発行」を押してください（この記事は動画の埋め込みだけを行います）")
-    found = publish_wp.call(site, "posts?" + urllib.parse.urlencode({"slug": blog["slug"], "status": "publish,draft,pending,future,private", "context": "edit"}), au)
-    if not found: sys.exit(f"記事が見つかりません: {site}/{blog['slug']}/")
-    post = found[0]; raw = (post.get("content") or {}).get("raw") or ""
     vid = re.search(r"(?:youtu\.be/|v=|shorts/)([\w-]{6,})", yt); vid = vid.group(1) if vid else yt
-    if vid in raw:
-        log(f"この記事にはもう動画が入っています（本文は変えていません）: {post['link']}")
-    else:
+    post = None
+    for slug in [blog["slug"]] + list(blog.get("also") or []):                      # blog.also = 同じ動画を入れる、ほかの記事のスラッグ
+        found = publish_wp.call(site, "posts?" + urllib.parse.urlencode({"slug": slug, "status": "publish,draft,pending,future,private", "context": "edit"}), au)
+        if not found:
+            if slug == blog["slug"]: sys.exit(f"記事が見つかりません: {site}/{slug}/")
+            log(f"※ 記事が見つかりません（飛ばします）: {site}/{slug}/"); continue
+        p = found[0]; raw = (p.get("content") or {}).get("raw") or ""
+        if post is None: post = p
+        if vid in raw:
+            log(f"この記事にはもう動画が入っています（本文は変えていません）: {p['link']}"); continue
         bdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "_blog_backup"); os.makedirs(bdir, exist_ok=True)
-        open(os.path.join(bdir, f"{blog['slug']}-{time.strftime('%Y%m%d-%H%M%S')}.html"), "w", encoding="utf-8").write(raw)
+        open(os.path.join(bdir, f"{slug}-{time.strftime('%Y%m%d-%H%M%S')}.html"), "w", encoding="utf-8").write(raw)
         head = _p("この記事の内容は、動画でも解説しています。") + "\n\n" + publish_wp.youtube_embed(yt) + "\n\n"
-        publish_wp.call(site, f"posts/{post['id']}", au, "POST", {"content": head + raw})
-        log(f"記事の先頭に動画を入れました（本文はそのまま）: {post['link']}")
+        publish_wp.call(site, f"posts/{p['id']}", au, "POST", {"content": head + raw})
+        log(f"記事の先頭に動画を入れました（本文はそのまま）: {p['link']}")
     sp = json.load(open(spec_path, encoding="utf-8")); sp.setdefault("blog", {}).update({"url": post["link"]})
     order = ["topic", "script", "draft", "voiced", "uploaded", "blogged"]
     if post.get("status") == "publish" and order.index(sp.get("status", "script")) < order.index("blogged"): sp["status"] = "blogged"
