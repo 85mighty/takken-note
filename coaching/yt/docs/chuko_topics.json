@@ -19,9 +19,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "年金生活者支援給付金｜もらえる人・金額・手続き",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_002_nenkin_shienkyufu",
+   "short": "SHORT_CHUKO_002",
+   "date": "2026-12-06"
   },
   {
    "no": 3,
