@@ -53,22 +53,25 @@ def product_box(heading: str, items, note: str = "", site_name: str = "制度ノ
     )
 
 def product_card(title: str, img: str, url: str, button_label: str = "Amazonで見る") -> str:
-    """상품 이미지+제목+큰 버튼 카드 (v2). img는 m.media-amazon.com 이미지 URL."""
+    """상품 이미지+제목+큰 버튼 카드 (v2.1). 버튼은 카드 가로 전체(flex 줄바꿈).
+    class sn-buy: 사이트 CSS에 샤인 애니메이션이 있으면 빛 효과(없어도 일반 버튼으로 동작)."""
     return (
-        "<div style='display:flex;gap:14px;align-items:flex-start;background:#fff;"
+        "<div style='display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;background:#fff;"
         "border:1px solid #eee;border-radius:10px;padding:14px;margin:0 0 12px;'>"
         f"<a href='{url}' target='_blank' rel='nofollow sponsored noopener' "
         "style='flex:0 0 96px;display:block;'>"
         f"<img src='{img}' alt='{title}' loading='lazy' "
         "style='width:96px;height:auto;border-radius:6px;display:block;'></a>"
         "<div style='flex:1;min-width:0;'>"
-        f"<p style='font-weight:700;font-size:0.92em;margin:0 0 12px;line-height:1.55;'>{title}</p>"
-        f"<a href='{url}' target='_blank' rel='nofollow sponsored noopener' "
+        f"<p style='font-weight:700;font-size:0.92em;margin:0;line-height:1.55;'>{title}</p>"
+        "</div>"
+        "<div style='flex:1 1 100%;'>"  # wpautop이 <a>를 <p>로 감싸는 것 방지용 블록 래퍼
+        f"<a href='{url}' target='_blank' rel='nofollow sponsored noopener' class='sn-buy' "
         "style='display:block;background:#ff9900;color:#111;font-weight:800;"
         "padding:14px 12px;border-radius:10px;text-decoration:none;font-size:1em;"
         "text-align:center;box-shadow:0 2px 5px rgba(0,0,0,.18);'>"
-        f"🛒 {button_label} →</a>"
-        "</div></div>"
+        f"🛒 {button_label} →</a></div>"
+        "</div>"
     )
 
 def outline_link(label: str, url: str) -> str:
