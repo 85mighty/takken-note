@@ -17,9 +17,10 @@
    "title": "欠陥クイズ「これは欠陥？」｜リングスリーブ・外装・ねじ締めの数字",
    "anim": "新しい場面（定規つきの絵で 5mm・10mm・20mm を見せ、○×）",
    "note": "公式『欠陥の判断基準』の数字だけ。12/7",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_001_kekkan",
+   "short": "SHORT_DENKO2_001",
+   "date": "2026-12-07"
   },
   {
    "no": 2,
