@@ -41,9 +41,10 @@
    "title": "複線図の描き方 4ステップ｜白は接地側・黒はスイッチへ",
    "anim": "新しい場面（線が順番に引かれる）。特定の候補問題の正解図ではなく一般的な回路で",
    "note": "12/9",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_002_fukusen",
+   "short": "SHORT_DENKO2_002",
+   "date": "2026-12-09"
   },
   {
    "no": 3,
