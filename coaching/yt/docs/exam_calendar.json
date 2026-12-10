@@ -3,7 +3,7 @@
  "exams": [
   {"exam": "第二種電気工事士 令和8年度下期 技能", "date": "2026-12-12 / 12-13", "verified": true,
    "source": "https://www.shiken.or.jp/construction/upload/r8kmousikomiannai2.pdf",
-   "sets": {"3weeks": "DENKO2_3weeks", "1week": "DENKO2_1week", "3days": "DENKO2_3days", "eve": "todo 12/11 (denko_topics #3)", "after": "todo 12/14 (denko_topics #4、12/13夜の公表を確認)", "result": "todo 2027-01-15 12:00 (denko_topics #6)"}},
+   "sets": {"3weeks": "DENKO2_3weeks", "1week": "DENKO2_1week", "3days": "DENKO2_3days", "eve": "DENKO2_eve", "after": "todo 12/14 (denko_topics #4、12/13夜の公表を確認)", "result": "todo 2027-01-15 12:00 (denko_topics #6)"}},
   {"exam": "賃貸不動産経営管理士 合格発表", "date": "2026-12-24", "verified": true, "note": "当日に結果の動画（合格点・合格率、予想との答え合わせ）。試験前セットは 2027年11月",
    "sets": {"result": "todo 12/24"}},
   {"exam": "マンション管理士 合格発表", "date": "2027-01-08", "verified": true, "note": "MANKAN_eve の notes", "sets": {"result": "todo 1/8"}},

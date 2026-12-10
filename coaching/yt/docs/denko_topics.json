@@ -53,9 +53,10 @@
    "title": "技能試験 前日・当日の最終チェック｜10:50着席・持ち物・合図のあとは触らない",
    "anim": "flow",
    "note": "12/11（12/10 に作ってもよい）。DENKO2_3days の続編。カウントダウン型の最優先",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_eve",
+   "short": "SHORT_denko2_eve",
+   "date": "2026-12-10"
   },
   {
    "no": 4,
