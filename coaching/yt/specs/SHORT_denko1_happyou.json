@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_denko1_happyou",
+ "outdir": "short_denko1_happyou",
+ "label": "【ショート】第一種電気工事士 合格発表は今日12時から｜正式は通知書・免状は実務経験3年",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。第一種電気工事士 下期技能試験の結果発表（12/11 12時 Web公表）、正式は 12/23 発送の試験結果通知書、免状は実務経験3年以上。本編 DENKO1_happyou へ誘導",
+ "created_at": "2026-12-11 10:40",
+ "short_target": "DENKO1_happyou",
+ "short_tags": "#第一種電気工事士 #電気工事士",
+ "short_badge": "電工一種",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 DENKO1_happyou の notes と同じ出典（試験センター お知らせ 12/8、免状のページ）。",
+ "slides": [
+  {
+   "title": "第一種電気工事士 合格発表",
+   "sub": "令和8年度 下期 技能試験",
+   "short_hook": "電工一種 合格発表\n今日12時から",
+   "short_photo": "ai:昼休みの職場の休憩室で、スマートフォンを両手で持って画面を見つめる50代の日本人男性。作業着。緊張した表情。文字は写さない",
+   "short_desc": "第一種電気工事士 下期技能試験の結果はWeb公表で12/11 12時から。正式な結果は12/23発送の通知書。",
+   "body": "<table><tr><th class='c'>いつ・何</th><th class='c'>内容</th></tr><tr class='now'><td class='c'><b>12/11 12時</b></td><td class='c'>Web公表</td></tr><tr><td class='c'><b>12/23</b> 発送予定</td><td class='c'><b>試験結果通知書</b>（正式）</td></tr><tr><td class='c'>免状</td><td class='c'>実務経験 <b>3年以上</b></td></tr></table><div class='key'>Webは確認用。<b>正式な結果は通知書</b></div>",
+   "speech": "第一種電気工事士、下期の技能試験。結果発表は、今日、12月11日の12時から、試験センターのサイトでWeb公表です。ただし、正式な結果は、12月23日に発送予定の、試験結果通知書で確認してください、とされています。そして、合格したら免状の手続き。第一種の免状には、3年以上の実務経験が必要で、合格する前の経験も対象になります。【Webは確認用、正式な結果は通知書】。学科免除のことは、本編でまとめています。受験した皆さん、おつかれさまでした。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}
