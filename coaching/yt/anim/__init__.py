@@ -4,7 +4,7 @@ spec の "anim": {"scene": "synapse", "script": [["intro", "読み上げ"], ...]
 ブラウザも外部サービスも使わない: PIL で 1 コマずつ描いて ffmpeg に流す → VPS でそのまま動く・お金がかからない・文字が崩れない。"""
 import importlib
 
-SCENES = ("synapse", "takken_exam", "takken_road", "flow", "assyaku", "kekkan", "fukusen", "quiz")
+SCENES = ("synapse", "takken_exam", "takken_road", "flow", "assyaku", "kekkan", "fukusen", "quiz", "sanro")
 
 def get(name):
     if name not in SCENES: raise ValueError(f"anim: 場面 '{name}' はありません（使えるもの: {', '.join(SCENES)}）")

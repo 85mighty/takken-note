@@ -76,9 +76,10 @@
    "title": "3路スイッチ・4路スイッチのしくみ｜電気の通り道が切り替わる",
    "anim": "新しい場面（スイッチで道が変わり、ランプが点く）",
    "note": "試験後も検索される",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_005_sanro",
+   "short": "SHORT_DENKO2_005",
+   "date": "2026-12-11"
   },
   {
    "no": 6,
