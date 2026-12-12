@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="820" cy="790" rx="420" ry="30" fill="#eef2ee" stroke="none"/>
+<!-- left gate -->
+<rect x="500" y="500" width="270" height="285" rx="22" fill="#e3eaf1"/>
+<rect x="500" y="500" width="270" height="40" rx="18" fill="#f5f8fb"/>
+<rect x="525" y="580" width="90" height="120" rx="12" fill="#cfdbe6"/>
+<rect x="705" y="490" width="62" height="24" rx="8" fill="#9fdccf"/>
+<circle cx="736" cy="502" r="7" fill="#e8fbf6"/>
+<path d="M770 560 L840 575 L840 615 L770 600 Z" fill="#ffc9a8"/>
+<!-- right gate -->
+<rect x="1010" y="520" width="200" height="265" rx="22" fill="#e3eaf1"/>
+<rect x="1010" y="520" width="200" height="38" rx="18" fill="#f5f8fb"/>
+<path d="M1010 575 L960 588 L960 625 L1010 612 Z" fill="#ffc9a8"/>
+<rect x="1100" y="600" width="80" height="110" rx="12" fill="#cfdbe6"/>
+<!-- sound arcs -->
+<path d="M705 470 Q690 450 700 430" fill="none" stroke="#7cc8b8"/>
+<path d="M730 462 Q730 440 745 425" fill="none" stroke="#7cc8b8"/>
+<path d="M680 482 Q660 470 655 450" fill="none" stroke="#7cc8b8"/>
+<!-- legs -->
+<path d="M835 610 L815 740" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M835 610 L815 740" fill="none" stroke-width="22" stroke="#6f7fa3"/>
+<path d="M895 610 L935 735" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M895 610 L935 735" fill="none" stroke-width="22" stroke="#6f7fa3"/>
+<path d="M790 742 Q790 725 815 728 L835 735 Q840 755 820 757 L795 757 Q788 752 790 742 Z" fill="#7a5a48"/>
+<path d="M920 738 Q925 722 945 727 L965 740 Q968 757 950 758 L928 757 Q918 750 920 738 Z" fill="#7a5a48"/>
+<!-- body -->
+<path d="M800 440 Q860 415 925 440 L935 625 L795 625 Z" fill="#8ea2c8"/>
+<path d="M840 432 L863 490 L885 432 Z" fill="#ffffff"/>
+<path d="M852 448 L874 448 L868 470 L858 470 Z" fill="#f4a3a8"/>
+<path d="M863 490 L863 615" fill="none"/>
+<!-- bag strap and bag -->
+<path d="M815 445 L935 570" fill="none" stroke-width="14" stroke="#5a4636"/>
+<path d="M815 445 L935 570" fill="none" stroke-width="8" stroke="#b58a66"/>
+<rect x="905" y="545" width="120" height="90" rx="16" fill="#d8b28c"/>
+<path d="M905 575 L1025 575" fill="none"/>
+<rect x="952" y="568" width="26" height="18" rx="5" fill="#f3e1b6"/>
+<!-- right arm on strap -->
+<path d="M920 450 Q950 500 935 540" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M920 450 Q950 500 935 540" fill="none" stroke-width="22" stroke="#8ea2c8"/>
+<circle cx="933" cy="546" r="14" fill="#ffe3cf"/>
+<!-- left arm reaching to reader -->
+<path d="M810 455 Q775 470 752 488" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M810 455 Q775 470 752 488" fill="none" stroke-width="22" stroke="#8ea2c8"/>
+<rect x="700" y="456" width="62" height="40" rx="7" fill="#a9d4f2" transform="rotate(-12 731 476)"/>
+<path d="M710 470 L740 464" fill="none" stroke="#ffffff" stroke-width="4" transform="rotate(-12 731 476)"/>
+<circle cx="752" cy="486" r="15" fill="#ffe3cf"/>
+<!-- head -->
+<circle cx="862" cy="330" r="88" fill="#ffe3cf"/>
+<path d="M775 335 Q765 240 860 238 Q960 238 950 340 Q935 290 900 280 Q860 300 800 290 Q785 305 775 335 Z" fill="#6b4a3a"/>
+<path d="M775 330 Q770 380 785 395 L792 330 Z" fill="#6b4a3a"/>
+<path d="M950 330 Q955 380 940 395 L933 330 Z" fill="#6b4a3a"/>
+<circle cx="830" cy="338" r="7" fill="#5a4636" stroke="none"/>
+<circle cx="895" cy="338" r="7" fill="#5a4636" stroke="none"/>
+<path d="M848 368 Q862 382 878 368" fill="none"/>
+<ellipse cx="808" cy="362" rx="14" ry="8" fill="#ffb9b5" stroke="none" opacity="0.8"/>
+<ellipse cx="918" cy="362" rx="14" ry="8" fill="#ffb9b5" stroke="none" opacity="0.8"/>
+<!-- clock icon -->
+<circle cx="300" cy="230" r="70" fill="#fff4d6"/>
+<circle cx="300" cy="230" r="54" fill="#ffffff"/>
+<path d="M300 230 L300 195 M300 230 L325 242" fill="none"/>
+<circle cx="300" cy="230" r="5" fill="#5a4636"/>
+<path d="M245 165 L265 178 M355 165 L335 178" fill="none"/>
+<!-- train icon -->
+<rect x="1250" y="150" width="170" height="170" rx="40" fill="#bfe3c7"/>
+<rect x="1275" y="180" width="120" height="60" rx="14" fill="#e8f6ff"/>
+<rect x="1250" y="255" width="170" height="20" fill="#f7d58a"/>
+<circle cx="1285" cy="295" r="9" fill="#fff6c8"/>
+<circle cx="1385" cy="295" r="9" fill="#fff6c8"/>
+<path d="M1280 320 L1265 345 M1390 320 L1405 345 M1255 345 L1415 345" fill="none"/>
+<!-- pass card icon -->
+<rect x="250" y="470" width="150" height="100" rx="14" fill="#a9d4f2" transform="rotate(-8 325 520)"/>
+<rect x="265" y="488" width="40" height="30" rx="5" fill="#f7d58a" transform="rotate(-8 325 520)"/>
+<path d="M320 530 L385 520 M320 548 L370 541" fill="none" stroke="#ffffff" stroke-width="6" transform="rotate(-8 325 520)"/>
+<!-- sparkles -->
+<path d="M1300 520 L1310 545 L1335 555 L1310 565 L1300 590 L1290 565 L1265 555 L1290 545 Z" fill="#fff0a8"/>
+<path d="M640 380 L646 395 L661 401 L646 407 L640 422 L634 407 L619 401 L634 395 Z" fill="#fff0a8"/>
+</g>
+</svg>

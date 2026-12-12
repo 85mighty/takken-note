@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="800" cy="800" rx="560" ry="40" fill="#f3efe6" stroke="none"/>
+<circle cx="800" cy="450" r="330" fill="#fdf6e8" stroke="none"/>
+
+<!-- Pension booklet (left) -->
+<g transform="rotate(-8 430 560)">
+<rect x="320" y="420" width="220" height="290" rx="16" fill="#8fb8e0"/>
+<rect x="320" y="420" width="26" height="290" rx="10" fill="#7aa6d2"/>
+<circle cx="445" cy="530" r="44" fill="#eaf3fb"/>
+<circle cx="445" cy="530" r="24" fill="#f7c9a8"/>
+<path d="M445 512 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2z" fill="#fff6d6" stroke-width="3"/>
+<rect x="385" y="610" width="120" height="14" rx="7" fill="#eaf3fb" stroke="none"/>
+<rect x="400" y="640" width="90" height="12" rx="6" fill="#eaf3fb" stroke="none"/>
+</g>
+<!-- coin stack on booklet -->
+<g>
+<ellipse cx="500" cy="440" rx="44" ry="14" fill="#e8b84f"/>
+<rect x="456" y="412" width="88" height="28" fill="#f5d27a" stroke="none"/>
+<path d="M456 412 v28 M544 412 v28"/>
+<ellipse cx="500" cy="412" rx="44" ry="14" fill="#f5d27a"/>
+<rect x="456" y="384" width="88" height="28" fill="#f5d27a" stroke="none"/>
+<path d="M456 384 v28 M544 384 v28"/>
+<ellipse cx="500" cy="384" rx="44" ry="14" fill="#f8de95"/>
+<ellipse cx="500" cy="384" rx="26" ry="7" fill="none" stroke="#d9a845" stroke-width="3"/>
+</g>
+
+<!-- Passbook (right) -->
+<g transform="rotate(6 1180 600)">
+<path d="M1050 470 h135 v250 h-135z" fill="#d6eedd"/>
+<path d="M1185 470 h135 v250 h-135z" fill="#e6f5ea"/>
+<path d="M1185 470 v250" />
+<g stroke="#a8cdb3" stroke-width="5">
+<path d="M1075 520 h85 M1075 560 h85 M1075 600 h85 M1075 640 h60"/>
+<path d="M1210 520 h85 M1210 560 h85 M1210 600 h85 M1210 640 h60"/>
+</g>
+<rect x="1225" y="665" width="70" height="30" rx="8" fill="#f9d7d3" stroke-width="3"/>
+</g>
+<!-- coins landing on passbook -->
+<g>
+<ellipse cx="1190" cy="455" rx="40" ry="13" fill="#e8b84f"/>
+<rect x="1150" y="430" width="80" height="25" fill="#f5d27a" stroke="none"/>
+<path d="M1150 430 v25 M1230 430 v25"/>
+<ellipse cx="1190" cy="430" rx="40" ry="13" fill="#f8de95"/>
+<g transform="rotate(-15 1210 350)">
+<ellipse cx="1210" cy="350" rx="36" ry="36" fill="#f5d27a"/>
+<circle cx="1210" cy="350" r="22" fill="none" stroke="#d9a845" stroke-width="4"/>
+</g>
+<circle cx="1275" cy="270" r="26" fill="#f5d27a"/>
+<circle cx="1275" cy="270" r="15" fill="none" stroke="#d9a845" stroke-width="3"/>
+<path d="M1150 330 v-30 M1135 300 l15 -18 15 18" fill="none" stroke="#f0a7a0" stroke-width="5"/>
+</g>
+
+<!-- Person -->
+<path d="M700 760 q-10 -170 30 -250 q70 -40 140 0 q40 80 30 250z" fill="#bfe3c7"/>
+<path d="M770 500 l30 40 30 -40" fill="#fff"/>
+<!-- left arm pointing to booklet -->
+<path d="M735 530 q-60 40 -110 60" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M735 530 q-60 40 -110 60" fill="none" stroke-width="22" stroke="#bfe3c7"/>
+<circle cx="615" cy="594" r="20" fill="#fde3cf"/>
+<!-- right arm raised with coin -->
+<path d="M865 530 q60 -40 75 -120" fill="none" stroke-width="30" stroke="#5a4636"/>
+<path d="M865 530 q60 -40 75 -120" fill="none" stroke-width="22" stroke="#bfe3c7"/>
+<circle cx="945" cy="300" r="34" fill="#f5d27a"/>
+<circle cx="945" cy="300" r="20" fill="none" stroke="#d9a845" stroke-width="4"/>
+<circle cx="942" cy="395" r="21" fill="#fde3cf"/>
+<!-- legs -->
+<rect x="735" y="740" width="50" height="40" rx="10" fill="#8a9fc4"/>
+<rect x="815" y="740" width="50" height="40" rx="10" fill="#8a9fc4"/>
+<!-- head -->
+<circle cx="800" cy="390" r="100" fill="#fde3cf"/>
+<path d="M700 385 q-5 -110 100 -110 q105 0 100 110 q-30 -60 -90 -55 q-20 20 -70 15 q-25 10 -40 40z" fill="#9b6b4a"/>
+<circle cx="760" cy="400" r="8" fill="#5a4636" stroke="none"/>
+<circle cx="840" cy="400" r="8" fill="#5a4636" stroke="none"/>
+<ellipse cx="740" cy="432" rx="16" ry="9" fill="#f7b5b0" stroke="none" opacity="0.8"/>
+<ellipse cx="860" cy="432" rx="16" ry="9" fill="#f7b5b0" stroke="none" opacity="0.8"/>
+<path d="M780 432 q20 26 40 0z" fill="#f08f86"/>
+
+<!-- sparkles -->
+<g fill="#ffe28a" stroke-width="3">
+<path d="M1010 230 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7z"/>
+<path d="M600 300 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+<path d="M1330 400 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+</g>
+<g fill="#f9c9cf" stroke="none">
+<circle cx="660" cy="230" r="8"/>
+<circle cx="1070" cy="330" r="7"/>
+<circle cx="380" cy="360" r="7"/>
+</g>
+</g>
+</svg>

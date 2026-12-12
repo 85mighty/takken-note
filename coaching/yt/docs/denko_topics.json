@@ -1,0 +1,361 @@
+{
+ "about": "第二種電気工事士 アニメ解説シリーズ（月・水・金に1本ずつ、no の順）。2026-12-05 ユーザー決定: 看護師国試シリーズを止めて電気工事士に切り替え（視聴者は40〜60代男性。電工二種のショートは2時間で980回、看護は1日13〜31回）。作ったら status=done・spec・short を入れる。足りなくなったら同じ形で追加する。 2026-12-07: 登録者が増えるのは試験前のカウントダウン型（docs/COUNTDOWN_SERIES.md）。試験日が近い時はそれを最優先。",
+ "exam": {
+  "令和8年度下期 技能": "2026-12-12（土）又は 12-13（日） 11:30〜12:10、結果発表 2027-01-15 12:00",
+  "令和9年度上期": "申込み 3/15〜4/5、学科CBT 4/20〜6/4、技能 7/17（土）又は 7/18（日）。学科は CBT 方式に移行"
+ },
+ "playlists": {
+  "ginou": "【第二種電気工事士】技能試験｜欠陥・複線図・圧着マークをアニメで",
+  "gakka": "【第二種電気工事士】学科試験をアニメで解説",
+  "after": "【第二種電気工事士】技能試験｜欠陥・複線図・圧着マークをアニメで"
+ },
+ "items": [
+  {
+   "no": 1,
+   "phase": "ginou",
+   "kind": "short+long",
+   "title": "欠陥クイズ「これは欠陥？」｜リングスリーブ・外装・ねじ締めの数字",
+   "anim": "新しい場面（定規つきの絵で 5mm・10mm・20mm を見せ、○×）",
+   "note": "公式『欠陥の判断基準』の数字だけ。12/7",
+   "status": "done",
+   "spec": "DENKO2_001_kekkan",
+   "short": "SHORT_DENKO2_001",
+   "date": "2026-12-07"
+  },
+  {
+   "no": 1.5,
+   "phase": "ginou",
+   "kind": "short+long",
+   "title": "技能試験 あと3日で間に合う？｜3日でやること3つ・見直し5分の順番",
+   "anim": "flow",
+   "note": "12/9 公開の想定。カウントダウン型（docs/COUNTDOWN_SERIES.md）。12/7 に前倒しで作成",
+   "status": "done",
+   "spec": "DENKO2_3days",
+   "short": "SHORT_denko2_3days",
+   "date": "2026-12-07"
+  },
+  {
+   "no": 2,
+   "phase": "ginou",
+   "kind": "short+long",
+   "title": "複線図の描き方 4ステップ｜白は接地側・黒はスイッチへ",
+   "anim": "新しい場面（線が順番に引かれる）。特定の候補問題の正解図ではなく一般的な回路で",
+   "note": "12/9",
+   "status": "done",
+   "spec": "DENKO2_002_fukusen",
+   "short": "SHORT_DENKO2_002",
+   "date": "2026-12-09"
+  },
+  {
+   "no": 3,
+   "phase": "ginou",
+   "kind": "short+long",
+   "title": "技能試験 前日・当日の最終チェック｜10:50着席・持ち物・合図のあとは触らない",
+   "anim": "flow",
+   "note": "12/11（12/10 に作ってもよい）。DENKO2_3days の続編。カウントダウン型の最優先",
+   "status": "done",
+   "spec": "DENKO2_eve",
+   "short": "SHORT_denko2_eve",
+   "date": "2026-12-10"
+  },
+  {
+   "no": 4,
+   "phase": "after",
+   "kind": "short+long",
+   "title": "技能試験 おつかれさまでした｜出題された候補問題・欠陥の自己チェック・結果発表は1/15",
+   "anim": "flow・表",
+   "note": "12/13 夜に問題・解答が公表される → 12/14 に作る。出題番号は公式の公表で確認。DENKO2_3days で『試験のあとの流れもお伝えします』と予告済み → 必ず作る",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 5,
+   "phase": "after",
+   "kind": "long",
+   "title": "3路スイッチ・4路スイッチのしくみ｜電気の通り道が切り替わる",
+   "anim": "新しい場面（スイッチで道が変わり、ランプが点く）",
+   "note": "試験後も検索される",
+   "status": "done",
+   "spec": "DENKO2_005_sanro",
+   "short": "SHORT_DENKO2_005",
+   "date": "2026-12-11"
+  },
+  {
+   "no": 6,
+   "phase": "after",
+   "kind": "long",
+   "title": "第二種電気工事士 合格したら｜免状の申請・できる工事・次の資格（第一種・認定電気工事従事者）",
+   "anim": "flow",
+   "note": "1/15 の結果発表に合わせる",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 7,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "第二種電気工事士とは｜50代からでも取れる？試験日程・費用・合格率（令和9年度）",
+   "anim": "flow（申込み→学科CBT→技能→免状）",
+   "note": "中高年シリーズ #5 と同じ動画",
+   "status": "done",
+   "spec": "CHUKO_005_denko2_50dai",
+   "short": "SHORT_CHUKO_005",
+   "date": "2026-12-12"
+  },
+  {
+   "no": 8,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "オームの法則｜電圧・電流・抵抗を水の流れで覚える",
+   "anim": "新しい場面（水路のたとえ）",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 9,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "直列と並列｜合成抵抗の計算",
+   "anim": "新しい場面または表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 10,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電力と電力量｜W と Wh のちがい・電気料金の計算",
+   "anim": "表・flow",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 11,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "単相2線式と単相3線式｜100V と 200V が取れるしくみ",
+   "anim": "新しい場面（中性線）",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 12,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電線の太さと許容電流｜1.6mm・2.0mm・2.6mm",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 13,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "過電流遮断器と配線用遮断器｜ブレーカーが落ちるしくみ",
+   "anim": "新しい場面",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 14,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "漏電遮断器｜漏電を見つけるしくみ・省略できる場合",
+   "anim": "新しい場面",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 15,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "接地工事｜A種・B種・C種・D種のちがい",
+   "anim": "表・flow",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 16,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "絶縁抵抗と接地抵抗｜測り方と基準値",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 17,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "配線図の図記号①｜スイッチ・コンセント",
+   "anim": "表（図記号は自分で描く）",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 18,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "配線図の図記号②｜照明器具・配線",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 19,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "工具の鑑別｜名前と使い道",
+   "anim": "写真（ai:）＋表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 20,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "材料の鑑別｜ケーブル・電線管・ボックス",
+   "anim": "写真（ai:）＋表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 21,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電線の接続｜リングスリーブと差込形コネクタ",
+   "anim": "assyaku",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 22,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "金属管工事・合成樹脂管工事・ケーブル工事｜施工できる場所",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 23,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "三相誘導電動機｜回転の向き・始動のしかた",
+   "anim": "新しい場面",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 24,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "力率と進相コンデンサ",
+   "anim": "表・flow",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 25,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電気工事士法｜できる工事・できない工事・免状",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 26,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電気工事業法と電気用品安全法｜PSEマーク",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 27,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "電気設備技術基準｜電圧の区分（低圧・高圧・特別高圧）",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 28,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "屋内配線の検査｜竣工検査の順番",
+   "anim": "flow",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 29,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "学科試験 CBT方式の受け方｜会場予約・当日の流れ（令和9年度から）",
+   "anim": "flow",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 30,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "学科試験 過去問の使い方｜何年分・何周",
+   "anim": "表",
+   "note": "",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "about": "中高年（40〜60代男性が中心の NIPPONリアル の視聴者）向けの 資格・制度 シリーズ。火・木・土・日に1本ずつ、no の順に作る。作ったら status=done・spec・short を入れる。足りなくなったら同じ形で追加する。",
+ "audience": "YouTube アナリティクス（2026/11/5〜12/2）: 男性83%、45〜54歳30%・55〜64歳23%・35〜44歳21%・25〜34歳15%・65歳以上7.5%",
+ "items": [
+  {
+   "no": 1,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "教育訓練給付金｜資格の受講料が戻る3つのコース（一般・特定一般・専門実践）",
+   "status": "done",
+   "spec": "CHUKO_001_kyouiku_kyufu",
+   "short": "SHORT_CHUKO_001",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 2,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "年金生活者支援給付金｜もらえる人・金額・手続き",
+   "status": "done",
+   "spec": "CHUKO_002_nenkin_shienkyufu",
+   "short": "SHORT_CHUKO_002",
+   "date": "2026-12-06"
+  },
+  {
+   "no": 3,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "50代から取る資格の選び方｜仕事・年金・体力から考える",
+   "status": "done",
+   "spec": "CHUKO_003_shikaku_erabikata",
+   "short": "SHORT_CHUKO_003",
+   "date": "2026-12-08"
+  },
+  {
+   "no": 4,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "年金をもらっていても確定申告はいる？（確定申告不要制度）",
+   "status": "todo",
+   "spec": "",
+   "short": "",
+   "note": "2026-12-12: 国税庁 nta.go.jp をこの環境から読めず（403・取得不可）延期。国税庁以外の公式（日本年金機構・政府広報など）で確認できれば作る"
+  },
+  {
+   "no": 5,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "第二種電気工事士｜50代からでも取れる？日程・合格率・費用",
+   "status": "done",
+   "spec": "CHUKO_005_denko2_50dai",
+   "short": "SHORT_CHUKO_005",
+   "date": "2026-12-12"
+  },
+  {
+   "no": 6,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "医療費控除とセルフメディケーション税制｜どちらが得？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 7,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "定年後の再就職で使いやすい資格",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 8,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "在職老齢年金｜働きながら年金はいくら減る？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 9,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "高年齢雇用継続給付｜60歳以降に給料が下がったとき",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 10,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "定年後の健康保険｜任意継続・国民健康保険・家族の扶養",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 11,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "危険物取扱者 乙種第4類｜何ができる？合格率と勉強時間",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 12,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "年金の繰り上げ・繰り下げ｜何歳からもらうといくら変わる？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 13,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "FP2級・3級｜お金の知識を資格にする",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 14,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "ねんきん定期便の見方｜ここだけ確認",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 15,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "ビル管（建築物環境衛生管理技術者）｜受験資格と合格率",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 16,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "高額療養費制度｜医療費の上限はいくら？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 17,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "失業保険（基本手当）のもらい方｜手続き・金額と日数・受給中のアルバイトの申告（ユーザー依頼で前倒し）",
+   "status": "done",
+   "spec": "CHUKO_017_shitsugyou",
+   "short": "SHORT_CHUKO_017",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 18,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "加給年金と振替加算｜年下の配偶者がいる人",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 19,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "行政書士｜50代からの挑戦は現実的？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 20,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "介護保険｜自己負担の割合と申請の流れ",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 21,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "消防設備士｜甲種・乙種のちがいと仕事",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 22,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "遺族年金のしくみ｜誰がいくらもらえる？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 23,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "登録販売者｜ドラッグストアで働く資格",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 24,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "相続した空き家の3,000万円特別控除",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 25,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "社会保険労務士｜年金と労務の専門家",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 26,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "退職金の税金｜退職所得控除のしくみ",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 27,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "日商簿記2級｜経理の仕事と再就職",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 28,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "親の介護と介護休業給付",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 29,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "第三種電気主任技術者（電験三種）｜難易度と求人",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 30,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "相続税の基礎控除｜申告が必要になるのはいくらから？",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 31,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "2級管工事施工管理技士｜実務経験と受験",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 32,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "住民税非課税世帯とは｜基準と受けられる支援",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 33,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "介護職員初任者研修｜50代からの介護の仕事",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 34,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "マイナ保険証と資格確認書",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 35,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "職業訓練（ハロートレーニング）｜無料で学べる職業訓練と給付",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 36,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "障害年金の基本｜もらえる条件",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 37,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "マンション管理士・管理業務主任者｜50代からの挑戦",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 38,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "国民年金の任意加入と付加年金",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 39,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "宅建｜50代から受ける人へ",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 40,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "70歳までの就業機会（高年齢者雇用安定法）",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 41,
+   "kind": "shikaku",
+   "blog_site": "takken",
+   "playlist": "50代からの資格",
+   "title": "賃貸不動産経営管理士｜不動産の仕事に近い国家資格",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 42,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "固定資産税のしくみ｜通知書の見方",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 43,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "住宅ローン控除｜中古住宅・50代の借入",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 44,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "年金振込通知書の見方｜手取りが変わる理由",
+   "status": "todo",
+   "spec": "",
+   "short": ""
+  },
+  {
+   "no": 45,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "高校無償化（就学支援金）はいつ申請？（seido-note の人気記事の動画版・記事には動画だけを入れる）",
+   "status": "done",
+   "spec": "CHUKO_045_koukou_shienkin",
+   "short": "SHORT_CHUKO_045",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 46,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "3人目の保育料は無料？（seido-note の表示1位の記事の動画版・記事には動画だけを入れる）",
+   "status": "done",
+   "spec": "CHUKO_046_sanninme_hoikuryo",
+   "short": "SHORT_CHUKO_046",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 47,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "通学定期券の買い方・学割（seido-note の記事の動画版・記事の本文も書き直す）",
+   "status": "done",
+   "spec": "CHUKO_047_tsugaku_teiki",
+   "short": "SHORT_CHUKO_047",
+   "date": "2026-12-05"
+  },
+  {
+   "no": 48,
+   "kind": "seido",
+   "blog_site": "seido",
+   "playlist": "年金・給付金・制度のリアル",
+   "title": "就学援助とは（seido-note の記事の動画版・記事の本文も書き直す）",
+   "status": "done",
+   "spec": "CHUKO_048_shugaku_enjo",
+   "short": "SHORT_CHUKO_048",
+   "date": "2026-12-05"
+  }
+ ]
+}

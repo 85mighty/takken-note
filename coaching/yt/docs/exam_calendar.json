@@ -1,0 +1,101 @@
+{
+ "about": "카운트다운 세트(docs/COUNTDOWN_SERIES.md)용 시험 달력. 예약 작업이 매번 먼저 읽는다. verified=false 는 만들기 전에 공식 페이지에서 확인. 세트를 만들면 sets 에 spec 이름을 적는다.",
+ "exams": [
+  {
+   "exam": "第二種電気工事士 令和8年度下期 技能",
+   "date": "2026-12-12 / 12-13",
+   "verified": true,
+   "source": "https://www.shiken.or.jp/construction/upload/r8kmousikomiannai2.pdf",
+   "sets": {
+    "3weeks": "DENKO2_3weeks",
+    "1week": "DENKO2_1week",
+    "3days": "DENKO2_3days",
+    "eve": "DENKO2_eve",
+    "after": "todo 12/14 (denko_topics #4、12/13夜の公表を確認)",
+    "result": "todo 2027-01-15 12:00 (denko_topics #6)"
+   }
+  },
+  {
+   "exam": "第一種電気工事士 令和8年度下期 技能 合格発表",
+   "date": "2026-12-11 12:00（Web公表）／通知書 12-23 発送予定",
+   "verified": true,
+   "source": "https://www.shiken.or.jp/ecee-overview/news/2026/12/001989.html",
+   "sets": {
+    "result": "DENKO1_happyou"
+   },
+   "note": "2026-12-11 ユーザーが指摘して作成（カレンダーに入っていなかった）。第一種の次の試験日程は未確認"
+  },
+  {
+   "exam": "賃貸不動産経営管理士 合格発表",
+   "date": "2026-12-24",
+   "verified": true,
+   "note": "当日に結果の動画（合格点・合格率、予想との答え合わせ）。試験前セットは 2027年11月",
+   "sets": {
+    "result": "todo 12/24"
+   }
+  },
+  {
+   "exam": "マンション管理士 合格発表",
+   "date": "2027-01-08",
+   "verified": true,
+   "note": "MANKAN_eve の notes",
+   "sets": {
+    "result": "todo 1/8"
+   }
+  },
+  {
+   "exam": "管理業務主任者 合格発表",
+   "date": "2027-01-15",
+   "verified": true,
+   "note": "KANGYO_eve の notes（マンション管理業協会の受験案内）。電工二種の結果発表と同じ日",
+   "sets": {
+    "result": "todo 1/15"
+   }
+  },
+  {
+   "exam": "第三種電気主任技術者（電験三種）令和8年度下期",
+   "date": "CBT 2027-02-04〜02-28 / 筆記 2027-03-21",
+   "verified": false,
+   "note": "日付は予備校サイト（アガルート・TAC）の記載。作る前に試験センター https://www.shiken.or.jp/ で確認。視聴者が電気工事士と重なる。筆記 3/21 に合わせて あと3週間(2/26頃)・あと1週間(3/12頃)・あと3日(3/17頃)・前日(3/19頃)。CBT は『受ける前に』1本（1月下旬）",
+   "sets": {
+    "cbt_before": "todo",
+    "3weeks": "todo",
+    "1week": "todo",
+    "3days": "todo",
+    "eve": "todo",
+    "after": "todo"
+   }
+  },
+  {
+   "exam": "第二種電気工事士 令和9年度上期",
+   "date": "申込み 2027-03-15〜04-05 / 学科CBT 04-20〜06-04 / 技能 2027-07-17・18",
+   "verified": true,
+   "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
+   "note": "申込み開始の週に『申込み・学科免除』1本。技能は 6/26頃から3週間前セット。学科は CBT なので denko_topics の gakka シリーズで。CHUKO_005_denko2_50dai（12/12）が『50代からでも取れる？・日程』の入門編",
+   "sets": {
+    "moushikomi": "todo",
+    "3weeks": "todo",
+    "1week": "todo",
+    "3days": "todo",
+    "eve": "todo",
+    "after": "todo"
+   }
+  },
+  {
+   "exam": "第一種電気工事士 令和9年度",
+   "date": "上期 申込 2027-02-12〜03-01／学科CBT 04-01〜05-08／技能 07-03　下期 申込 07-26〜08-12／学科CBT 09-08〜10-15／技能 11-20",
+   "verified": true,
+   "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
+   "note": "第二種より早い。上期の申込み開始（2/12）の週に1本、技能 7/3 に向けて3週間前セット",
+   "sets": {
+    "moushikomi": "todo",
+    "3weeks": "todo",
+    "1week": "todo",
+    "3days": "todo",
+    "eve": "todo",
+    "after": "todo"
+   }
+  }
+ ],
+ "candidates": "日程が1日で決まる試験で、視聴者（40〜60代男性）が受けるもの。追加前に公式で日程確認: 第一種電気工事士、1級・2級電気工事施工管理技士、宅建（10月）、行政書士（11月）、マンション管理士・管理業務主任者（11〜12月）、賃管士（11月）"
+}
