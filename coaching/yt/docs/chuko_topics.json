@@ -43,7 +43,8 @@
    "title": "年金をもらっていても確定申告はいる？（確定申告不要制度）",
    "status": "todo",
    "spec": "",
-   "short": ""
+   "short": "",
+   "note": "2026-12-12: 国税庁 nta.go.jp をこの環境から読めず（403・取得不可）延期。国税庁以外の公式（日本年金機構・政府広報など）で確認できれば作る"
   },
   {
    "no": 5,
@@ -51,9 +52,10 @@
    "blog_site": "takken",
    "playlist": "50代からの資格",
    "title": "第二種電気工事士｜50代からでも取れる？日程・合格率・費用",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_005_denko2_50dai",
+   "short": "SHORT_CHUKO_005",
+   "date": "2026-12-12"
   },
   {
    "no": 6,

@@ -71,7 +71,22 @@
    "date": "申込み 2027-03-15〜04-05 / 学科CBT 04-20〜06-04 / 技能 2027-07-17・18",
    "verified": true,
    "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
-   "note": "申込み開始の週に『申込み・学科免除』1本。技能は 6/26頃から3週間前セット。学科は CBT なので denko_topics の gakka シリーズで",
+   "note": "申込み開始の週に『申込み・学科免除』1本。技能は 6/26頃から3週間前セット。学科は CBT なので denko_topics の gakka シリーズで。CHUKO_005_denko2_50dai（12/12）が『50代からでも取れる？・日程』の入門編",
+   "sets": {
+    "moushikomi": "todo",
+    "3weeks": "todo",
+    "1week": "todo",
+    "3days": "todo",
+    "eve": "todo",
+    "after": "todo"
+   }
+  },
+  {
+   "exam": "第一種電気工事士 令和9年度",
+   "date": "上期 申込 2027-02-12〜03-01／学科CBT 04-01〜05-08／技能 07-03　下期 申込 07-26〜08-12／学科CBT 09-08〜10-15／技能 11-20",
+   "verified": true,
+   "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
+   "note": "第二種より早い。上期の申込み開始（2/12）の週に1本、技能 7/3 に向けて3週間前セット",
    "sets": {
     "moushikomi": "todo",
     "3weeks": "todo",
