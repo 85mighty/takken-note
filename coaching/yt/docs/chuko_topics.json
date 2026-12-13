@@ -65,7 +65,8 @@
    "title": "医療費控除とセルフメディケーション税制｜どちらが得？",
    "status": "todo",
    "spec": "",
-   "short": ""
+   "short": "",
+   "note": "2026-12-13: 国税庁のページが読めないため延期"
   },
   {
    "no": 7,
@@ -83,9 +84,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "在職老齢年金｜働きながら年金はいくら減る？",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_008_zaishoku_rourei",
+   "short": "SHORT_CHUKO_008",
+   "date": "2026-12-13"
   },
   {
    "no": 9,
