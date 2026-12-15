@@ -95,9 +95,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "高年齢雇用継続給付｜60歳以降に給料が下がったとき",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_009_kounenrei_keizoku",
+   "short": "SHORT_CHUKO_009",
+   "date": "2026-12-15"
   },
   {
    "no": 10,
