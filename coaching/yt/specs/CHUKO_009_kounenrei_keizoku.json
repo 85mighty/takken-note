@@ -169,5 +169,13 @@
   "use_refs": true,
   "provider": "auto",
   "scene": "給与明細を手に、少し驚いた表情でこちらを見る60代前半の日本人男性（上半身・写真風）。作業着の上着。背景は職場の事務所"
+ },
+ "auto_error": {
+  "at": "2026-12-16 12:20:19",
+  "steps": [
+   "blog"
+  ],
+  "rc": "1",
+  "tail": "SEIDO_WP_USER 가 없습니다. /root/takken-note/.wp_seido_user 에 저장하거나, seido-tube 의 .env 에 넣어 주세요.\n"
  }
 }
