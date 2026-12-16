@@ -200,7 +200,7 @@ textarea.desc{min-height:260px;font-size:13px;line-height:1.5}
   </div>
   <div class="pane" id="pane-bl">
   <div class="card">
-    <h3>블로그 (takken.ekunblog.com)</h3>
+    <h3>블로그 (<span id="bl_site">takken.ekunblog.com</span>)</h3>
     <label>슬러그 (URL 끝부분・영문 소문자와 하이픈)</label><input type="text" id="bl_slug">
     <label>글 제목</label><input type="text" id="bl_title">
     <label>요약 (도입문・설명란 첫머리에도 사용)</label><textarea id="bl_ex" style="min-height:60px"></textarea>
@@ -324,6 +324,7 @@ function fillMeta(){
   $("#yt_title").value = yt.title || ""; $("#yt_desc").value = yt.description || ""; $("#yt_tags").value = (yt.tags || []).join(", ");
   $("#yt_url").value = yt.url || ((REG.videos || []).find(v => v.key === NAME) || {}).url || "";
   $("#bl_slug").value = bl.slug || ""; $("#bl_title").value = bl.title || ""; $("#bl_ex").value = bl.excerpt || "";
+  $("#bl_site").textContent = bl.site === "seido" ? "seido-note.com" : "takken.ekunblog.com";   // spec 의 blog.site 에 맞춰 표시
   $("#blurl").innerHTML = bl.url ? `발행됨: <a href="${esc(bl.url)}" target="_blank">${esc(bl.url)}</a>` : "아직 발행하지 않았습니다";
   $("#illoff").checked = !!spec.illust_off; $("#motoff").checked = !!spec.motion_off; $("#shchar").checked = !!spec.short_character;
   fetch("/studio/api/mascot").then(r => r.json()).then(m => { $("#shchar_st").textContent = (m.hedra ? "Hedra 키 있음" : "Hedra 키 없음") + " · " + (m.file ? "마스코트 있음" : "마스코트 없음"); if (!m.hedra || !m.file) $("#shchar").disabled = true; });

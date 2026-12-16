@@ -79,6 +79,21 @@ def pending():
         out.append((sp["name"], list(sp["auto"]), clear))
     return out
 
+def _mark(name, err):
+    """失敗したら spec に auto_error（いつ・どの段階・ログの最後）を残す。成功したら消す。
+    spec は deploy.sh がコミットするので、VPS に入らなくても失敗の理由が分かる。鍵らしい文字列は伏せる"""
+    import re
+    p = os.path.join(SPECS, name + ".json")
+    try:
+        sp = json.load(open(p, encoding="utf-8"))
+        if err:
+            err["tail"] = re.sub(r"(Basic|Bearer)\s+\S+|[A-Za-z0-9+/=_-]{28,}", "***", err.get("tail") or "")
+            sp["auto_error"] = err
+        elif "auto_error" in sp: sp.pop("auto_error")
+        else: return
+        tmp = p + ".tmp"; json.dump(sp, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1); os.replace(tmp, p)
+    except Exception as e: print(f"auto_error 기록 실패: {name}: {e}", flush=True)
+
 def main():
     os.makedirs(JOBDIR, exist_ok=True)
     import fcntl                                                                  # 自動制作どうしは同時に走らせない。先にロックを取ってから予約を読む（同じ予約を2本が拾わないように）
@@ -107,10 +122,11 @@ def main():
             log = os.path.join(JOBDIR, "auto.log")
             rc = open(log + ".rc").read().strip() if os.path.exists(log + ".rc") else "?"
             mins = (time.time() - t0) / 60
+            tail = "".join(open(log, encoding="utf-8", errors="replace").readlines()[-8:]) if os.path.exists(log) else ""
+            _mark(name, None if rc == "0" else {"at": time.strftime("%F %T"), "steps": steps, "rc": rc, "tail": tail[-900:]})
             if rc == "0":
                 notify.send(f"✅ 완성: {label}\n({' → '.join(st)}, {mins:.0f}분)\n스튜디오: {notify.studio_link(name)}")
             else:
-                tail = "".join(open(log, encoding="utf-8", errors="replace").readlines()[-8:]) if os.path.exists(log) else ""
                 notify.send(f"❌ 실패 (코드 {rc}): {label}\n{tail[-1200:]}\n스튜디오: {notify.studio_link(name)}")
         except Exception as e:
             print(f"자동 제작 오류: {name}: {e}", flush=True)
