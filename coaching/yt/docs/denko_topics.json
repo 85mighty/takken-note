@@ -112,9 +112,10 @@
    "title": "オームの法則｜電圧・電流・抵抗を水の流れで覚える",
    "anim": "新しい場面（水路のたとえ）",
    "note": "",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_008_ohm",
+   "short": "SHORT_DENKO2_008",
+   "date": "2026-12-16"
   },
   {
    "no": 9,
