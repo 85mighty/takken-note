@@ -106,9 +106,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "定年後の健康保険｜任意継続・国民健康保険・家族の扶養",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_010_teinen_kenpo",
+   "short": "SHORT_CHUKO_010",
+   "date": "2026-12-17"
   },
   {
    "no": 11,
