@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_008",
+ "outdir": "short_chuko_008",
+ "label": "【ショート】在職老齢年金｜基準額が65万円に・減るのは厚生年金だけ",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。在職老齢年金の基準額 51万→65万円（2026年4月）、減るのは老齢厚生年金だけ、超えた分の半額。本編 CHUKO_008_zaishoku_rourei へ誘導",
+ "created_at": "2026-12-13 10:30",
+ "short_target": "CHUKO_008_zaishoku_rourei",
+ "short_tags": "#年金 #在職老齢年金",
+ "short_badge": "年金",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_008_zaishoku_rourei の notes と同じ出典（厚生労働省リーフレット 2026年1月版の例: 賃金46万円・老齢厚生年金10万円）。",
+ "slides": [
+  {
+   "title": "在職老齢年金 65万円に",
+   "sub": "2026年4月から",
+   "short_hook": "働きながら年金\n基準額が65万円に",
+   "short_photo": "ai:職場の休憩室で、年金の通知と給与明細を見くらべて、ほっとした表情の60代前半の日本人男性。作業着の上着。文字は写さない",
+   "short_desc": "在職老齢年金の基準額は2026年4月から月51万円→65万円。減るのは老齢厚生年金だけで、超えた分の半額。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>内容</th></tr><tr class='now'><td class='c'>基準額</td><td class='c'>月51万円 → <b>65万円</b></td></tr><tr><td class='c'>減る年金</td><td class='c'><b>老齢厚生年金だけ</b></td></tr><tr><td class='c'>減り方</td><td class='c'>超えた分の<b>半額</b></td></tr></table><div class='key'>賃金＝<b>ボーナス込み年収÷12</b></div>",
+   "speech": "働きながら年金を受け取ると、減ることがある在職老齢年金。2026年4月から、基準額が月51万円から65万円に上がりました。基準額は、賃金と老齢厚生年金の合計です。減るのは、老齢厚生年金だけ。老齢基礎年金は減りません。超えた分の、半額が止まります。たとえば賃金46万円、厚生年金10万円なら、3月までは2万5千円減っていましたが、4月からは減額なし。【賃金は、ボーナス込みの年収を12で割った額】です。計算のしかたは、本編で。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_001",
+ "outdir": "short_chuko_001",
+ "label": "【ショート】教育訓練給付金｜資格の受講料が戻る3つのコース（20%・40%・50%）",
+ "status": "script",
+ "topic": "中高年 資格・制度 #1 のショート（写真入り）。教育訓練給付金の3コースの給付率と上限。本編 CHUKO_001_kyouiku_kyufu へ誘導",
+ "created_at": "2026-12-05 10:00",
+ "short_target": "CHUKO_001_kyouiku_kyufu",
+ "short_tags": "#教育訓練給付金 #資格",
+ "short_badge": "給付金",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_001_kyouiku_kyufu の notes と同じ出典（ハローワークインターネットサービス『教育訓練給付金』）。2026年12月時点。",
+ "slides": [
+  {
+   "title": "教育訓練給付金｜3つのコース",
+   "sub": "2026年12月時点",
+   "short_hook": "資格の受講料\n国から戻る制度",
+   "short_photo": "ai:自宅の机で、資格講座の申込書と電卓を前に、うれしそうに計算している50代の日本人男性。普段着。明るい室内。文字は読めないようにする",
+   "short_desc": "教育訓練給付金は3コース。一般20%・特定一般40%・専門実践50%。指定講座が対象、申請は修了後1か月以内。",
+   "body": "<table><tr><th class='c'>コース</th><th class='c'>給付率（上限）</th></tr><tr class='now'><td class='c'><b>一般</b></td><td class='c'><b>20%</b>（10万円）</td></tr><tr><td class='c'><b>特定一般</b></td><td class='c'><b>40%</b>（20万円）</td></tr><tr><td class='c'><b>専門実践</b></td><td class='c'><b>50%</b>（年間40万円）</td></tr></table><div class='key'>申請は修了後<b>1か月以内</b>。年齢の上限なし</div>",
+   "speech": "資格の講座の受講料が、国から戻る制度があります。教育訓練給付金です。コースは3つ。一般教育訓練は、受講料の【20%】。上限は10万円です。特定一般教育訓練は、40%。上限20万円。専門実践教育訓練は、50%で、年間40万円まで。資格を取って就職した場合などは、さらに上乗せがあります。対象は、雇用保険に入っている人、入っていた人。年齢の上限はありません。ただし、厚生労働大臣の指定講座だけが対象です。申請は、修了の翌日から1か月以内。手続きと計算例は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

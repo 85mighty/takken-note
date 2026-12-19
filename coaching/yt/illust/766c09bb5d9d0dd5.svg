@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- ground shadow -->
+    <ellipse cx="800" cy="790" rx="190" ry="22" fill="#efe6dc" stroke="none"/>
+
+    <!-- ===== Icon 1: contract (left) ===== -->
+    <circle cx="310" cy="420" r="165" fill="#fde3e6" stroke="none"/>
+    <g transform="rotate(-8 310 420)">
+      <rect x="225" y="300" width="170" height="225" rx="10" fill="#ffffff"/>
+      <rect x="235" y="290" width="170" height="225" rx="10" fill="#ffffff"/>
+      <line x1="265" y1="335" x2="375" y2="335" stroke="#c9b8a6"/>
+      <line x1="265" y1="365" x2="375" y2="365" stroke="#c9b8a6"/>
+      <line x1="265" y1="395" x2="375" y2="395" stroke="#c9b8a6"/>
+      <line x1="265" y1="425" x2="340" y2="425" stroke="#c9b8a6"/>
+      <line x1="265" y1="470" x2="320" y2="470" stroke="#c9b8a6"/>
+      <circle cx="365" cy="470" r="22" fill="#f4a3a8"/>
+      <circle cx="365" cy="470" r="12" fill="none" stroke="#e07c84"/>
+    </g>
+    <g transform="rotate(35 430 470)">
+      <rect x="415" y="390" width="26" height="130" rx="6" fill="#9ccbe8"/>
+      <path d="M415 520 L428 552 L441 520 Z" fill="#fbe7c6"/>
+      <rect x="415" y="390" width="26" height="22" fill="#6fa6cc"/>
+    </g>
+
+    <!-- ===== Icon 2: accounting (right top) ===== -->
+    <circle cx="1290" cy="285" r="160" fill="#fdf1c8" stroke="none"/>
+    <!-- ledger -->
+    <rect x="1170" y="200" width="200" height="150" rx="8" fill="#ffffff"/>
+    <line x1="1270" y1="225" x2="1270" y2="335"/>
+    <line x1="1190" y1="225" x2="1350" y2="225"/>
+    <line x1="1200" y1="255" x2="1250" y2="255" stroke="#c9b8a6"/>
+    <line x1="1200" y1="285" x2="1245" y2="285" stroke="#c9b8a6"/>
+    <line x1="1290" y1="255" x2="1340" y2="255" stroke="#c9b8a6"/>
+    <line x1="1290" y1="285" x2="1335" y2="285" stroke="#c9b8a6"/>
+    <!-- calculator -->
+    <rect x="1300" y="275" width="110" height="150" rx="14" fill="#b9e0c9"/>
+    <rect x="1315" y="290" width="80" height="34" rx="5" fill="#f2fbf5"/>
+    <g fill="#ffffff">
+      <circle cx="1325" cy="345" r="8"/><circle cx="1355" cy="345" r="8"/><circle cx="1385" cy="345" r="8"/>
+      <circle cx="1325" cy="373" r="8"/><circle cx="1355" cy="373" r="8"/><circle cx="1385" cy="373" r="8"/>
+      <circle cx="1325" cy="401" r="8"/><circle cx="1355" cy="401" r="8"/><circle cx="1385" cy="401" r="8" fill="#f4a3a8"/>
+    </g>
+    <!-- coins -->
+    <ellipse cx="1205" cy="400" rx="38" ry="13" fill="#f7d77a"/>
+    <path d="M1167 400 v-16 a38 13 0 0 1 76 0 v16" fill="#f7d77a"/>
+    <ellipse cx="1205" cy="384" rx="38" ry="13" fill="#fbe49a"/>
+    <path d="M1167 384 v-16 a38 13 0 0 1 76 0 v16" fill="#f7d77a"/>
+    <ellipse cx="1205" cy="368" rx="38" ry="13" fill="#fbe49a"/>
+
+    <!-- ===== Icon 3: condo + manager (right bottom) ===== -->
+    <circle cx="1290" cy="650" r="150" fill="#dff1e4" stroke="none"/>
+    <rect x="1180" y="540" width="120" height="200" rx="6" fill="#f6efe6"/>
+    <rect x="1170" y="528" width="140" height="18" rx="4" fill="#d9c7b3"/>
+    <g fill="#bfe0f2">
+      <rect x="1198" y="565" width="30" height="26" rx="3"/><rect x="1252" y="565" width="30" height="26" rx="3"/>
+      <rect x="1198" y="610" width="30" height="26" rx="3"/><rect x="1252" y="610" width="30" height="26" rx="3"/>
+      <rect x="1198" y="655" width="30" height="26" rx="3"/><rect x="1252" y="655" width="30" height="26" rx="3"/>
+    </g>
+    <rect x="1224" y="700" width="32" height="40" rx="3" fill="#c9a98a"/>
+    <!-- manager -->
+    <path d="M1325 740 v-60 q0-30 35-30 q35 0 35 30 v60 Z" fill="#8fb8d8"/>
+    <path d="M1350 652 l10 30 l10 -30" fill="#ffffff"/>
+    <circle cx="1360" cy="618" r="32" fill="#fde0c8"/>
+    <path d="M1328 612 q2 -32 32 -32 q30 0 32 32 q-14 -12 -32 -12 q-18 0 -32 12 Z" fill="#6b5240"/>
+    <path d="M1326 600 q34 -34 68 0 Z" fill="#6fa6cc"/>
+    <rect x="1322" y="598" width="76" height="8" rx="4" fill="#5d93bb"/>
+    <circle cx="1349" cy="620" r="3.5" fill="#5a4636" stroke="none"/>
+    <circle cx="1371" cy="620" r="3.5" fill="#5a4636" stroke="none"/>
+    <path d="M1352 633 q8 6 16 0" fill="none"/>
+    <circle cx="1341" cy="630" r="5" fill="#f6b5b5" stroke="none"/>
+    <circle cx="1379" cy="630" r="5" fill="#f6b5b5" stroke="none"/>
+    <rect x="1340" y="690" width="18" height="22" rx="3" fill="#f7d77a"/>
+
+    <!-- ===== Central character lifting three heavy books ===== -->
+    <!-- legs -->
+    <path d="M770 630 L755 760" stroke="#5a4636" stroke-width="40" fill="none"/>
+    <path d="M770 630 L755 760" stroke="#7f8fb8" stroke-width="32" fill="none"/>
+    <path d="M830 630 L845 760" stroke="#5a4636" stroke-width="40" fill="none"/>
+    <path d="M830 630 L845 760" stroke="#7f8fb8" stroke-width="32" fill="none"/>
+    <path d="M722 775 q0 -25 33 -25 q25 0 25 25 Z" fill="#b98a6a"/>
+    <path d="M820 775 q0 -25 25 -25 q33 0 33 25 Z" fill="#b98a6a"/>
+
+    <!-- arms -->
+    <path d="M745 480 L690 245" stroke="#5a4636" stroke-width="38" fill="none"/>
+    <path d="M745 480 L690 245" stroke="#fde0c8" stroke-width="30" fill="none"/>
+    <path d="M855 480 L910 245" stroke="#5a4636" stroke-width="38" fill="none"/>
+    <path d="M855 480 L910 245" stroke="#fde0c8" stroke-width="30" fill="none"/>
+    <!-- sleeves -->
+    <path d="M725 455 L770 445 L760 515 L735 515 Z" fill="#a9d4ee"/>
+    <path d="M875 455 L830 445 L840 515 L865 515 Z" fill="#a9d4ee"/>
+
+    <!-- body -->
+    <path d="M735 460 q65 -30 130 0 l12 185 q-77 20 -154 0 Z" fill="#a9d4ee"/>
+    <path d="M780 452 l20 30 l20 -30" fill="#ffffff"/>
+
+    <!-- head -->
+    <circle cx="800" cy="365" r="88" fill="#fde0c8"/>
+    <ellipse cx="712" cy="372" rx="12" ry="18" fill="#fde0c8"/>
+    <ellipse cx="888" cy="372" rx="12" ry="18" fill="#fde0c8"/>
+    <path d="M712 360 q-6 -95 88 -100 q94 5 88 100 q-20 -40 -55 -48 q-10 18 -40 22 q-35 4 -55 -6 q-15 15 -26 32 Z" fill="#6b5240"/>
+    <!-- face: effortful -->
+    <path d="M755 342 l28 10" fill="none" stroke-width="5"/>
+    <path d="M845 342 l-28 10" fill="none" stroke-width="5"/>
+    <path d="M760 372 l14 -6 l-14 -6" fill="none" stroke-width="5"/>
+    <path d="M840 372 l-14 -6 l14 -6" fill="none" stroke-width="5"/>
+    <path d="M778 405 q11 -10 22 0 q11 10 22 0" fill="none" stroke-width="4.5"/>
+    <ellipse cx="748" cy="395" rx="16" ry="10" fill="#f6b5b5" stroke="none"/>
+    <ellipse cx="852" cy="395" rx="16" ry="10" fill="#f6b5b5" stroke="none"/>
+    <!-- sweat -->
+    <path d="M905 305 q-12 18 0 24 q12 -6 0 -24 Z" fill="#cfeaf8"/>
+    <path d="M693 315 q-10 15 0 20 q10 -5 0 -20 Z" fill="#cfeaf8"/>
+
+    <!-- hands -->
+    <circle cx="690" cy="238" r="20" fill="#fde0c8"/>
+    <circle cx="910" cy="238" r="20" fill="#fde0c8"/>
+
+    <!-- books stack (colors match icons) -->
+    <rect x="650" y="180" width="300" height="48" rx="8" fill="#bfe3c8"/>
+    <rect x="935" y="185" width="10" height="38" fill="#ffffff" stroke="none"/>
+    <rect x="670" y="195" width="50" height="18" rx="4" fill="#ffffff" stroke="#9cc9a8"/>
+    <rect x="665" y="130" width="280" height="50" rx="8" fill="#fbe49a"/>
+    <rect x="685" y="146" width="50" height="18" rx="4" fill="#ffffff" stroke="#e0c46a"/>
+    <rect x="645" y="80" width="300" height="50" rx="8" fill="#f8c3c8"/>
+    <rect x="665" y="96" width="50" height="18" rx="4" fill="#ffffff" stroke="#e39aa1"/>
+
+    <!-- wobble / heavy lines -->
+    <path d="M610 120 q-14 25 0 50" fill="none" stroke="#c9b8a6" stroke-width="5"/>
+    <path d="M585 110 q-18 35 0 70" fill="none" stroke="#c9b8a6" stroke-width="5"/>
+    <path d="M990 120 q14 25 0 50" fill="none" stroke="#c9b8a6" stroke-width="5"/>
+    <path d="M1015 110 q18 35 0 70" fill="none" stroke="#c9b8a6" stroke-width="5"/>
+
+    <!-- small sparkles -->
+    <path d="M560 640 l6 -16 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 Z" fill="#fbe49a"/>
+    <path d="M1040 520 l5 -12 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 Z" fill="#f8c3c8"/>
+  </g>
+</svg>
