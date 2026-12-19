@@ -124,9 +124,10 @@
    "title": "直列と並列｜合成抵抗の計算",
    "anim": "新しい場面または表",
    "note": "",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_009_gousei",
+   "short": "SHORT_DENKO2_009",
+   "date": "2026-12-19"
   },
   {
    "no": 10,
