@@ -128,9 +128,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "年金の繰り上げ・繰り下げ｜何歳からもらうといくら変わる？",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_012_kuriage_kurisage",
+   "short": "SHORT_CHUKO_012",
+   "date": "2026-12-20"
   },
   {
    "no": 13,
