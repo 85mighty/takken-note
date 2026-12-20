@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+<radialGradient id="g" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#fff6b0" stop-opacity="0.95"/>
+<stop offset="60%" stop-color="#ffe7a0" stop-opacity="0.45"/>
+<stop offset="100%" stop-color="#ffe7a0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<g stroke="#5a4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<!-- legs -->
+<rect x="715" y="700" width="70" height="120" rx="20" fill="#a9c7e8"/>
+<rect x="815" y="700" width="70" height="120" rx="20" fill="#a9c7e8"/>
+<ellipse cx="745" cy="830" rx="52" ry="24" fill="#f3a9a0"/>
+<ellipse cx="855" cy="830" rx="52" ry="24" fill="#f3a9a0"/>
+<!-- arms -->
+<path d="M690,440 Q610,500 570,575" fill="none" stroke-width="64"/>
+<path d="M690,440 Q610,500 570,575" fill="none" stroke="#cfe6f5" stroke-width="54"/>
+<path d="M910,440 Q990,400 1040,330" fill="none" stroke-width="64"/>
+<path d="M910,440 Q990,400 1040,330" fill="none" stroke="#cfe6f5" stroke-width="54"/>
+<circle cx="565" cy="590" r="30" fill="#ffe3cc"/>
+<circle cx="1048" cy="315" r="30" fill="#ffe3cc"/>
+<!-- torso -->
+<path d="M690,400 Q800,380 910,400 Q950,420 950,480 L940,720 Q800,742 660,720 L650,480 Q650,420 690,400 Z" fill="#cfe6f5"/>
+<!-- neck -->
+<rect x="775" y="370" width="50" height="40" rx="12" fill="#ffe3cc"/>
+<!-- head -->
+<circle cx="800" cy="260" r="130" fill="#ffe3cc"/>
+<path d="M672,250 Q670,130 800,125 Q930,130 928,250 Q900,190 820,195 Q790,215 740,200 Q700,215 672,250 Z" fill="#8a5a3c"/>
+<circle cx="745" cy="275" r="10" fill="#5a4636"/>
+<circle cx="855" cy="275" r="10" fill="#5a4636"/>
+<path d="M770,320 Q800,345 830,320" fill="none"/>
+<ellipse cx="715" cy="310" rx="22" ry="13" fill="#ffb3b3" stroke="none" opacity="0.8"/>
+<ellipse cx="885" cy="310" rx="22" ry="13" fill="#ffb3b3" stroke="none" opacity="0.8"/>
+<!-- glow -->
+<circle cx="800" cy="530" r="135" fill="url(#g)" stroke="none"/>
+<!-- heart -->
+<path d="M800,610 C730,565 712,520 724,488 C736,452 782,448 800,482 C818,448 864,452 876,488 C888,520 870,565 800,610 Z" fill="#ff9aa8"/>
+<path d="M745,490 Q752,470 772,470" fill="none" stroke="#fff" stroke-width="5" opacity="0.8"/>
+<!-- conduction -->
+<g fill="none" stroke="#f6b93b" stroke-width="6">
+<path d="M772,492 Q788,505 800,522"/>
+<path d="M800,522 Q786,555 798,592"/>
+<path d="M800,522 Q836,540 830,575 Q822,592 805,598"/>
+</g>
+<circle cx="772" cy="492" r="9" fill="#ffe066"/>
+<circle cx="800" cy="522" r="8" fill="#ffe066"/>
+<!-- sparkles near heart -->
+<path d="M690,470 l8,-18 l-2,14 l12,-2 z" fill="#ffe066" stroke-width="3"/>
+<path d="M905,470 l-8,-18 l2,14 l-12,-2 z" fill="#ffe066" stroke-width="3"/>
+<path d="M905,580 l6,6 m0,-6 l-6,6" stroke="#f6b93b" stroke-width="4"/>
+<path d="M690,585 l6,6 m0,-6 l-6,6" stroke="#f6b93b" stroke-width="4"/>
+<!-- ECG card -->
+<rect x="210" y="150" width="240" height="160" rx="24" fill="#e6f5ec"/>
+<polyline points="240,235 290,235 305,210 320,260 340,175 360,280 375,235 420,235" fill="none" stroke="#f08aa0" stroke-width="6"/>
+<!-- lightning -->
+<path d="M1320,140 L1250,260 L1305,260 L1270,370 L1380,225 L1320,225 L1360,140 Z" fill="#ffe27a"/>
+<circle cx="1420" cy="170" r="8" fill="#fff3b0"/>
+<circle cx="1210" cy="330" r="7" fill="#fff3b0"/>
+<!-- stethoscope -->
+<path d="M250,560 Q240,680 320,690 Q400,680 390,560" fill="none" stroke-width="12"/>
+<path d="M250,560 Q240,680 320,690 Q400,680 390,560" fill="none" stroke="#b9d9c9" stroke-width="6"/>
+<path d="M320,690 Q320,760 380,770" fill="none" stroke-width="12"/>
+<path d="M320,690 Q320,760 380,770" fill="none" stroke="#b9d9c9" stroke-width="6"/>
+<circle cx="405" cy="770" r="28" fill="#d9e3ec"/>
+<circle cx="405" cy="770" r="13" fill="#b9c7d6"/>
+<circle cx="250" cy="555" r="9" fill="#5a4636"/>
+<circle cx="390" cy="555" r="9" fill="#5a4636"/>
+<!-- battery -->
+<rect x="1210" y="590" width="200" height="110" rx="20" fill="#fff8e6"/>
+<rect x="1410" y="625" width="20" height="40" rx="6" fill="#d9e3ec"/>
+<rect x="1228" y="608" width="45" height="74" rx="10" fill="#b8e6c4" stroke-width="3"/>
+<rect x="1287" y="608" width="45" height="74" rx="10" fill="#b8e6c4" stroke-width="3"/>
+<rect x="1346" y="608" width="45" height="74" rx="10" fill="#b8e6c4" stroke-width="3"/>
+</g>
+</svg>

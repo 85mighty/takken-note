@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <g id="res">
+      <rect x="-55" y="-22" width="110" height="44" rx="18" fill="#f6dfbd" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="-30" y="-22" width="10" height="44" fill="#e79a9a"/>
+      <rect x="-8" y="-22" width="10" height="44" fill="#9cc6e8"/>
+      <rect x="14" y="-22" width="10" height="44" fill="#b7dba0"/>
+      <rect x="-55" y="-22" width="110" height="44" rx="18" fill="none" stroke="#5a4636" stroke-width="4"/>
+      <path d="M-40,-12 Q-38,-16 -30,-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <g id="bat">
+      <rect x="-30" y="-55" width="60" height="110" rx="12" fill="#a8d8b4" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-30,-20 L30,-20 L30,-43 Q30,-55 18,-55 L-18,-55 Q-30,-55 -30,-43Z" fill="#f7cf7a" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="-12" y="-68" width="24" height="14" rx="4" fill="#d9d2c6" stroke="#5a4636" stroke-width="4"/>
+      <path d="M-18,-5 L-18,40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+    </g>
+  </defs>
+
+  <!-- soft panels -->
+  <rect x="90" y="230" width="520" height="460" rx="50" fill="#f3f8fc"/>
+  <rect x="990" y="230" width="520" height="460" rx="50" fill="#fdf5ef"/>
+
+  <!-- SERIES circuit wires -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M160,320 L540,320 L540,610 L160,610 Z" stroke="#5a4636" stroke-width="13"/>
+    <path d="M160,320 L540,320 L540,610 L160,610 Z" stroke="#f4b88a" stroke-width="7"/>
+  </g>
+  <use href="#bat" x="160" y="465"/>
+  <use href="#res" x="275" y="320"/>
+  <use href="#res" x="430" y="320"/>
+  <g fill="#ffe680" stroke="#5a4636" stroke-width="3">
+    <circle cx="260" cy="610" r="9"/><circle cx="350" cy="610" r="9"/><circle cx="440" cy="610" r="9"/><circle cx="540" cy="470" r="9"/>
+  </g>
+
+  <!-- PARALLEL circuit wires -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1060,320 L1440,320 L1440,610 L1060,610 Z M1180,320 L1180,450 L1360,450 L1360,320" stroke="#5a4636" stroke-width="13"/>
+    <path d="M1060,320 L1440,320 L1440,610 L1060,610 Z M1180,320 L1180,450 L1360,450 L1360,320" stroke="#f4b88a" stroke-width="7"/>
+  </g>
+  <use href="#bat" x="1060" y="465"/>
+  <use href="#res" x="1270" y="320"/>
+  <use href="#res" x="1270" y="450"/>
+  <circle cx="1180" cy="320" r="11" fill="#5a4636"/>
+  <circle cx="1360" cy="320" r="11" fill="#5a4636"/>
+  <g fill="#ffe680" stroke="#5a4636" stroke-width="3">
+    <circle cx="1170" cy="610" r="9"/><circle cx="1260" cy="610" r="9"/><circle cx="1350" cy="610" r="9"/><circle cx="1440" cy="470" r="9"/>
+  </g>
+
+  <!-- character shadow -->
+  <ellipse cx="800" cy="770" rx="125" ry="18" fill="#ece4d9"/>
+
+  <!-- legs -->
+  <g stroke="#5a4636" stroke-width="4" stroke-linejoin="round">
+    <rect x="758" y="640" width="34" height="100" rx="14" fill="#fde3cf"/>
+    <rect x="808" y="640" width="34" height="100" rx="14" fill="#fde3cf"/>
+    <path d="M745,745 Q745,728 775,728 Q800,728 800,745 Z" fill="#e98c8c"/>
+    <path d="M800,745 Q800,728 825,728 Q855,728 855,745 Z" fill="#e98c8c"/>
+    <path d="M740,590 L860,590 L866,665 L806,665 L800,640 L794,665 L734,665 Z" fill="#8fa6c9"/>
+  </g>
+
+  <!-- arms -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M748,460 Q700,440 660,395" stroke="#5a4636" stroke-width="36"/>
+    <path d="M748,460 Q700,440 660,395" stroke="#fde3cf" stroke-width="28"/>
+    <path d="M852,460 Q900,440 940,395" stroke="#5a4636" stroke-width="36"/>
+    <path d="M852,460 Q900,440 940,395" stroke="#fde3cf" stroke-width="28"/>
+  </g>
+  <circle cx="655" cy="388" r="22" fill="#fde3cf" stroke="#5a4636" stroke-width="4"/>
+  <circle cx="945" cy="388" r="22" fill="#fde3cf" stroke="#5a4636" stroke-width="4"/>
+
+  <!-- body -->
+  <path d="M752,430 Q800,415 848,430 Q872,445 874,480 L868,600 Q800,612 732,600 L726,480 Q728,445 752,430 Z" fill="#a9d6e5" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M770,428 Q800,455 830,428" fill="#fff" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M752,470 Q745,540 750,590" fill="none" stroke="#8cc0d3" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- head -->
+  <circle cx="702" cy="330" r="18" fill="#fde3cf" stroke="#5a4636" stroke-width="4"/>
+  <circle cx="898" cy="330" r="18" fill="#fde3cf" stroke="#5a4636" stroke-width="4"/>
+  <circle cx="800" cy="320" r="100" fill="#fde3cf" stroke="#5a4636" stroke-width="4"/>
+  <path d="M702,318 Q698,212 800,212 Q902,212 898,318 Q880,272 842,262 Q805,292 752,266 Q716,280 702,318 Z" fill="#8a5a3c" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M760,232 Q790,222 815,226" fill="none" stroke="#b07a55" stroke-width="6" stroke-linecap="round"/>
+  <!-- face -->
+  <path d="M748,300 Q762,292 776,298" fill="none" stroke="#5a4636" stroke-width="4" stroke-linecap="round"/>
+  <path d="M824,298 Q838,292 852,300" fill="none" stroke="#5a4636" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="764" cy="328" rx="8" ry="11" fill="#5a4636"/>
+  <ellipse cx="836" cy="328" rx="8" ry="11" fill="#5a4636"/>
+  <circle cx="767" cy="324" r="3" fill="#fff"/>
+  <circle cx="839" cy="324" r="3" fill="#fff"/>
+  <ellipse cx="740" cy="360" rx="17" ry="10" fill="#f7a9a9" opacity="0.7"/>
+  <ellipse cx="860" cy="360" rx="17" ry="10" fill="#f7a9a9" opacity="0.7"/>
+  <path d="M775,358 Q800,392 825,358 Z" fill="#e47d7d" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- light bulb idea -->
+  <g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#f5c84c" stroke-width="5">
+      <line x1="800" y1="70" x2="800" y2="52"/>
+      <line x1="748" y1="92" x2="735" y2="80"/>
+      <line x1="852" y1="92" x2="865" y2="80"/>
+      <line x1="735" y1="138" x2="718" y2="138"/>
+      <line x1="865" y1="138" x2="882" y2="138"/>
+    </g>
+    <path d="M800,98 Q840,98 840,136 Q840,158 822,172 L778,172 Q760,158 760,136 Q760,98 800,98 Z" fill="#fff3a8"/>
+    <rect x="780" y="172" width="40" height="22" rx="6" fill="#cfc8bd"/>
+    <path d="M786,142 L796,154 L804,142 L814,154" fill="none" stroke="#e8a34a" stroke-width="3"/>
+  </g>
+
+  <!-- lightning bolt -->
+  <path d="M1000,150 L972,205 L995,205 L980,250 L1025,190 L1002,190 L1020,150 Z" fill="#ffe680" stroke="#5a4636" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- sparkle stars -->
+  <path d="M600,170 Q604,192 622,196 Q604,200 600,222 Q596,200 578,196 Q596,192 600,170 Z" fill="#f9c6d3" stroke="#5a4636" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M640,240 Q642,250 652,252 Q642,254 640,264 Q638,254 628,252 Q638,250 640,240 Z" fill="#bfe3c8" stroke="#5a4636" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M1515,200 Q1518,216 1532,219 Q1518,222 1515,238 Q1512,222 1498,219 Q1512,216 1515,200 Z" fill="#c9d9f2" stroke="#5a4636" stroke-width="3" stroke-linejoin="round"/>
+</svg>

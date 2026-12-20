@@ -1,0 +1,56 @@
+{
+ "name": "VOICE_TEST_genki_b",
+ "outdir": "voice_test_genki_b",
+ "label": "【確認用】ElevenLabs 声テスト（もっと元気）",
+ "status": "voiced",
+ "topic": "ElevenLabs の声で読み上げたときの、読み間違い・字幕のずれ・聞きやすさを確かめる確認用の動画（公開しない）",
+ "created_at": "2026-12-04 11:30",
+ "related": [],
+ "usage": {
+  "model": "chat"
+ },
+ "illust_off": true,
+ "voice": {
+  "engine": "eleven",
+  "voice_id": "tosurXGc1Aft98TKavqS",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.12,
+  "stability": 0.25,
+  "style": 0.75,
+  "similarity_boost": 0.75,
+  "speaker_boost": true
+ },
+ "notes": "確認用。公開しない。声のトーン比較（もっと元気: stability 0.25 / style 0.75 / speed 1.12）。",
+ "slides": [
+  {
+   "title": "声のテスト｜ふつうの文",
+   "sub": "",
+   "body": "<div class='key'>こんにちは、NIPPONリアルです。今日は、資格試験の情報をお届けします。</div>",
+   "speech": "こんにちは、NIPPONリアルです。今日は、宅建の試験について、分かりやすくお伝えします。最後まで見ていってください。"
+  },
+  {
+   "title": "声のテスト｜数字と法律用語",
+   "sub": "",
+   "body": "<table><tr><th>語</th><th>読み</th></tr><tr><td>宅建業法 20問</td><td>たっけんぎょうほう にじゅうもん</td></tr><tr><td>区分所有法 4分の3</td><td>くぶんしょゆうほう よんぶんのさん</td></tr><tr><td>令和9年10月17日</td><td>れいわきゅうねん じゅうがつじゅうななにち</td></tr><tr><td>8,200円・13:00〜15:00</td><td>はっせんにひゃくえん</td></tr></table>",
+   "speech": "宅建業法は20問で、全体の4割です。区分所有法では、共用部分の変更は出席者の4分の3、建替えは全体の5分の4です。試験は令和9年10月17日、午後1時から3時まで。受験手数料は8200円です。"
+  },
+  {
+   "title": "声のテスト｜強調と問いかけ",
+   "sub": "",
+   "body": "<div class='key'>【目標は38点】。あなたは、何点を目指しますか？</div>",
+   "speech": "合格点は、毎年変わります。ですから、【目標は38点】です。あなたは、何点を目指しますか？コメント欄で教えてください。"
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

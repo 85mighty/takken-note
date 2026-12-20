@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_009",
+ "outdir": "short_chuko_009",
+ "label": "【ショート】60歳で給料が下がったら｜高年齢雇用継続給付 最大10%",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。高年齢雇用継続給付の条件（75%未満）・金額（64%以下で10%）・期間（65歳に達する月まで）。本編 CHUKO_009_kounenrei_keizoku へ誘導",
+ "created_at": "2026-12-15 10:30",
+ "short_target": "CHUKO_009_kounenrei_keizoku",
+ "short_tags": "#給付金 #定年後",
+ "short_badge": "給付金",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_009_kounenrei_keizoku の notes と同じ出典（ハローワーク、厚生労働省パンフレット）。例（30万円→18万円で18,000円）はパンフレットの例。",
+ "slides": [
+  {
+   "title": "60歳で給料が下がったら",
+   "sub": "高年齢雇用継続給付",
+   "short_hook": "60歳で給料ダウン\n最大10%もらえる？",
+   "short_photo": "ai:職場の事務所で、給与明細を手に少し驚いた表情の60代前半の日本人男性。作業着の上着。文字は写さない",
+   "short_desc": "60歳以降に賃金が60歳時点の75%未満に下がったら、雇用保険から最大10%。65歳に達する月まで。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>内容</th></tr><tr><td class='c'>条件</td><td class='c'>60歳時点の <b>75%未満</b></td></tr><tr class='now'><td class='c'>金額</td><td class='c'>賃金の <b>最大10%</b></td></tr><tr><td class='c'>期間</td><td class='c'><b>65歳</b>に達する月まで</td></tr></table><div class='key'>例：30万円 → 18万円なら <b>月18,000円</b></div>",
+   "speech": "60歳で再雇用になって、給料が下がった。そんなときは、高年齢雇用継続給付です。雇用保険に5年以上入っていて、賃金が60歳時点の75%未満に下がると対象です。金額は、その月の賃金の最大10%。たとえば、30万円だった人が18万円になったら、月18,000円です。受け取れるのは、65歳に達する月まで。申請は、原則として会社を通して2か月ごとです。【まずは、60歳時点の給料と比べてみる】。計算の早見表は、本編で。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

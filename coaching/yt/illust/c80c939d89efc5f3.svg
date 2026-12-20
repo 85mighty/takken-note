@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g stroke="#5a4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <!-- soft wall background -->
+    <rect x="190" y="90" width="1220" height="700" rx="40" fill="#fdf8ee" stroke="none"/>
+    <line x1="190" y1="90" x2="1410" y2="90" stroke-width="5" fill="none"/>
+    <line x1="190" y1="780" x2="1410" y2="780" stroke-width="5" fill="none"/>
+
+    <!-- wiring hint (dashed) -->
+    <path d="M330 480 L330 120 L800 120 L1250 120 L1250 165" fill="none" stroke="#f3b27a" stroke-width="5" stroke-dasharray="12 12" opacity="0.8"/>
+
+    <!-- glow -->
+    <circle cx="800" cy="200" r="190" fill="#fff3b0" stroke="none" opacity="0.45"/>
+    <circle cx="800" cy="195" r="120" fill="#ffeb8a" stroke="none" opacity="0.45"/>
+    <!-- rays -->
+    <g stroke="#f7c948" stroke-width="7" fill="none">
+      <line x1="800" y1="245" x2="800" y2="300"/>
+      <line x1="740" y1="230" x2="705" y2="270"/>
+      <line x1="860" y1="230" x2="895" y2="270"/>
+      <line x1="715" y1="195" x2="665" y2="210"/>
+      <line x1="885" y1="195" x2="935" y2="210"/>
+    </g>
+    <!-- ceiling lamp -->
+    <line x1="800" y1="90" x2="800" y2="140" fill="none"/>
+    <circle cx="800" cy="200" r="30" fill="#fff8c4"/>
+    <path d="M735 195 Q735 140 800 140 Q865 140 865 195 Z" fill="#fbd3c4"/>
+    <!-- sparkles -->
+    <path d="M960 150 l8 18 l18 8 l-18 8 l-8 18 l-8 -18 l-18 -8 l18 -8 Z" fill="#ffe27a"/>
+    <path d="M640 140 l6 13 l13 6 l-13 6 l-6 13 l-6 -13 l-13 -6 l13 -6 Z" fill="#ffe27a"/>
+
+    <!-- staircase -->
+    <polygon points="420,780 420,725 500,725 500,670 580,670 580,615 660,615 660,560 740,560 740,505 820,505 820,450 900,450 900,395 980,395 980,340 1320,340 1320,780" fill="#e8cfae"/>
+    <polygon points="420,725 500,725 500,670 580,670 580,615 660,615 660,560 740,560 740,505 820,505 820,450 900,450 900,395 980,395 980,340 1320,340 1320,358 992,358 992,413 912,413 912,468 832,468 832,523 752,523 752,578 672,578 672,633 592,633 592,688 512,688 512,743 432,743 432,780 420,780" fill="#d4b48c" stroke="none"/>
+    <path d="M1060 780 L1060 470 Q1060 440 1090 440 L1290 440" fill="none" stroke="#c9a77d" stroke-width="3"/>
+
+    <!-- handrail -->
+    <g fill="none" stroke-width="5">
+      <line x1="440" y1="640" x2="1000" y2="255"/>
+      <line x1="1000" y1="255" x2="1300" y2="255"/>
+      <line x1="460" y1="626" x2="460" y2="725"/>
+      <line x1="1000" y1="255" x2="1000" y2="340"/>
+      <line x1="1300" y1="255" x2="1300" y2="340"/>
+    </g>
+
+    <!-- lower switch -->
+    <rect x="300" y="485" width="60" height="85" rx="10" fill="#ffffff"/>
+    <rect x="318" y="505" width="24" height="45" rx="6" fill="#c8e6c9"/>
+    <circle cx="330" cy="518" r="5" fill="#8fcf98"/>
+    <!-- upper switch -->
+    <rect x="1220" y="165" width="60" height="85" rx="10" fill="#ffffff"/>
+    <rect x="1238" y="185" width="24" height="45" rx="6" fill="#c8e6c9"/>
+    <circle cx="1250" cy="198" r="5" fill="#8fcf98"/>
+
+    <!-- character -->
+    <!-- legs -->
+    <rect x="682" y="505" width="18" height="52" rx="8" fill="#ffe3cc"/>
+    <rect x="706" y="505" width="18" height="52" rx="8" fill="#ffe3cc"/>
+    <path d="M674 560 Q674 546 690 546 L702 546 L702 560 Z" fill="#f28b82"/>
+    <path d="M704 560 L704 546 L716 546 Q732 546 732 560 Z" fill="#f28b82"/>
+    <!-- shorts -->
+    <path d="M676 470 L730 470 L734 515 L678 515 Z" fill="#9ec9ea"/>
+    <!-- left arm down -->
+    <path d="M680 430 Q655 455 660 485" fill="none" stroke-width="16" stroke="#5a4636"/>
+    <path d="M680 430 Q655 455 660 485" fill="none" stroke-width="10" stroke="#ffe3cc"/>
+    <!-- body -->
+    <path d="M672 420 Q703 405 734 420 L738 478 L668 478 Z" fill="#fff1a8"/>
+    <!-- right arm pointing up -->
+    <path d="M728 428 Q760 400 772 355" fill="none" stroke-width="16" stroke="#5a4636"/>
+    <path d="M728 428 Q760 400 772 355" fill="none" stroke-width="10" stroke="#ffe3cc"/>
+    <circle cx="773" cy="350" r="9" fill="#ffe3cc"/>
+    <!-- head -->
+    <circle cx="703" cy="368" r="48" fill="#ffe3cc"/>
+    <path d="M656 365 Q652 312 703 314 Q754 312 750 365 Q735 340 703 345 Q676 340 656 365 Z" fill="#8a5a3c"/>
+    <circle cx="688" cy="372" r="5" fill="#5a4636" stroke="none"/>
+    <circle cx="720" cy="372" r="5" fill="#5a4636" stroke="none"/>
+    <path d="M693 388 Q704 400 715 388" fill="#f28b82" stroke-width="3"/>
+    <ellipse cx="674" cy="388" rx="9" ry="6" fill="#f8b4b4" stroke="none" opacity="0.8"/>
+    <ellipse cx="734" cy="388" rx="9" ry="6" fill="#f8b4b4" stroke="none" opacity="0.8"/>
+  </g>
+</svg>

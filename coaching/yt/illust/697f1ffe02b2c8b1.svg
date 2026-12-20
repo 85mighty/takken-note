@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<!-- Calendar -->
+<rect x="1140" y="110" width="280" height="280" rx="12" fill="#fffdf6"/>
+<path d="M1140 170 V122 Q1140 110 1152 110 H1408 Q1420 110 1420 122 V170 Z" fill="#f6b8b0"/>
+<g fill="#cfc6bd"><circle cx="1200" cy="110" r="8"/><circle cx="1360" cy="110" r="8"/></g>
+<g stroke-width="2" stroke="#c9b9a8" fill="none">
+<path d="M1140 220 H1420 M1140 260 H1420 M1140 300 H1420 M1140 340 H1420"/>
+<path d="M1180 180 V390 M1220 180 V390 M1260 180 V390 M1300 180 V390 M1340 180 V390 M1380 180 V390"/>
+</g>
+<rect x="1183" y="223" width="34" height="34" rx="4" fill="#fff0b3" stroke="none"/>
+<circle cx="1200" cy="240" r="5" fill="#f0b45a" stroke="none"/>
+<path d="M1205 214 Q1260 185 1312 214" fill="none" stroke="#9fc6e6" stroke-width="3" stroke-dasharray="6 7"/>
+<path d="M1304 206 L1314 215 L1301 219" fill="none" stroke="#9fc6e6" stroke-width="3"/>
+<ellipse cx="1320" cy="240" rx="22" ry="20" fill="none" stroke="#e8645a" stroke-width="5"/>
+<!-- Desk -->
+<rect x="280" y="640" width="40" height="200" fill="#d9b48c"/>
+<rect x="1280" y="640" width="40" height="200" fill="#d9b48c"/>
+<rect x="250" y="612" width="1100" height="38" rx="10" fill="#eccba3"/>
+<!-- Person body -->
+<path d="M690 425 Q800 395 910 425 L935 614 L665 614 Z" fill="#bfe3c8"/>
+<path d="M770 410 L800 450 L830 410" fill="#fffaf0"/>
+<rect x="780" y="372" width="40" height="34" fill="#ffe2cc"/>
+<!-- Head -->
+<circle cx="800" cy="290" r="95" fill="#ffe2cc"/>
+<path d="M706 300 Q700 190 800 192 Q900 190 894 300 Q880 245 840 240 Q800 262 760 238 Q718 250 706 300 Z" fill="#8a6248"/>
+<g fill="#5a4636" stroke="none"><circle cx="766" cy="302" r="7"/><circle cx="834" cy="302" r="7"/></g>
+<path d="M782 330 Q800 348 818 330" fill="#e8746a"/>
+<g fill="#f9b8b0" stroke="none" opacity="0.8"><ellipse cx="740" cy="328" rx="15" ry="9"/><ellipse cx="860" cy="328" rx="15" ry="9"/></g>
+<!-- Cable coil -->
+<g fill="none">
+<ellipse cx="430" cy="590" rx="95" ry="30" stroke-width="14"/>
+<ellipse cx="430" cy="590" rx="95" ry="30" stroke="#8ec5ea" stroke-width="8"/>
+<ellipse cx="425" cy="582" rx="80" ry="24" stroke-width="14"/>
+<ellipse cx="425" cy="582" rx="80" ry="24" stroke="#8ec5ea" stroke-width="8"/>
+<path d="M505 585 Q570 520 612 448" stroke-width="14"/>
+<path d="M505 585 Q570 520 612 448" stroke="#8ec5ea" stroke-width="8"/>
+</g>
+<!-- Left arm raised -->
+<path d="M705 455 Q650 530 618 450" fill="none" stroke-width="42"/>
+<path d="M705 455 Q650 530 618 450" fill="none" stroke="#bfe3c8" stroke-width="34"/>
+<!-- Connector -->
+<rect x="596" y="378" width="34" height="42" rx="5" fill="#eef7fb"/>
+<g stroke="#e3b23c" stroke-width="3"><path d="M604 384 V396 M612 384 V396 M620 384 V396"/></g>
+<circle cx="614" cy="440" r="22" fill="#ffe2cc"/>
+<!-- Crimping tool -->
+<path d="M1050 575 L1235 555 L1240 575 L1060 595 Z" fill="#f7b27a"/>
+<path d="M1060 600 L1240 600 L1238 620 L1060 615 Z" fill="#f7b27a"/>
+<path d="M960 580 L1065 568 L1068 618 L965 612 Q945 596 960 580 Z" fill="#c9d1d8"/>
+<path d="M975 596 H1040" fill="none"/>
+<circle cx="1030" cy="592" r="7" fill="#9aa5ae"/>
+<!-- Right arm -->
+<path d="M895 455 Q960 560 1090 585" fill="none" stroke-width="42"/>
+<path d="M895 455 Q960 560 1090 585" fill="none" stroke="#bfe3c8" stroke-width="34"/>
+<circle cx="1100" cy="584" r="22" fill="#ffe2cc"/>
+<!-- Spare connectors -->
+<rect x="300" y="578" width="24" height="30" rx="4" fill="#eef7fb"/>
+<rect x="332" y="584" width="24" height="26" rx="4" fill="#eef7fb"/>
+<!-- Sparkles -->
+<g fill="#ffe07a" stroke-width="3">
+<path d="M560 340 L568 360 L588 368 L568 376 L560 396 L552 376 L532 368 L552 360 Z"/>
+<path d="M1000 230 L1006 244 L1020 250 L1006 256 L1000 270 L994 256 L980 250 L994 244 Z"/>
+</g>
+</g>
+</svg>
