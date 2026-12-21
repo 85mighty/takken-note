@@ -135,10 +135,11 @@
    "kind": "short+long",
    "title": "電力と電力量｜W と Wh のちがい・電気料金の計算",
    "anim": "表・flow",
-   "note": "",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "note": "flow（電気料金の計算）＋ quiz（確認問題・ショート）",
+   "status": "done",
+   "spec": "DENKO2_010_denryoku",
+   "short": "SHORT_DENKO2_010",
+   "date": "2026-12-21"
   },
   {
    "no": 11,
