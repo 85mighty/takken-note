@@ -2,7 +2,7 @@
  "name": "DENKO2_010_denryoku",
  "outdir": "denko2_010_denryoku",
  "label": "電力と電力量｜W と Wh のちがい・電気料金の計算（第二種電気工事士 学科・アニメ）",
- "status": "script",
+ "status": "voiced",
  "topic": "第二種電気工事士 アニメ解説 #10（学科の3本目）。電力 P＝VI＝I²R＝V²/R、電力量＝電力×時間、Wh・kWh・J（1kWh＝3,600kJ）、車のたとえ、電気料金の計算（flow）、熱量（ジュールの法則）、電圧が半分なら電力は4分の1、よくあるまちがい、確認問題（quiz アニメ）、次の動画（単相2線式と単相3線式）",
  "created_at": "2026-12-21 10:00",
  "related": [
