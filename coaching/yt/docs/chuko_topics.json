@@ -139,9 +139,10 @@
    "blog_site": "takken",
    "playlist": "50代からの資格",
    "title": "FP2級・3級｜お金の知識を資格にする",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_013_fp",
+   "short": "SHORT_CHUKO_013",
+   "date": "2026-12-22"
   },
   {
    "no": 14,

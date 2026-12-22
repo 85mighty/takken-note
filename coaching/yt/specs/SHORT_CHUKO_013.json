@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_013",
+ "outdir": "short_chuko_013",
+ "label": "【ショート】FP3級｜合格率は8割超・2級は約5割",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。FP技能検定 3級の合格率 8割超・2級 約5割（日本FP協会 2026年4〜8月）、6割で合格、2級は3級合格などが必要。本編 CHUKO_013_fp へ誘導",
+ "created_at": "2026-12-22 10:00",
+ "short_target": "CHUKO_013_fp",
+ "short_tags": "#FP3級 #50代",
+ "short_badge": "50代の資格",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_013_fp の notes と同じ出典（日本FP協会 試験概要・試験結果 2026年4月〜8月）。",
+ "slides": [
+  {
+   "title": "FP 合格率",
+   "sub": "日本FP協会 2026年4月〜8月",
+   "short_hook": "FP3級の合格率は8割超\n2級は約5割",
+   "short_photo": "ai:自宅の机で、電卓とテキストを前に、前向きな表情の50代の日本人女性。普段着。文字は写さない",
+   "short_desc": "FP技能検定は国家検定。3級の合格率は8割超、2級は約5割。学科も実技も6割で合格です。",
+   "body": "<table><tr><th class='c'>試験（学科）</th><th class='c'>合格率</th></tr><tr class='now'><td class='c'><b>3級</b></td><td class='c'><b>86.23%</b></td></tr><tr><td class='c'><b>2級</b></td><td class='c'><b>50.36%</b></td></tr><tr><td class='c'>合格基準</td><td class='c'><b>6割</b></td></tr></table><div class='key'>はじめての人は<b>3級から</b></div>",
+   "speech": "お金の知識を、資格にしませんか。FP技能検定は、国家検定です。日本FP協会の2026年4月から8月の結果では、3級の学科の合格率は、86.23%。2級の学科は、50.36%です。合格基準は、学科も実技も6割。2級を受けるには、3級の合格などが必要です。年金、保険、税金、相続。自分の家計にも使える知識です。【はじめての人は、3級から】。試験のしくみと、2つの団体のちがいは、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}
