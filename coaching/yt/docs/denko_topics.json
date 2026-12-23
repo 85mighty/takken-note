@@ -147,10 +147,11 @@
    "kind": "short+long",
    "title": "単相2線式と単相3線式｜100V と 200V が取れるしくみ",
    "anim": "新しい場面（中性線）",
-   "note": "",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "note": "anim/sansen.py（新しい場面）＋ quiz（確認問題）。電技解釈は経産省のページが読めず条文は入れていない",
+   "status": "done",
+   "spec": "DENKO2_011_sansen",
+   "short": "SHORT_DENKO2_011",
+   "date": "2026-12-23"
   },
   {
    "no": 12,
