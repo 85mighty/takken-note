@@ -12,7 +12,8 @@
     "3days": "DENKO2_3days",
     "eve": "DENKO2_eve",
     "after": "DENKO2_004_after",
-    "result": "todo 2027-01-15 12:00 (denko_topics #6)"
+    "result": "todo 2027-01-15 12:00 (denko_topics #6)",
+    "result_eve": "todo 1/13〜1/14 に作る（発表前日の動画: 予想の最終まとめ・当日の確認方法・『明日、結果の動画を出します。登録して通知を』。COUNTDOWN_SERIES.md 規則8）"
    }
   },
   {
@@ -35,11 +36,23 @@
    }
   },
   {
+   "exam": "賃貸不動産経営管理士 令和9年度（5問免除講習の日程・試験日の公表）",
+   "date": "2027-04-06 に協議会サイトを確認（令和8年度は 4/16 以降に講習の申込み開始）",
+   "verified": false,
+   "source": "https://www.chintaikanrishi.jp/measure/course/",
+   "note": "CHINKAN_ato3ten（2026-12-24）で『令和9年度の講習の日程が出たら動画でお知らせします』と予告した。日程が出ていたら『5問免除講習 申込み』1本＋ショート。出ていなければ2週間後にもう一度確認。試験前セットは 2027年11月（試験日は未発表、過去2年は11月の第3日曜日）",
+   "sets": {
+    "kousyu_oshirase": "todo",
+    "after_result": "CHINKAN_ato3ten（＋SHORT_chinkan_ato3ten）2026-12-24 届かなかった人向け"
+   }
+  },
+  {
    "exam": "マンション管理士 合格発表",
    "date": "2027-01-08",
    "verified": true,
    "note": "MANKAN_eve の notes",
    "sets": {
+    "eve": "todo 1/6〜1/7 に作る（発表前日の動画: 予想の最終まとめ・当日の確認方法・『明日、結果の動画を出します。登録して通知を』。COUNTDOWN_SERIES.md 規則8）",
     "result": "todo 1/8"
    }
   },
@@ -49,6 +62,7 @@
    "verified": true,
    "note": "KANGYO_eve の notes（マンション管理業協会の受験案内）。電工二種の結果発表と同じ日",
    "sets": {
+    "eve": "todo 1/13〜1/14 に作る（発表前日の動画: 予想の最終まとめ・当日の確認方法・『明日、結果の動画を出します。登録して通知を』。COUNTDOWN_SERIES.md 規則8）",
     "result": "todo 1/15"
    }
   },
