@@ -159,10 +159,11 @@
    "kind": "short+long",
    "title": "電線の太さと許容電流｜1.6mm・2.0mm・2.6mm",
    "anim": "表",
-   "note": "",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "note": "flow（計算の手順）＋ quiz。解釈の原文は読めず、試験センターの過去問（問8）と二次資料で数字を確認（spec の notes）",
+   "status": "done",
+   "spec": "DENKO2_012_kyoyou",
+   "short": "SHORT_DENKO2_012",
+   "date": "2026-12-25"
   },
   {
    "no": 13,
