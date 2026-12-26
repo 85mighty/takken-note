@@ -150,9 +150,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "ねんきん定期便の見方｜ここだけ確認",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_014_nenkin_teikibin",
+   "short": "SHORT_CHUKO_014",
+   "date": "2026-12-26"
   },
   {
    "no": 15,
