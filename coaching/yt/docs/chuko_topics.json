@@ -161,9 +161,10 @@
    "blog_site": "takken",
    "playlist": "50代からの資格",
    "title": "ビル管（建築物環境衛生管理技術者）｜受験資格と合格率",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_015_birukan",
+   "short": "SHORT_CHUKO_015",
+   "date": "2026-12-27"
   },
   {
    "no": 16,
