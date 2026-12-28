@@ -171,7 +171,19 @@
    "kind": "short+long",
    "title": "過電流遮断器と配線用遮断器｜ブレーカーが落ちるしくみ",
    "anim": "新しい場面",
-   "note": "",
+   "note": "anim/breaker.py（新しい場面）＋ flow（解き方）＋ quiz。解釈33条の原文は読めず、試験センターの過去問（問15）と二次資料で数字を確認（spec の notes）",
+   "status": "done",
+   "spec": "DENKO2_013_breaker",
+   "short": "SHORT_DENKO2_013",
+   "date": "2026-12-28"
+  },
+  {
+   "no": 13.5,
+   "phase": "gakka",
+   "kind": "short+long",
+   "title": "分岐回路の決まり｜ブレーカーの定格・電線の太さ・コンセントの組合せ／幹線から分岐するときの 3m・8m",
+   "anim": "表・flow（または quiz）",
+   "note": "2026-12-28 追加。DENKO2_013_breaker で『次の動画』として予告済み → 必ず作る（12/30）。学科の問9・問10 に毎回出る。確認済みの資料: 試験センター過去問 R5〜R8 の問9・問10 と解答（例: B40A・8mm²・30Aコンセント＝適切、B30A に 15Aコンセント＝不適切、60A幹線から10m → 許容電流 33A 以上＝55%）、二次資料 https://denken.joho.info/dai2shu-denki-kojishi/thickness-outlet-mccb-wire/ ・ https://denki-no-shinzui.com/indoor-line-and-branch-circuit/ （20A配線用遮断器 1.6mm以上・コンセント20A以下／30A 2.6mm以上・20A以上30A以下／40A 8mm²以上・30A以上40A以下／50A 14mm²以上・40A以上50A以下）。3m・8m・35%・55% は作る日に二次資料で確認する。過去問と同じ数字の組合せの確認問題は作らない",
    "status": "todo",
    "spec": "",
    "short": ""
