@@ -172,9 +172,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "高額療養費制度｜医療費の上限はいくら？",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_016_kougaku_ryouyouhi",
+   "short": "SHORT_CHUKO_016",
+   "date": "2026-12-29"
   },
   {
    "no": 17,
