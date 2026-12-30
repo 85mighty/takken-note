@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g stroke="#5a4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <ellipse cx="800" cy="790" rx="680" ry="30" fill="#eef4ee" stroke="none"/>
+    <!-- Tank stand -->
+    <rect x="150" y="530" width="20" height="230" fill="#d8b89a"/>
+    <rect x="350" y="530" width="20" height="230" fill="#d8b89a"/>
+    <rect x="130" y="520" width="260" height="26" rx="8" fill="#e6c9a8"/>
+    <!-- Pipe loop -->
+    <path d="M370 470 H520 V680 H260 V546" fill="none" stroke="#5a4636" stroke-width="46"/>
+    <path d="M370 470 H520 V680 H260 V546" fill="none" stroke="#d6e9ef" stroke-width="36"/>
+    <path d="M380 470 H520 V680 H260 V560" fill="none" stroke="#8fd0ec" stroke-width="16" stroke-dasharray="26 18"/>
+    <!-- Water wheel -->
+    <circle cx="390" cy="680" r="42" fill="#fff" />
+    <g stroke-width="5">
+      <line x1="390" y1="642" x2="390" y2="718"/><line x1="352" y1="680" x2="428" y2="680"/>
+      <line x1="363" y1="653" x2="417" y2="707"/><line x1="417" y1="653" x2="363" y2="707"/>
+    </g>
+    <circle cx="390" cy="680" r="10" fill="#f6c6a0"/>
+    <!-- Tank -->
+    <rect x="130" y="220" width="260" height="300" rx="22" fill="#eef8fc"/>
+    <path d="M134 310 Q200 295 260 310 T386 308 V500 Q386 516 370 516 H150 Q134 516 134 500 Z" fill="#a9dcf0" stroke="none"/>
+    <path d="M134 310 Q200 295 260 310 T386 308" fill="none" stroke="#6fbbdc" stroke-width="4"/>
+    <rect x="130" y="220" width="260" height="300" rx="22" fill="none"/>
+    <path d="M160 250 V330" stroke="#fff" stroke-width="10"/>
+    <ellipse cx="200" cy="400" rx="8" ry="10" fill="#fff" stroke="none" opacity=".8"/>
+    <ellipse cx="320" cy="360" rx="6" ry="8" fill="#fff" stroke="none" opacity=".8"/>
+    <!-- Drops icon -->
+    <path d="M260 120 Q240 150 240 165 A20 20 0 0 0 280 165 Q280 150 260 120Z" fill="#a9dcf0"/>
+    <path d="M310 150 Q298 168 298 177 A12 12 0 0 0 322 177 Q322 168 310 150Z" fill="#c6e8f5"/>
+
+    <!-- Circuit wires -->
+    <path d="M1280 330 H1100 V640 H1220 M1340 640 H1470 V330 H1280" fill="none" stroke="#5a4636" stroke-width="18"/>
+    <path d="M1280 330 H1100 V640 H1220 M1340 640 H1470 V330 H1280" fill="none" stroke="#f2a7a0" stroke-width="10"/>
+    <!-- Switch -->
+    <circle cx="1470" cy="460" r="12" fill="#fff"/>
+    <!-- Battery -->
+    <rect x="1215" y="612" width="130" height="58" rx="10" fill="#ffd59e"/>
+    <rect x="1215" y="612" width="45" height="58" rx="10" fill="#c9c3bd"/>
+    <rect x="1345" y="628" width="12" height="26" rx="3" fill="#c9c3bd"/>
+    <!-- Bulb glow -->
+    <circle cx="1280" cy="240" r="110" fill="#fff3a6" stroke="none" opacity=".55"/>
+    <g stroke="#f2c94c" stroke-width="7">
+      <line x1="1280" y1="105" x2="1280" y2="80"/><line x1="1170" y1="160" x2="1150" y2="145"/>
+      <line x1="1390" y1="160" x2="1410" y2="145"/><line x1="1150" y1="250" x2="1125" y2="250"/>
+      <line x1="1410" y1="250" x2="1435" y2="250"/>
+    </g>
+    <!-- Bulb -->
+    <path d="M1255 290 Q1215 265 1220 225 A60 60 0 1 1 1340 225 Q1345 265 1305 290 Z" fill="#fff6b8"/>
+    <path d="M1265 290 V250 L1280 235 L1295 250 V290" fill="none" stroke="#e8a64a" stroke-width="4"/>
+    <rect x="1255" y="290" width="50" height="34" rx="6" fill="#cfc8c0"/>
+    <line x1="1257" y1="302" x2="1303" y2="302"/><line x1="1257" y1="313" x2="1303" y2="313"/>
+    <path d="M1245 200 Q1250 180 1268 172" fill="none" stroke="#fff" stroke-width="8"/>
+
+    <!-- Character -->
+    <path d="M745 690 L740 765 H778 L790 690 Z" fill="#ffe3cf"/>
+    <path d="M810 690 L822 765 H860 L855 690 Z" fill="#ffe3cf"/>
+    <ellipse cx="755" cy="770" rx="30" ry="14" fill="#f6a6a0"/>
+    <ellipse cx="845" cy="770" rx="30" ry="14" fill="#f6a6a0"/>
+    <path d="M730 620 H870 L880 705 H720 Z" fill="#9cc6e8"/>
+    <!-- arms -->
+    <path d="M860 520 Q930 470 990 400" fill="none" stroke="#5a4636" stroke-width="30"/>
+    <path d="M860 520 Q930 470 990 400" fill="none" stroke="#ffe3cf" stroke-width="22"/>
+    <circle cx="995" cy="392" r="18" fill="#ffe3cf"/>
+    <path d="M740 520 Q680 560 640 600" fill="none" stroke="#5a4636" stroke-width="30"/>
+    <path d="M740 520 Q680 560 640 600" fill="none" stroke="#ffe3cf" stroke-width="22"/>
+    <circle cx="635" cy="605" r="18" fill="#ffe3cf"/>
+    <path d="M740 490 Q800 470 860 490 L880 640 H720 Z" fill="#c9e7a8"/>
+    <path d="M740 490 L700 560 L728 575 L755 525 Z" fill="#c9e7a8"/>
+    <path d="M860 490 L905 540 L880 565 L850 525 Z" fill="#c9e7a8"/>
+    <!-- head -->
+    <circle cx="800" cy="370" r="100" fill="#ffe3cf"/>
+    <path d="M702 360 Q700 270 800 268 Q905 270 900 365 Q870 320 820 315 Q790 345 740 335 Q715 345 702 360Z" fill="#8a5a3c"/>
+    <ellipse cx="765" cy="385" rx="8" ry="11" fill="#5a4636" stroke="none"/>
+    <ellipse cx="840" cy="385" rx="8" ry="11" fill="#5a4636" stroke="none"/>
+    <ellipse cx="740" cy="415" rx="16" ry="10" fill="#f8b4b4" stroke="none" opacity=".8"/>
+    <ellipse cx="865" cy="415" rx="16" ry="10" fill="#f8b4b4" stroke="none" opacity=".8"/>
+    <path d="M782 418 Q802 445 822 418 Z" fill="#f08a8a"/>
+    <!-- sparkles -->
+    <path d="M960 250 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" fill="#fff0a0"/>
+    <path d="M640 260 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z" fill="#cfeaf6"/>
+  </g>
+</svg>

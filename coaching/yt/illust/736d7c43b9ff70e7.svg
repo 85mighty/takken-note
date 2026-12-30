@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .o{stroke:#5a4636;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+      .t{stroke:#5a4636;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;fill:none}
+    </style>
+  </defs>
+
+  <!-- soft background blob -->
+  <ellipse cx="800" cy="430" rx="560" ry="330" fill="#fdf6ec"/>
+  <circle cx="330" cy="230" r="10" fill="#f9d7a8"/>
+  <circle cx="1280" cy="200" r="14" fill="#cfe6f5"/>
+  <circle cx="1340" cy="300" r="8" fill="#f7c9cf"/>
+
+  <!-- Character body -->
+  <path class="o" d="M640 620 Q650 470 800 455 Q950 470 960 620 Z" fill="#a9d8c4"/>
+  <path class="o" d="M760 458 L800 505 L840 458" fill="#fff"/>
+  <!-- neck -->
+  <rect x="780" y="425" width="40" height="40" fill="#fde2cc" class="o"/>
+  <!-- head -->
+  <circle class="o" cx="800" cy="330" r="112" fill="#fde2cc"/>
+  <!-- hair -->
+  <path class="o" d="M690 335 Q680 215 800 212 Q925 212 912 340 Q900 280 850 262 Q800 300 720 290 Q700 305 690 335 Z" fill="#8a5a3c"/>
+  <!-- face -->
+  <ellipse cx="760" cy="345" rx="9" ry="12" fill="#5a4636"/>
+  <ellipse cx="840" cy="345" rx="9" ry="12" fill="#5a4636"/>
+  <circle cx="763" cy="341" r="3" fill="#fff"/>
+  <circle cx="843" cy="341" r="3" fill="#fff"/>
+  <ellipse cx="735" cy="378" rx="18" ry="11" fill="#f7b5b5" opacity="0.8"/>
+  <ellipse cx="865" cy="378" rx="18" ry="11" fill="#f7b5b5" opacity="0.8"/>
+  <path class="t" d="M782 382 Q800 400 818 382"/>
+  <path class="t" d="M745 318 Q760 310 775 316"/>
+  <path class="t" d="M825 316 Q840 310 855 318"/>
+
+  <!-- sparkles -->
+  <g fill="#ffe08a" class="o" stroke-width="3">
+    <path d="M960 230 L968 250 L988 258 L968 266 L960 286 L952 266 L932 258 L952 250 Z"/>
+    <path d="M640 210 L645 223 L658 228 L645 233 L640 246 L635 233 L622 228 L635 223 Z"/>
+  </g>
+
+  <!-- Desk -->
+  <rect class="o" x="210" y="680" width="40" height="170" fill="#e0b98c"/>
+  <rect class="o" x="1350" y="680" width="40" height="170" fill="#e0b98c"/>
+  <path class="o" d="M180 600 L1420 600 L1440 660 L160 660 Z" fill="#f2d3a8"/>
+  <rect class="o" x="160" y="660" width="1280" height="32" rx="6" fill="#e6bf8f"/>
+
+  <!-- arms resting -->
+  <path class="o" d="M665 540 Q640 590 690 625 L740 625 Q745 600 720 590 Q700 570 705 540 Z" fill="#a9d8c4"/>
+  <path class="o" d="M935 540 Q960 590 910 625 L860 625 Q855 600 880 590 Q900 570 895 540 Z" fill="#a9d8c4"/>
+  <ellipse class="o" cx="745" cy="622" rx="28" ry="18" fill="#fde2cc"/>
+  <ellipse class="o" cx="855" cy="622" rx="28" ry="18" fill="#fde2cc"/>
+
+  <!-- Household account book (open) -->
+  <path class="o" d="M260 650 L300 575 L420 570 L430 648 Z" fill="#f4a9b8"/>
+  <path class="o" d="M430 648 L420 570 L545 575 L585 650 Z" fill="#f4a9b8"/>
+  <path class="o" d="M272 640 L306 582 L418 578 L428 640 Z" fill="#fffaf3"/>
+  <path class="o" d="M432 640 L422 578 L540 582 L572 640 Z" fill="#fffaf3"/>
+  <g class="t" stroke="#c9b8a6" stroke-width="2.5">
+    <path d="M300 598 L418 595"/><path d="M293 612 L420 609"/><path d="M286 626 L423 623"/>
+    <path d="M428 595 L540 598"/><path d="M430 609 L548 612"/><path d="M432 623 L556 626"/>
+    <path d="M360 584 L356 636"/><path d="M490 584 L498 636"/>
+  </g>
+  <!-- pencil -->
+  <g transform="rotate(-18 520 600)">
+    <rect class="o" x="470" y="590" width="90" height="14" fill="#ffd86b"/>
+    <path class="o" d="M560 590 L580 597 L560 604 Z" fill="#fde2cc"/>
+    <rect class="o" x="458" y="590" width="12" height="14" fill="#f4a9b8"/>
+  </g>
+
+  <!-- Pension handbook -->
+  <g transform="rotate(-8 640 615)">
+    <rect class="o" x="590" y="560" width="100" height="130" rx="6" fill="#8fb8e0" transform="scale(1 0.62) translate(0 372)"/>
+  </g>
+  <path class="o" d="M590 650 L604 580 L686 576 L690 646 Z" fill="#8fb8e0"/>
+  <path class="t" d="M598 646 L611 584" stroke="#5a7fa8"/>
+  <ellipse class="o" cx="650" cy="608" rx="18" ry="12" fill="#e8f2fb" stroke-width="3"/>
+  <path class="t" d="M640 630 L676 628" stroke="#e8f2fb"/>
+
+  <!-- coins -->
+  <ellipse class="o" cx="1005" cy="640" rx="30" ry="10" fill="#f7d27a"/>
+  <path class="o" d="M975 640 L975 625 Q1005 635 1035 625 L1035 640" fill="#f7d27a"/>
+  <ellipse class="o" cx="1005" cy="625" rx="30" ry="10" fill="#fbe2a0"/>
+  <path class="o" d="M975 625 L975 610 Q1005 620 1035 610 L1035 625" fill="#f7d27a"/>
+  <ellipse class="o" cx="1005" cy="610" rx="30" ry="10" fill="#fbe2a0"/>
+
+  <!-- House model -->
+  <path class="o" d="M1060 645 L1240 645 L1232 625 L1068 625 Z" fill="#cde8b8"/>
+  <rect class="o" x="1085" y="530" width="130" height="97" fill="#fff4dc"/>
+  <rect class="o" x="1185" y="455" width="20" height="50" fill="#d99a7c"/>
+  <path class="o" d="M1065 540 L1150 465 L1235 540 Z" fill="#ec8f7d"/>
+  <rect class="o" x="1135" y="575" width="30" height="52" rx="4" fill="#c99a6e"/>
+  <rect class="o" x="1098" y="550" width="26" height="24" fill="#cfe6f5"/>
+  <rect class="o" x="1176" y="550" width="26" height="24" fill="#cfe6f5"/>
+  <path class="t" d="M1111 550 L1111 574 M1189 550 L1189 574" stroke-width="2.5"/>
+
+  <!-- Calculator -->
+  <path class="o" d="M1265 650 L1280 520 Q1282 510 1292 510 L1380 512 Q1390 512 1390 522 L1395 650 Z" fill="#b8d7c8" />
+  <rect class="o" x="1290" y="527" width="88" height="28" rx="4" fill="#eef6e8"/>
+  <g class="o" stroke-width="2.5" fill="#fffaf3">
+    <rect x="1288" y="568" width="18" height="14" rx="4"/><rect x="1314" y="568" width="18" height="14" rx="4"/><rect x="1340" y="568" width="18" height="14" rx="4"/><rect x="1366" y="568" width="18" height="14" rx="4" fill="#f4a9b8"/>
+    <rect x="1285" y="590" width="19" height="14" rx="4"/><rect x="1312" y="590" width="19" height="14" rx="4"/><rect x="1339" y="590" width="19" height="14" rx="4"/><rect x="1366" y="590" width="19" height="14" rx="4" fill="#f4a9b8"/>
+    <rect x="1282" y="612" width="20" height="14" rx="4"/><rect x="1310" y="612" width="20" height="14" rx="4"/><rect x="1338" y="612" width="20" height="14" rx="4"/><rect x="1366" y="612" width="20" height="30" rx="4" fill="#ffd86b"/>
+    <rect x="1280" y="630" width="21" height="13" rx="4"/><rect x="1308" y="630" width="50" height="13" rx="4"/>
+  </g>
+</svg>

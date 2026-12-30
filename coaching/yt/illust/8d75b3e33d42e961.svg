@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="800" cy="800" rx="520" ry="34" fill="#eef3ef" stroke="none"/>
+<!-- legs -->
+<rect x="728" y="640" width="60" height="140" rx="16" fill="#6f7f99"/>
+<rect x="812" y="640" width="60" height="140" rx="16" fill="#6f7f99"/>
+<ellipse cx="752" cy="786" rx="42" ry="18" fill="#7a5b45"/>
+<ellipse cx="848" cy="786" rx="42" ry="18" fill="#7a5b45"/>
+<!-- body -->
+<path d="M698 530 Q698 402 800 396 Q902 402 902 530 L908 670 L692 670 Z" fill="#a9c9e8"/>
+<path d="M770 400 L800 470 L830 400 Z" fill="#ffffff"/>
+<path d="M792 420 L808 420 L814 500 L800 520 L786 500 Z" fill="#f4a7a7"/>
+<!-- left arm -->
+<path d="M716 440 Q660 480 612 506" fill="none" stroke-width="50"/>
+<path d="M716 440 Q660 480 612 506" fill="none" stroke="#a9c9e8" stroke-width="42"/>
+<!-- right arm -->
+<path d="M884 440 Q950 500 998 552" fill="none" stroke-width="50"/>
+<path d="M884 440 Q950 500 998 552" fill="none" stroke="#a9c9e8" stroke-width="42"/>
+<!-- pay slip -->
+<g transform="rotate(-6 480 430)">
+<rect x="360" y="240" width="240" height="360" rx="14" fill="#fffdf7"/>
+<path d="M374 240 L586 240 Q600 240 600 254 L600 292 L360 292 L360 254 Q360 240 374 240 Z" fill="#d6ecdf"/>
+<g stroke="none" fill="#d9d2c8">
+<rect x="385" y="318" width="70" height="12" rx="6"/><rect x="490" y="318" width="85" height="12" rx="6"/>
+<rect x="385" y="358" width="60" height="12" rx="6"/><rect x="490" y="358" width="85" height="12" rx="6"/>
+<rect x="385" y="398" width="75" height="12" rx="6"/><rect x="490" y="398" width="85" height="12" rx="6"/>
+<rect x="385" y="438" width="55" height="12" rx="6"/><rect x="490" y="438" width="85" height="12" rx="6"/>
+</g>
+<rect x="378" y="490" width="204" height="88" rx="12" fill="#fde6e6"/>
+<rect x="392" y="508" width="150" height="16" rx="8" fill="none" stroke="#c9b9ad" stroke-dasharray="6 6" stroke-width="3"/>
+<rect x="392" y="540" width="96" height="18" rx="9" fill="#f2a7a7"/>
+<path d="M552 528 L552 556 M540 546 L552 560 L564 546" fill="none" stroke="#e07f7f" stroke-width="5"/>
+</g>
+<!-- left hand -->
+<circle cx="604" cy="510" r="24" fill="#ffe3cf"/>
+<!-- down badge -->
+<circle cx="648" cy="240" r="34" fill="#d8e8f8"/>
+<path d="M648 220 L648 260 M632 246 L648 262 L664 246" fill="none" stroke="#6a8fc0" stroke-width="6"/>
+<!-- pouch -->
+<path d="M962 478 Q930 552 1012 556 Q1094 552 1062 478 Q1046 452 1032 440 L992 440 Q978 452 962 478 Z" fill="#f6d9a8"/>
+<path d="M988 440 Q970 418 984 410 Q1000 424 1012 418 Q1024 424 1040 410 Q1054 418 1036 440 Z" fill="#f6d9a8"/>
+<path d="M986 442 Q1012 452 1038 442" fill="none" stroke="#e8a0a0" stroke-width="7"/>
+<path d="M985 500 Q1000 520 1010 508" fill="none" stroke="#e2bf86" stroke-width="3"/>
+<!-- right hand -->
+<ellipse cx="1004" cy="562" rx="28" ry="20" fill="#ffe3cf"/>
+<!-- coins -->
+<ellipse cx="1170" cy="612" rx="40" ry="14" fill="#f7d774"/>
+<path d="M1130 600 L1130 612 A40 14 0 0 0 1210 612 L1210 600" fill="#f2c94c"/>
+<ellipse cx="1170" cy="600" rx="40" ry="14" fill="#f7d774"/>
+<path d="M1130 588 L1130 600 A40 14 0 0 0 1210 600 L1210 588" fill="#f2c94c"/>
+<ellipse cx="1170" cy="588" rx="40" ry="14" fill="#fbe39a"/>
+<circle cx="1240" cy="540" r="22" fill="#fbe39a"/>
+<circle cx="1240" cy="540" r="12" fill="none" stroke="#e6bf4a" stroke-width="3"/>
+<!-- sparkles -->
+<path d="M1100 380 Q1104 400 1120 404 Q1104 408 1100 428 Q1096 408 1080 404 Q1096 400 1100 380 Z" fill="#fff2a8"/>
+<path d="M930 360 Q933 372 944 375 Q933 378 930 390 Q927 378 916 375 Q927 372 930 360 Z" fill="#fff2a8"/>
+<path d="M1065 600 Q1068 612 1079 615 Q1068 618 1065 630 Q1062 618 1051 615 Q1062 612 1065 600 Z" fill="#fde0e8"/>
+<!-- head -->
+<circle cx="800" cy="290" r="100" fill="#ffe3cf"/>
+<path d="M702 300 Q690 190 800 182 Q912 186 900 300 Q880 236 830 230 Q800 262 744 248 Q716 262 702 300 Z" fill="#7a5b45"/>
+<circle cx="764" cy="304" r="8" fill="#5a4636" stroke="none"/>
+<circle cx="836" cy="304" r="8" fill="#5a4636" stroke="none"/>
+<path d="M748 280 Q762 274 776 282 M824 282 Q838 274 852 280" fill="none" stroke-width="3.5"/>
+<path d="M786 340 Q800 352 814 340" fill="none"/>
+<ellipse cx="740" cy="330" rx="16" ry="9" fill="#f8b9b9" stroke="none" opacity="0.8"/>
+<ellipse cx="860" cy="330" rx="16" ry="9" fill="#f8b9b9" stroke="none" opacity="0.8"/>
+</g>
+</svg>

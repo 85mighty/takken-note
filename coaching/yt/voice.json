@@ -1,0 +1,6 @@
+{
+ "engine": "google",
+ "name": "ja-JP-Neural2-D",
+ "_eleven_example": {"engine": "eleven", "voice_id": "tosurXGc1Aft98TKavqS", "model": "eleven_multilingual_v2", "speed": 1.0, "stability": 0.5, "similarity_boost": 0.75},
+ "_memo": "채널 기본 목소리. engine 을 eleven 으로 바꾸면 모든 새 영상이 ElevenLabs(사용자 목소리)로 읽힌다. 키는 git 에 넣지 않는다 (vkit.eleven_key 참고)."
+}

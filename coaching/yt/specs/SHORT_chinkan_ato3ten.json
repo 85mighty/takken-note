@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_chinkan_ato3ten",
+ "outdir": "short_chinkan_ato3ten",
+ "label": "【ショート】賃管士 あと1〜3点の人へ｜5問免除の人は合格率38.3%",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。賃管士 令和8年度: 一般 25.1%・5問免除 38.3%・差13.2ポイント。講習は修了年度と翌年度に有効。本編 CHINKAN_ato3ten へ誘導",
+ "created_at": "2026-12-24 15:30",
+ "short_target": "CHINKAN_ato3ten",
+ "short_tags": "#賃貸不動産経営管理士 #賃管士",
+ "short_badge": "合格点34点",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHINKAN_ato3ten の notes と同じ出典（協議会『令和８年度 試験の概要』: 一般 25.1%・免除 38.3%、基準 34点／29点）。因果は断定していない。",
+ "slides": [
+  {
+   "title": "賃管士 5問免除の合格率",
+   "sub": "令和8年度（合格点34点）",
+   "short_hook": "賃管士 あと1〜3点の人へ\n5問免除の人は 合格率38.3%",
+   "short_photo": "ai:会場で講義を受けている50代の日本人男性。机の上にテキストとペン。まじめな表情。背景はぼかした会議室。文字は写さない",
+   "short_desc": "賃管士 令和8年度の合格率は、5問免除の人が38.3%、一般の人が25.1%でした。",
+   "body": "<table><tr><th class='c'>区分</th><th class='c'>合格率</th></tr><tr><td class='c'>一般（50問）</td><td class='c'>25.1%</td></tr><tr class='now'><td class='c'><b>5問免除</b>（45問）</td><td class='c'><b>38.3%</b></td></tr><tr><td class='c'>差</td><td class='c'><b>13.2ポイント</b></td></tr></table><div class='key'>講習は、修了した年度と<b>翌年度</b>に使える</div>",
+   "speech": "賃管士、あと1点から3点で届かなかった人へ。今年の合格率は、一般の人が25.1%。5問免除の人は、38.3%でした。差は、13.2ポイントです。合格の基準は、一般が34点、免除の人が45問中29点。免除の5問が、5点分になった計算です。講習は、だれでも受けられて、修了した年度と、その翌年度の試験で使えます。【あと数点の人には、考える価値が大きい方法です】。1月からやること3つは、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

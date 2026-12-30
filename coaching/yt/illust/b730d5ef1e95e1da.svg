@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="800" cy="840" rx="420" ry="22" fill="#f3ece4" stroke="none"/>
+<!-- Laptop left -->
+<g>
+<rect x="250" y="330" width="380" height="250" rx="18" fill="#cfd8e3"/>
+<rect x="272" y="352" width="336" height="206" rx="8" fill="#eef7ff"/>
+<path d="M210 600 L670 600 L640 580 L240 580 Z" fill="#b9c4d1"/>
+<rect x="200" y="600" width="480" height="22" rx="10" fill="#cfd8e3"/>
+<circle cx="440" cy="455" r="70" fill="none" stroke="#f08a8a" stroke-width="18"/>
+</g>
+<!-- Smartphone right -->
+<g>
+<rect x="1080" y="320" width="190" height="330" rx="28" fill="#f5d9a8"/>
+<rect x="1098" y="352" width="154" height="266" rx="10" fill="#fffaf0"/>
+<circle cx="1175" cy="485" r="52" fill="none" stroke="#f08a8a" stroke-width="15"/>
+<rect x="1150" y="333" width="50" height="8" rx="4" fill="#5a4636" stroke="none"/>
+</g>
+<!-- Person -->
+<g>
+<path d="M690 840 L700 680 Q710 610 800 600 Q890 610 900 680 L910 840 Z" fill="#a8d8c8"/>
+<path d="M770 610 L800 650 L830 610" fill="#fff"/>
+<rect x="785" y="575" width="30" height="35" fill="#fde3cf"/>
+<circle cx="800" cy="480" r="115" fill="#fde3cf"/>
+<path d="M685 490 Q680 360 800 360 Q925 360 915 490 Q900 420 830 410 Q790 450 700 450 Q690 470 685 490 Z" fill="#7b5a44"/>
+<path d="M750 490 Q760 478 770 490" fill="none"/>
+<path d="M830 490 Q840 478 850 490" fill="none"/>
+<ellipse cx="735" cy="530" rx="20" ry="12" fill="#f7b2b2" stroke="none"/>
+<ellipse cx="865" cy="530" rx="20" ry="12" fill="#f7b2b2" stroke="none"/>
+<path d="M775 525 Q800 560 825 525 Z" fill="#e07a7a"/>
+<!-- Arms clapping -->
+<path d="M710 670 Q690 600 760 560" fill="none" stroke-width="30" stroke="#a8d8c8"/>
+<path d="M890 670 Q910 600 840 560" fill="none" stroke-width="30" stroke="#a8d8c8"/>
+<path d="M710 670 Q690 600 760 560" fill="none" stroke-width="5"/>
+<ellipse cx="785" cy="545" rx="22" ry="38" transform="rotate(25 785 545)" fill="#fde3cf"/>
+<ellipse cx="815" cy="545" rx="22" ry="38" transform="rotate(-25 815 545)" fill="#fde3cf"/>
+</g>
+<!-- clap lines -->
+<path d="M740 500 L725 490 M735 525 L715 525 M860 500 L875 490 M865 525 L885 525" fill="none" stroke="#e9b44c"/>
+<!-- sparkles -->
+<path d="M560 230 L572 260 L602 272 L572 284 L560 314 L548 284 L518 272 L548 260 Z" fill="#ffe08a"/>
+<path d="M1040 220 L1049 242 L1071 251 L1049 260 L1040 282 L1031 260 L1009 251 L1031 242 Z" fill="#ffe08a"/>
+<circle cx="680" cy="300" r="12" fill="#f7b2b2"/>
+<circle cx="930" cy="290" r="10" fill="#a8d8c8"/>
+<!-- small clapping hands icon -->
+<g transform="translate(1350 200)">
+<circle cx="0" cy="0" r="60" fill="#fff3d6"/>
+<ellipse cx="-12" cy="5" rx="16" ry="30" transform="rotate(20 -12 5)" fill="#fde3cf"/>
+<ellipse cx="12" cy="5" rx="16" ry="30" transform="rotate(-20 12 5)" fill="#fde3cf"/>
+</g>
+<g transform="translate(250 200)">
+<circle cx="0" cy="0" r="50" fill="#ffe1e1"/>
+<path d="M0 22 C-40 -5 -25 -35 0 -15 C25 -35 40 -5 0 22 Z" fill="#f08a8a"/>
+</g>
+</g>
+</svg>

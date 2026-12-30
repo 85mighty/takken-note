@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_016",
+ "outdir": "short_chuko_016",
+ "label": "【ショート】医療費の上限、2026年8月から変わった｜月85,800円＋1%",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。高額療養費 70歳未満・年収約370万〜770万円: 月85,800円＋1%（令和8年8月〜）、4回目から44,400円、年間上限53万円。本編 CHUKO_016_kougaku_ryouyouhi へ誘導",
+ "created_at": "2026-12-29 10:00",
+ "short_target": "CHUKO_016_kougaku_ryouyouhi",
+ "short_tags": "#高額療養費 #医療費",
+ "short_badge": "50代の制度",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_016_kougaku_ryouyouhi の notes と同じ出典（厚生労働省 PDF 001726232、協会けんぽ）。金額は令和8年8月〜令和9年7月の診療分。",
+ "slides": [
+  {
+   "title": "医療費の上限が変わった",
+   "sub": "2026年8月〜（70歳未満・年収約370万〜770万円）",
+   "short_hook": "医療費の上限\n2026年8月から変わった",
+   "short_photo": "ai:病院の会計窓口の前で、請求書を手に金額を見ている60歳前後の日本人男性。普段着。文字は写さない",
+   "short_desc": "高額療養費の上限は2026年8月から変更。年収約370万〜770万円は月85,800円＋1%、年間上限は53万円です。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>金額</th></tr><tr class='now'><td class='c'><b>月の上限</b></td><td class='c'><b>85,800円＋1%</b></td></tr><tr><td class='c'><b>4回目から</b></td><td class='c'>44,400円</td></tr><tr><td class='c'><b>年間上限</b></td><td class='c'><b>53万円</b>（新設）</td></tr></table><div class='key'>マイナ保険証で、窓口の支払いも<b>上限まで</b></div>",
+   "speech": "医療費の自己負担には、ひと月の上限があります。高額療養費制度です。この上限が、2026年8月から変わりました。70歳未満で、年収およそ370万円から770万円の人は、月85,800円に、1%を足した額。前は、80,100円でした。4回目からは、44,400円。そして、年間の上限53万円が、新しくできています。【マイナ保険証を使えば、窓口の支払いも上限までです】。計算の例と、70歳以上の金額は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

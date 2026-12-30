@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_014",
+ "outdir": "short_chuko_014",
+ "label": "【ショート】ねんきん定期便｜見るのは3か所だけ",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。ねんきん定期便で確認する3か所（加入期間120月・見込額は年額で65歳から・月別状況 直近13か月）、50歳未満はこれまでの分だけ。本編 CHUKO_014_nenkin_teikibin へ誘導",
+ "created_at": "2026-12-26 10:00",
+ "short_target": "CHUKO_014_nenkin_teikibin",
+ "short_tags": "#年金 #ねんきん定期便",
+ "short_badge": "年金",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_014_nenkin_teikibin の notes と同じ出典（日本年金機構「ねんきん定期便の見方」令和8年度送付分）。",
+ "slides": [
+  {
+   "title": "ねんきん定期便 見るのは3か所",
+   "sub": "日本年金機構の見方ガイドより",
+   "short_hook": "ねんきん定期便\n見るのは3か所だけ",
+   "short_photo": "ai:自宅の食卓で、届いたハガキを開いて、老眼鏡をかけて見ている60歳前後の日本人男性。普段着。文字は写さない",
+   "short_desc": "ねんきん定期便は、加入期間120月以上か、見込額（年額・65歳から）、直近13か月の月別状況の3か所を確認します。",
+   "body": "<table><tr><th class='c'>見る所</th><th class='c'>確認すること</th></tr><tr><td class='c'><b>加入期間</b></td><td class='c'><b>120月以上</b>あるか</td></tr><tr class='now'><td class='c'><b>見込額</b></td><td class='c'><b>年額</b>・65歳から</td></tr><tr><td class='c'><b>月別状況</b></td><td class='c'>直近13か月に<b>もれ</b>がないか</td></tr></table><div class='key'>50歳未満の金額は、<b>これまでの分だけ</b></div>",
+   "speech": "ねんきん定期便、どこを見ていますか。確認する所は、3か所だけです。1つ目、年金加入期間。受給資格期間が、120月以上あるか。2つ目、老齢年金の見込額。これは年額で、65歳から受け取る場合の金額です。3つ目、最近の月別状況。直近13か月に、もれがないか。そして、50歳未満の人の金額は、これまでに納めた分だけで計算されています。【少なく見えても、あわてなくて大丈夫】。もれを見つけたときの対応は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_005",
+ "outdir": "short_chuko_005",
+ "label": "【ショート】第二種電気工事士は50代からでも取れる？｜受験資格なし・合格率・3/15から申込み",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。第二種電気工事士の受験資格（制限なし）・合格率（学科約6割・技能約7割）・令和9年度上期の申込み（3/15〜4/5）。本編 CHUKO_005_denko2_50dai へ誘導",
+ "created_at": "2026-12-12 10:30",
+ "short_target": "CHUKO_005_denko2_50dai",
+ "short_tags": "#第二種電気工事士 #50代",
+ "short_badge": "50代の資格",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_005_denko2_50dai の notes と同じ出典（受験案内、試験結果と推移、令和9年度の実施日程）。",
+ "slides": [
+  {
+   "title": "第二種電気工事士 50代からでも",
+   "sub": "受験資格・合格率・日程",
+   "short_hook": "第二種電気工事士\n50代からでも取れる？",
+   "short_photo": "ai:自宅の机で、電気工事士のテキストと工具を前に、カレンダーを見ている50代の日本人男性。普段着。前向きな表情。文字は写さない",
+   "short_desc": "第二種電気工事士は受験資格なし。合格率は学科約6割・技能約7割。令和9年度上期は3/15〜4/5に申込み。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>内容</th></tr><tr class='now'><td class='c'>受験資格</td><td class='c'><b>制限なし</b></td></tr><tr><td class='c'>合格率</td><td class='c'>学科 <b>約6割</b>・技能 <b>約7割</b></td></tr><tr><td class='c'>令和9年度 上期</td><td class='c'>申込み <b>3/15〜4/5</b></td></tr></table><div class='key'>合格したら<b>都道府県知事</b>に免状を申請</div>",
+   "speech": "第二種電気工事士は、50代からでも取れるのか。受験資格は、制限なし。どなたでも受験できます。合格率は、ここ2年で、学科がおよそ6割、技能がおよそ7割。令和9年度の上期は、申込みが3月15日から4月5日まで。学科試験は、パソコンで受けるCBT方式になります。合格したら、都道府県知事に免状を申請します。【まずは、3月15日をカレンダーに】。日程と費用のくわしい話は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_012",
+ "outdir": "short_chuko_012",
+ "label": "【ショート】年金 何歳からもらう？｜60歳は24%減・75歳は84%増",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。年金の繰上げ（60歳 24%減）・繰下げ（70歳 42%増・75歳 84%増）、一生変わらない、繰上げは取消不可。本編 CHUKO_012_kuriage_kurisage へ誘導",
+ "created_at": "2026-12-20 10:00",
+ "short_target": "CHUKO_012_kuriage_kurisage",
+ "short_tags": "#年金 #繰下げ",
+ "short_badge": "年金",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_012_kuriage_kurisage の notes と同じ出典（日本年金機構 年金の繰上げ受給・繰下げ受給、2026年12月1日更新）。率は昭和37年4月2日以降生まれの方。",
+ "slides": [
+  {
+   "title": "年金 何歳からもらう？",
+   "sub": "一生変わらない",
+   "short_hook": "年金 何歳からもらう？\n60歳は24%減 75歳は84%増",
+   "short_photo": "ai:自宅の居間で、電卓を手に考えこむ60歳前後の日本人男性。普段着。文字は写さない",
+   "short_desc": "年金は60歳に繰上げると24%減、75歳まで繰下げると84%増。率は一生変わらず、繰上げは取消しできません。",
+   "body": "<table><tr><th class='c'>受け取り始め</th><th class='c'>年金額</th></tr><tr class='now'><td class='c'><b>60歳</b></td><td class='c'><b>24%減</b></td></tr><tr><td class='c'><b>70歳</b></td><td class='c'><b>42%増</b></td></tr><tr><td class='c'><b>75歳</b></td><td class='c'><b>84%増</b></td></tr></table><div class='key'>その率は<b>一生変わらない</b></div>",
+   "speech": "年金は、何歳からもらいますか。原則は65歳ですが、60歳から早く受け取ることも、75歳まで遅らせることもできます。60歳に繰上げると、24%減。70歳まで繰下げると、42%増。75歳まで待つと、84%増です。そして、その率は、一生変わりません。繰上げは、請求したあとに取消しもできません。【一度決めたら、一生その金額】。年齢ごとの早見表と、注意点、損得の目安は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_046",
+ "outdir": "short_chuko_046",
+ "label": "【ショート】3人目の保育料は無料？（数え方：保育所などに通う上の子から）",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。3人目の保育料: 3〜5歳は全員無料、0〜2歳の第3子は無料だが数え方に注意、上の子が小学生だと数えない（年収360万円未満相当は数える）。本編 CHUKO_046_sanninme_hoikuryo へ誘導",
+ "created_at": "2026-12-05 22:30",
+ "short_target": "CHUKO_046_sanninme_hoikuryo",
+ "short_tags": "#保育料 #子育て支援",
+ "short_badge": "保育料",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_046_sanninme_hoikuryo の notes と同じ出典（こども家庭庁『幼児教育・保育の無償化』概要）。写真は本編2枚目と同じ説明。",
+ "slides": [
+  {
+   "title": "3人目の保育料｜無料になる？",
+   "sub": "2026年12月時点",
+   "short_hook": "3人目の保育料\n無料になる？",
+   "short_photo": "ai:自宅のリビングで、赤ちゃんを抱いた30代の日本人の母親と父親、そばで遊ぶ幼児と小学生の子ども。にぎやかで明るい雰囲気。文字は写さない",
+   "short_desc": "3人目の保育料は条件つきで無料。国のルールでは、保育所などに通う上の子から数えます。自治体の独自制度も確認を。",
+   "body": "<table><tr><th class='c'>場合</th><th class='c'>保育料</th></tr><tr><td class='c'><b>3〜5歳</b></td><td class='c'>全員<b>無料</b></td></tr><tr class='now'><td class='c'><b>0〜2歳</b>の3人目</td><td class='c'><b>無料</b>（数え方に注意）</td></tr><tr><td class='c'>上の子が<b>小学生</b></td><td class='c'><b>数えない</b>場合あり</td></tr></table><div class='key'><b>自治体の独自制度</b>も確認</div>",
+   "speech": "3人目の保育料は、無料になるのか。答えは、条件つきです。3歳から5歳のクラスは、何人目でも、利用料は無料です。0歳から2歳のクラスは、第2子が半額、第3子以降が無料。ただし、【数え方に注意】です。国のルールでは、保育所などに通っている、いちばん上の子を、第1子と数えます。上の子が小学生になると、数えられません。年収360万円未満に当たる世帯は、上の子の年齢を問いません。そして、自治体によっては、国より広く無料にしています。お住まいの市区町村で、確認してください。くわしい例は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

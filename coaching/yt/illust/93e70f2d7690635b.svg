@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<g stroke="#5a4636" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<!-- thin wire -->
+<rect x="170" y="324" width="760" height="12" rx="6" fill="#e8a86a"/>
+<rect x="220" y="320" width="660" height="20" rx="10" fill="#a9d4f0"/>
+<!-- medium wire -->
+<rect x="170" y="488" width="760" height="24" rx="12" fill="#e8a86a"/>
+<rect x="220" y="480" width="660" height="40" rx="20" fill="#b9e3b0"/>
+<!-- thick wire -->
+<rect x="170" y="672" width="760" height="40" rx="20" fill="#e8a86a"/>
+<rect x="220" y="660" width="660" height="64" rx="32" fill="#f6bcc8"/>
+<!-- arrows -->
+<path d="M360 270 H700 V258 L740 275 L700 292 V280 H360 Z" fill="#ffe08a"/>
+<path d="M340 410 H680 V388 L750 420 L680 452 V430 H340 Z" fill="#ffd27a"/>
+<path d="M320 570 H650 V538 L760 595 L650 652 V620 H320 Z" fill="#ffbf6b"/>
+<!-- character -->
+<path d="M1150 620 Q1160 500 1230 495 Q1300 500 1310 620 Z" fill="#9fcbe8"/>
+<path d="M1185 615 V700 M1275 615 V700" fill="none" stroke-width="22" stroke="#5a4636"/>
+<path d="M1185 615 V700 M1275 615 V700" fill="none" stroke-width="14" stroke="#7a8fb5"/>
+<ellipse cx="1180" cy="708" rx="22" ry="10" fill="#8a6a50"/>
+<ellipse cx="1280" cy="708" rx="22" ry="10" fill="#8a6a50"/>
+<path d="M1170 530 Q1100 500 1030 470" fill="none" stroke-width="22"/>
+<path d="M1170 530 Q1100 500 1030 470" fill="none" stroke-width="14" stroke="#9fcbe8"/>
+<circle cx="1022" cy="466" r="14" fill="#fde0c8"/>
+<path d="M1295 530 Q1330 570 1320 610" fill="none" stroke-width="22"/>
+<path d="M1295 530 Q1330 570 1320 610" fill="none" stroke-width="14" stroke="#9fcbe8"/>
+<circle cx="1320" cy="616" r="14" fill="#fde0c8"/>
+<circle cx="1230" cy="400" r="90" fill="#fde0c8"/>
+<path d="M1142 395 Q1140 300 1230 305 Q1322 300 1318 395 Q1290 350 1240 345 Q1190 350 1142 395 Z" fill="#6b4a36"/>
+<circle cx="1198" cy="410" r="7" fill="#5a4636" stroke="none"/>
+<circle cx="1262" cy="410" r="7" fill="#5a4636" stroke="none"/>
+<ellipse cx="1180" cy="440" rx="16" ry="9" fill="#f7a8a8" stroke="none" opacity="0.7"/>
+<ellipse cx="1280" cy="440" rx="16" ry="9" fill="#f7a8a8" stroke="none" opacity="0.7"/>
+<path d="M1212 445 Q1230 465 1248 445 Z" fill="#e57b7b"/>
+<!-- lightbulb -->
+<circle cx="1440" cy="190" r="50" fill="#fff3a8"/>
+<rect x="1420" y="236" width="40" height="30" rx="6" fill="#c9c9c9"/>
+<path d="M1440 110 V90 M1500 140 L1515 125 M1380 140 L1365 125" fill="none" stroke="#f2b84b" stroke-width="6"/>
+<!-- battery -->
+<rect x="1380" y="720" width="130" height="64" rx="12" fill="#bfe6d8"/>
+<rect x="1510" y="738" width="16" height="28" rx="4" fill="#e8a86a"/>
+<rect x="1380" y="720" width="45" height="64" rx="12" fill="#f6bcc8"/>
+<!-- sparkles -->
+<path d="M1040 230 L1050 255 L1075 265 L1050 275 L1040 300 L1030 275 L1005 265 L1030 255 Z" fill="#ffe08a"/>
+<path d="M120 480 L126 495 L141 501 L126 507 L120 522 L114 507 L99 501 L114 495 Z" fill="#ffd27a"/>
+</g>
+</svg>

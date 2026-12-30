@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_015",
+ "outdir": "short_chuko_015",
+ "label": "【ショート】ビル管 合格率16.2%｜去年は30.6%だった",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。ビル管（建築物環境衛生管理技術者）令和8年度 合格率16.2%（令和7年度30.6%）、受験資格 実務2年、7科目180問。本編 CHUKO_015_birukan へ誘導",
+ "created_at": "2026-12-27 10:00",
+ "short_target": "CHUKO_015_birukan",
+ "short_tags": "#ビル管 #50代",
+ "short_badge": "50代の資格",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_015_birukan の notes と同じ出典（厚生労働省 合格発表 令和8年11月10日、日本建築衛生管理教育センター）。",
+ "slides": [
+  {
+   "title": "ビル管 合格率16.2%",
+   "sub": "令和8年度（厚生労働省の発表）",
+   "short_hook": "ビル管 合格率16.2%\n去年は30.6%だった",
+   "short_photo": "ai:ビルの機械室で、点検表を手に計器を見ている50代の日本人男性。作業着。文字は写さない",
+   "short_desc": "ビル管の合格率は令和8年度16.2%、去年は30.6%。受験には対象の建物で実務2年以上が必要です。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>内容</th></tr><tr class='now'><td class='c'><b>合格率</b></td><td class='c'><b>16.2%</b>（去年30.6%）</td></tr><tr><td class='c'><b>受験資格</b></td><td class='c'>実務<b>2年以上</b></td></tr><tr><td class='c'><b>試験</b></td><td class='c'>7科目<b>180問</b></td></tr></table><div class='key'>全体65%以上、科目ごと<b>40%以上</b>で合格</div>",
+   "speech": "ビル管、建築物環境衛生管理技術者の試験。令和8年度の合格率は、16.2%でした。去年は、30.6%。14ポイント以上、下がっています。受験するには、対象の建物で、2年以上の実務経験が必要です。試験は、7科目で180問。合格の基準は、全体で65%以上、そして、どの科目も40%以上です。【苦手な科目が1つあると、届きません】。受験資格の中身と、講習で取る方法は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}

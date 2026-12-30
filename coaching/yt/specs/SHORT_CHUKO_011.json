@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_011",
+ "outdir": "short_chuko_011",
+ "label": "【ショート】危険物乙4｜合格基準は科目ごとに60%",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。危険物乙4の試験科目（15・10・10問）と合格基準（科目ごと60%）、合格率 約3割。本編 CHUKO_011_kikenbutsu_otsu4 へ誘導",
+ "created_at": "2026-12-19 11:00",
+ "short_target": "CHUKO_011_kikenbutsu_otsu4",
+ "short_tags": "#危険物乙4 #50代",
+ "short_badge": "50代の資格",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_011_kikenbutsu_otsu4 の notes と同じ出典（消防試験研究センター 試験科目・試験の方法・試験実施状況）。",
+ "slides": [
+  {
+   "title": "危険物乙4 合格基準",
+   "sub": "科目ごとに60%",
+   "short_hook": "危険物 乙4\n合計点では受からない",
+   "short_photo": "ai:作業着と帽子姿で、テキストを手に前向きな表情の50代の日本人男性。背景はぼかした給油所。文字やロゴは写さない",
+   "short_desc": "危険物乙4は受験資格なし。35問・2時間で、3科目それぞれ60%以上が合格基準。合格率は約3割です。",
+   "body": "<table><tr><th class='c'>科目</th><th class='c'>必要な正解</th></tr><tr class='now'><td class='c'><b>法令</b> 15問</td><td class='c'><b>9問</b></td></tr><tr><td class='c'><b>物理・化学</b> 10問</td><td class='c'><b>6問</b></td></tr><tr><td class='c'><b>性質・消火</b> 10問</td><td class='c'><b>6問</b></td></tr></table><div class='key'>科目ごとに<b>60%以上</b>で合格</div>",
+   "speech": "危険物取扱者の乙種第4類、乙4。受験資格はなく、だれでも受けられます。でも、合計点では受かりません。合格基準は、試験科目ごとに、それぞれ60%以上。法令は15問のうち9問。物理と化学は10問のうち6問。性質と消火も10問のうち6問です。1科目でも届かないと、不合格。合格率は、およそ3割です。【苦手科目を作らない】。試験のしくみと、申請から免状までの流れは、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}
