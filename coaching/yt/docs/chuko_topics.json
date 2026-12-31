@@ -194,9 +194,10 @@
    "blog_site": "seido",
    "playlist": "年金・給付金・制度のリアル",
    "title": "加給年金と振替加算｜年下の配偶者がいる人",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "CHUKO_018_kakyuu_furikae",
+   "short": "SHORT_CHUKO_018",
+   "date": "2026-12-31"
   },
   {
    "no": 19,

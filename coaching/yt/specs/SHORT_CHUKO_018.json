@@ -1,0 +1,40 @@
+{
+ "name": "SHORT_CHUKO_018",
+ "outdir": "short_chuko_018",
+ "label": "【ショート】年下の配偶者がいる人、年金に年42万円の加算｜加給年金",
+ "status": "script",
+ "topic": "ショート動画（写真入り）。加給年金: 配偶者の分 年423,700円（令和8年4月から）、条件 厚生年金20年以上、配偶者が65歳まで、届出が必要。本編 CHUKO_018_kakyuu_furikae へ誘導",
+ "created_at": "2026-12-31 10:00",
+ "short_target": "CHUKO_018_kakyuu_furikae",
+ "short_tags": "#加給年金 #年金",
+ "short_badge": "50代の制度",
+ "illust_provider": "replicate",
+ "usage": {
+  "model": "chat"
+ },
+ "notes": "・本編 CHUKO_018_kakyuu_furikae の notes と同じ出典（日本年金機構「加給年金額と振替加算」2026年12月28日更新、「年金の繰下げ受給」）。金額は令和8年4月からの額。",
+ "slides": [
+  {
+   "title": "年下の配偶者がいる人の年金",
+   "sub": "加給年金（令和8年4月からの額）",
+   "short_hook": "年下の配偶者がいる人\n年金に年42万円の加算",
+   "short_photo": "ai:自宅のテーブルで、年金の書類を一緒に見ている60代の日本人夫婦。普段着。おだやかな表情。文字は写さない",
+   "short_desc": "65歳未満の配偶者がいると、厚生年金に年423,700円の加給年金（令和8年4月から）。届出が必要です。",
+   "body": "<table><tr><th class='c'>項目</th><th class='c'>内容</th></tr><tr class='now'><td class='c'><b>加給年金</b></td><td class='c'><b>年423,700円</b></td></tr><tr><td class='c'><b>条件</b></td><td class='c'>厚生年金 20年以上</td></tr><tr><td class='c'><b>いつまで</b></td><td class='c'>配偶者が65歳まで</td></tr></table><div class='key'>加算には<b>届出</b>が必要</div>",
+   "speech": "年下の配偶者がいる人は、年金に加算がつくことがあります。加給年金です。厚生年金に20年以上入った人が、65歳になったとき、生計を維持している65歳未満の配偶者がいると、加算されます。金額は、令和8年4月からの額で、年423,700円。配偶者が65歳になるまでです。ただし、配偶者に、20年以上の厚生年金を受け取る権利があると、止まります。【加算には、届出が必要です】。止まる場合と、振替加算は、本編でまとめています。",
+   "illust_off": true
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [],
+  "url": ""
+ },
+ "blog": {
+  "slug": "",
+  "title": "",
+  "excerpt": "",
+  "url": ""
+ }
+}
