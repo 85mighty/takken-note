@@ -196,9 +196,10 @@
    "title": "漏電遮断器｜漏電を見つけるしくみ・省略できる場合",
    "anim": "新しい場面",
    "note": "DENKO2_0135_bunki で『次の動画』として予告済み → 必ず作る（1/1）。省略できる場合の条件は資料で確認してから言う。",
-   "status": "todo",
-   "spec": "",
-   "short": ""
+   "status": "done",
+   "spec": "DENKO2_014_rouden",
+   "short": "SHORT_DENKO2_014",
+   "date": "2027-01-01"
   },
   {
    "no": 15,
@@ -206,7 +207,7 @@
    "kind": "short+long",
    "title": "接地工事｜A種・B種・C種・D種のちがい",
    "anim": "表・flow",
-   "note": "",
+   "note": "DENKO2_014_rouden で『次の動画』として予告済み → 必ず作る。確認済み: D種 100Ω（0.5秒以内に遮断する装置があれば 500Ω）、D種の省略（解釈29条: 水気のある場所以外で 15mA以下・0.1秒以下の漏電遮断器 など。denken.joho.info/hoki/earth-a-b-c-d/）。A種・B種・C種の値は当日に確認。",
    "status": "todo",
    "spec": "",
    "short": ""
